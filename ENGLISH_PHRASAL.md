@@ -87,6 +87,14 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 - Go up · 💬 Sin objeto · 🔒 con lugar · subir, aumentar
 - Go down · 💬 Sin objeto · 🔒 con lugar · bajar, disminuir, caerse (sistema)
 
+**Comparativa 11 · Revisar: go over y look over**
+- Go over · 🔒 No separable · revisar con detalle, repasar, pasarse de
+- Look over · ✂️ Separable · revisar por encima, echar un vistazo
+
+**Comparativa 12 · Más con turn**
+- Turn down · ✂️ Separable · bajar (volumen), rechazar
+- Turn out · 💬 Sin objeto · resultar, salir (bien o mal)
+
 **Sin comparación**
 - Fill out · ✂️ Separable · llenar un formulario
 - Run out of · 🔒 No separable · 💬 sin `of` si la cosa es el sujeto · acabarse, quedarse sin
@@ -97,6 +105,16 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 - Hang in there · 🧩 Expresión fija (no se usa *hang in* solo) · aguanta, no te rindas
 - So far · 🧩 Expresión de tiempo (no es phrasal verb) · hasta ahora, por ahora
 - Out of the box · 🧩 Expresión (no es phrasal verb) · listo para usar, original
+- Up to you · 🧩 Expresión (no es phrasal verb) · tú decides, depende de ti
+- Stand out · 💬 Sin objeto · 🔒 *stand out from* · destacar, sobresalir
+- Catch up · 💬 Sin objeto · 🔒 *catch up with / on* · ponerse al día, alcanzar
+- Carry out · ✂️ Separable · llevar a cabo, realizar
+- Take over · ✂️ Separable · 💬 sin objeto · hacerse cargo de, tomar el control
+- Get along with · 🔒 No separable · 💬 sin objeto sin `with` · llevarse bien
+- Bring up · ✂️ Separable · mencionar, sacar un tema, criar
+- Get over · 🔒 No separable · superar, recuperarse de
+- Come across · 🔒 No separable · encontrarse con (por casualidad), dar una impresión
+- Day off · 🧩 Sustantivo (no es phrasal verb) · día libre
 
 ## Comparativa 1 · Subir y bajar de transporte
 
@@ -1266,6 +1284,116 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 dhe sait went daun YES-ter-dei
   - 📝 ✔ Pasado irregular: *go → went*. ✔ Tiempo al final. ✖ No *goed.*
 
+## Comparativa 11 · Revisar: go over y look over
+
+**Cuándo usar cada uno**
+
+| Verbo | Cómo revisas | Ejemplo clave |
+|---|---|---|
+| *go over* | con detalle, punto por punto, a menudo con otra persona | *Let's go over the plan.* |
+| *look over* | rápido, por encima | *Can you look over my email?* |
+
+**Regla rápida:** con detalle → *go over*. Rápido → *look over*. Para mirar algo concreto usa *look at*, y para investigar un problema, *look into* (Comparativa 9). *Go over* no se separa (*go over it*); *look over* sí (*look it over*).
+
+**Todos los significados**
+
+| Verbo | Significado | Ejemplo | Español |
+|---|---|---|---|
+| *go over* | revisar con detalle | *Let's go over the plan.* | Repasemos el plan. |
+| *go over* | repasar (estudiar) | *I go over my notes before class.* | Repaso mis apuntes antes de clase. |
+| *go over* | pasarse de un límite | *We went over budget.* | Nos pasamos del presupuesto. |
+| *look over* | revisar por encima | *Can you look over my email?* | ¿Puedes echarle un vistazo a mi correo? |
+| *look over* | con pronombre | *I look it over.* | Le echo un vistazo. |
+
+### Go over · 🔒 No separable · revisar con detalle, repasar, pasarse de
+- *Let's go over the plan.* → Repasemos el plan.
+  - 🔤 lets gou OU-ver dhe plaen
+  - 📝 ✔ `Let's` + verbo base. ✔ No se separa: el objeto va después. ✖ ❌ *go the plan over.*
+- *I go over my notes before class.* → Repaso mis apuntes antes de clase.
+  - 🔤 ai gou OU-ver mai nouts bi-FOR klaes
+  - 📝 ✔ Otro sentido: repasar para estudiar. ✔ `before class` sin artículo. ✖ Sin "me".
+- *Can we go over it again?* → ¿Podemos repasarlo otra vez?
+  - 🔤 kaen wii gou OU-ver it e-GUEN
+  - 📝 ✔ Con pronombre va después de `over`. ✖ ❌ *go it over.*
+- *My boss goes over my code.* → Mi jefe revisa mi código.
+  - 🔤 mai bos gouz OU-ver mai koud
+  - 📝 ✔ 3ª persona con `es` (*goes*). ✖ No es `look over`: aquí lo revisa con detalle.
+- *We went over budget.* → Nos pasamos del presupuesto.
+  - 🔤 wii went OU-ver BA-dyit
+  - 📝 ✔ Otro sentido: pasarse de un límite. ✔ Sin artículo: *go over budget*, *go over time*. ✔ Pasado irregular: *went*. ✖ Sin "nos".
+
+### Look over · ✂️ Separable · revisar por encima, echar un vistazo
+- *Can you look over my email?* → ¿Puedes echarle un vistazo a mi correo?
+  - 🔤 kaen yuu luk OU-ver mai II-meil
+  - 📝 ✔ `can` + verbo base. ✔ Revisión rápida. ✖ No es `look after` (cuidar).
+- *I look over the contract.* → Reviso el contrato por encima.
+  - 🔤 ai luk OU-ver dhe KAAN-traekt
+  - 📝 ✔ Separable: también *look the contract over*. ✔ `the contract`: el concreto.
+- *I look it over.* → Le echo un vistazo.
+  - 🔤 ai luk it OU-ver
+  - 📝 ✔ Con pronombre va siempre en medio. ✖ ❌ *look over it* (eso es "mirar por encima de algo", físicamente).
+- *My wife looks over the bill.* → Mi esposa revisa la cuenta.
+  - 🔤 mai waif luks OU-ver dhe bil
+  - 📝 ✔ 3ª persona con `s` (*looks*). ✔ `the bill` = la cuenta, la factura.
+- *Let me look over your PR.* → Déjame revisar tu PR.
+  - 🔤 let mii luk OU-ver yor pii-AAR
+  - 📝 ✔ *Let* + persona + verbo base, sin `to`. ✔ Típico en el trabajo. ✖ ❌ *let me to look over.*
+
+## Comparativa 12 · Más con turn
+
+**Cuándo usar cada uno**
+
+| Verbo | Qué pasa | Ejemplo clave |
+|---|---|---|
+| *turn down* | bajas algo (volumen, temperatura) o rechazas una oferta | *Turn down the music.* |
+| *turn out* | algo resulta ser de una forma al final | *It turned out well.* |
+
+**Regla rápida:** *turn on / off* enciende o apaga (Comparativa 2). *Turn up* sube y *turn down* baja o rechaza. *Turn out* no lleva objeto y significa "resultar": *it turned out well*, *it turned out that...*, *it turned out to be...*
+
+**Todos los significados**
+
+| Verbo | Significado | Ejemplo | Español |
+|---|---|---|---|
+| *turn down* | bajar (volumen, temperatura) | *Turn down the music.* | Baja la música. |
+| *turn down* | rechazar | *I turned down the offer.* | Rechacé la oferta. |
+| *turn out* | salir (bien o mal) | *It turned out well.* | Salió bien. |
+| *turn out* | resultar que | *It turns out that he was right.* | Resulta que él tenía razón. |
+| *turn out* | resultar ser | *The test turned out to be easy.* | El examen resultó ser fácil. |
+
+### Turn down · ✂️ Separable · bajar (volumen), rechazar
+- *Turn down the music, please.* → Baja la música, por favor.
+  - 🔤 tern daun dhe MYUU-zik, pliiz
+  - 📝 ✔ Imperativo: sin sujeto. ✔ Separable: también *turn the music down*. ✖ No es `turn off` (apagar).
+- *Turn it down.* → Bájale.
+  - 🔤 tern it daun
+  - 📝 ✔ Con pronombre va siempre en medio. ✖ ❌ *turn down it.*
+- *I turned down the job offer.* → Rechacé la oferta de trabajo.
+  - 🔤 ai ternd daun dhe dyaab O-fer
+  - 📝 ✔ Otro sentido: rechazar. ✔ Pasado regular: *turned* (suena /d/). ✔ Suena más suave que *reject*.
+- *She turns me down every time.* → Ella me rechaza cada vez.
+  - 🔤 shii ternz mii daun E-vri taim
+  - 📝 ✔ 3ª persona con `s` (*turns*). ✔ `me` en medio. ✖ ❌ *turns down me.*
+- *Can you turn down the heat?* → ¿Puedes bajar la calefacción?
+  - 🔤 kaen yuu tern daun dhe jiit
+  - 📝 ✔ También para la temperatura. ✔ Lo contrario es *turn up*. ✖ No *put down the heat.*
+
+### Turn out · 💬 Sin objeto · resultar, salir (bien o mal)
+- *It turned out well.* → Salió bien.
+  - 🔤 it ternd aut wel
+  - 📝 ✔ Sin objeto. ✔ `well` es adverbio: dice cómo salió. ✖ Sin "se".
+- *It turns out that he was right.* → Resulta que él tenía razón.
+  - 🔤 it ternz aut dhaet ji waz rait
+  - 📝 ✔ `It turns out (that)` + oración = resulta que. ✔ `that` es opcional. ✔ `It` es obligatorio.
+- *The test turned out to be easy.* → El examen resultó ser fácil.
+  - 🔤 dhe test ternd aut tu bii II-zii
+  - 📝 ✔ `turn out to be` + adjetivo = resultar ser. ✖ ❌ *turned out being easy.*
+- *Everything turned out fine.* → Todo salió bien.
+  - 🔤 EV-rii-thing ternd aut fain
+  - 📝 ✔ `everything` es singular. ✔ Pasado regular: *turned*. ✖ Sin "se".
+- *Let's see how it turns out.* → A ver cómo sale.
+  - 🔤 lets sii jau it ternz aut
+  - 📝 ✔ Después de `how` el orden es de oración afirmativa. ✖ ❌ *how does it turn out.*
+
 ## Sin comparación
 
 Estos verbos no se confunden con otros de la lista.
@@ -1426,3 +1554,173 @@ Estos verbos no se confunden con otros de la lista.
 - *She has some out-of-the-box ideas.* → Ella tiene ideas originales.
   - 🔤 shii jaez sam aut-ev-dhe-baks ai-DII-ez
   - 📝 ✔ Delante de un sustantivo funciona como adjetivo y lleva guiones. ✔ 3ª persona: `has`. ✖ ❌ *ideas out-of-the-box.*
+
+### Up to you · 🧩 Expresión (no es phrasal verb) · tú decides, depende de ti
+- *It's up to you.* → Tú decides.
+  - 🔤 its ap tu yuu
+  - 📝 ✔ Frase fija. ✔ `It's` es obligatorio. ✖ ❌ *Is up to you.*
+- *It's up to her.* → Ella decide.
+  - 🔤 its ap tu jer
+  - 📝 ✔ Cambia la persona: *up to me / him / us*. ✖ ❌ *up to she.*
+- *Where do you want to eat? — Up to you.* → ¿Dónde quieres comer? — Como quieras.
+  - 🔤 juer du yuu waant tu iit — ap tu yuu
+  - 📝 ✔ En una respuesta corta se quita *It's*.
+- *It's up to the team to decide.* → Le toca al equipo decidir.
+  - 🔤 its ap tu dhe tiim tu di-SAID
+  - 📝 ✔ `up to` + persona + `to` + verbo base. ✖ ❌ *up to the team decide.*
+- *What are you up to?* → ¿Qué haces? / ¿En qué andas?
+  - 🔤 juat aar yuu AP-tu
+  - 📝 ✔ Otro sentido: preguntar qué está haciendo alguien. ✔ Muy común entre amigos. ✖ No es "hasta ti".
+
+### Stand out · 💬 Sin objeto · 🔒 *stand out from* · destacar, sobresalir
+- *She stands out in the team.* → Ella destaca en el equipo.
+  - 🔤 shii staendz aut in dhe tiim
+  - 📝 ✔ 3ª persona con `s` (*stands*). ✔ Sin objeto. ✖ Sin "se".
+- *Your CV needs to stand out.* → Tu CV tiene que destacar.
+  - 🔤 yor sii-VII niidz tu staend aut
+  - 📝 ✔ `needs to` + verbo base. ✔ `Your CV` es 3ª persona: *needs*.
+- *This color stands out from the rest.* → Este color sobresale del resto.
+  - 🔤 dhis KA-ler staendz aut fram dhe rest
+  - 📝 ✔ `stand out from` + cosa = destacar frente a algo. ✖ ❌ *stands out of the rest.*
+- *What makes you stand out?* → ¿Qué te hace destacar?
+  - 🔤 juat meiks yuu staend aut
+  - 📝 ✔ Pregunta típica de entrevista. ✔ *make* + persona + verbo base, sin `to`. ✖ ❌ *makes you to stand out.*
+- *He really stood out in the interview.* → Él destacó mucho en la entrevista.
+  - 🔤 ji RII-lii stud aut in dhi IN-ter-vyuu
+  - 📝 ✔ Pasado irregular: *stand → stood*. ✔ `really` antes del verbo. ✖ No *standed.*
+
+### Catch up · 💬 Sin objeto · 🔒 *catch up with / on* · ponerse al día, alcanzar
+- *Let's catch up soon.* → Pongámonos al día pronto.
+  - 🔤 lets kaech ap suun
+  - 📝 ✔ `Let's` + verbo base. ✔ Ver también Bloque 18 en ENGLISH_CHUNK. ✖ Sin "nos".
+- *I catch up with my friend over coffee.* → Me pongo al día con mi amigo tomando un café.
+  - 🔤 ai kaech ap widh mai frend OU-ver KO-fii
+  - 📝 ✔ `catch up with` + persona. ✔ `over coffee` = tomando un café. ✖ Sin "me".
+- *I need to catch up on my emails.* → Tengo que ponerme al día con mis correos.
+  - 🔤 ai niid tu kaech ap aan mai II-meilz
+  - 📝 ✔ `catch up on` + tareas pendientes. ✖ No `with` para cosas pendientes.
+- *You go ahead, I'll catch up.* → Ve tú, yo te alcanzo.
+  - 🔤 yuu gou e-JED, ail kaech ap
+  - 📝 ✔ Otro sentido: alcanzar a alguien. ✔ `I'll` = *I will*. ✖ Sin "te".
+- *My daughter catches up with her class.* → Mi hija se pone al día con su clase.
+  - 🔤 mai DO-ter KAE-chiz ap widh jer klaes
+  - 📝 ✔ 3ª persona con `es`: *catches* (suena una sílaba más, "iz"). ✖ Sin "se".
+
+### Carry out · ✂️ Separable · llevar a cabo, realizar
+- *We carry out the tests.* → Realizamos las pruebas.
+  - 🔤 wii KAE-rii aut dhe tests
+  - 📝 ✔ Separable. ✔ Más formal que *do*: típico en el trabajo.
+- *We carry the tests out every Friday.* → Hacemos las pruebas cada viernes.
+  - 🔤 wii KAE-rii dhe tests aut E-vri FRAI-dei
+  - 📝 ✔ Objeto en medio. ✔ `every Friday` sin preposición.
+- *We carry them out.* → Las realizamos.
+  - 🔤 wii KAE-rii dhem aut
+  - 📝 ✔ Con pronombre va siempre en medio. ✖ ❌ *carry out them.*
+- *The team carries out the plan.* → El equipo lleva a cabo el plan.
+  - 🔤 dhe tiim KAE-riiz aut dhe plaen
+  - 📝 ✔ 3ª persona: *carry → carries* (la `y` cambia a `ies`). ✖ ❌ *carrys.*
+- *They carried out a security review.* → Hicieron una revisión de seguridad.
+  - 🔤 dhei KAE-riid aut e se-KYUR-e-tii ri-VYUU
+  - 📝 ✔ Pasado: *carried*. ✖ ❌ *carryed.*
+
+### Take over · ✂️ Separable · 💬 sin objeto · hacerse cargo de, tomar el control
+- *I take over the project.* → Me hago cargo del proyecto.
+  - 🔤 ai teik OU-ver dhe PRA-yekt
+  - 📝 ✔ `take over` = tomar algo que llevaba otra persona. ✖ No es `take on` (asumir una tarea nueva, Comparativa 2).
+- *Can you take over?* → ¿Puedes encargarte tú?
+  - 🔤 kaen yuu teik OU-ver
+  - 📝 ✔ Sin objeto: ya se sabe de qué. ✔ `can` + verbo base.
+- *She takes over my tasks when I'm off.* → Ella se encarga de mis tareas cuando no estoy.
+  - 🔤 shii teiks OU-ver mai taesks juen aim of
+  - 📝 ✔ 3ª persona con `s` (*takes*). ✔ `I'm off` = no estoy trabajando. ✔ `when` + presente.
+- *A big company took over the startup.* → Una gran empresa compró la startup.
+  - 🔤 e big KAM-pe-nii tuk OU-ver dhe STAART-ap
+  - 📝 ✔ Otro sentido: comprar o absorber una empresa. ✔ Pasado irregular: *take → took*.
+- *I'll take it over from here.* → A partir de aquí me encargo yo.
+  - 🔤 ail teik it OU-ver fram jir
+  - 📝 ✔ Con pronombre va en medio. ✖ ❌ *take over it.*
+
+### Get along with · 🔒 No separable · 💬 sin objeto sin `with` · llevarse bien
+- *I get along with my coworkers.* → Me llevo bien con mis compañeros de trabajo.
+  - 🔤 ai guet e-LONG widh mai KOU-wer-kerz
+  - 📝 ✔ Igual que *get on with* (Comparativa 1), pero más común en EE. UU. ✖ Sin "me".
+- *We get along well.* → Nos llevamos bien.
+  - 🔤 wii guet e-LONG wel
+  - 📝 ✔ Sin persona, sin `with`. ✖ ❌ *We get along with well.*
+- *My daughter gets along with everyone.* → Mi hija se lleva bien con todos.
+  - 🔤 mai DO-ter guets e-LONG widh EV-rii-wan
+  - 📝 ✔ 3ª persona con `s` (*gets*). ✔ `everyone` es singular. ✖ Sin "se".
+- *I don't get along with him.* → No me llevo bien con él.
+  - 🔤 ai dount guet e-LONG widh jim
+  - 📝 ✔ Negativa: `don't` + verbo base. ✔ `him` después de `with`. ✖ ❌ *with he.*
+- *Do you get along with your boss?* → ¿Te llevas bien con tu jefe?
+  - 🔤 du yuu guet e-LONG widh yor bos
+  - 📝 ✔ Pregunta: `Do` + sujeto + verbo base. ✖ ❌ *You get along with your boss?*
+
+### Bring up · ✂️ Separable · mencionar, sacar un tema, criar
+- *I bring up the problem in the meeting.* → Saco el problema en la reunión.
+  - 🔤 ai bring ap dhe PRA-blem in dhe MII-ting
+  - 📝 ✔ Separable. ✔ `bring up` = poner un tema sobre la mesa.
+- *I bring it up.* → Lo menciono.
+  - 🔤 ai bring it ap
+  - 📝 ✔ Con pronombre va siempre en medio. ✖ ❌ *bring up it.*
+- *She brought up a good point.* → Ella mencionó un buen punto.
+  - 🔤 shii brot ap e gud point
+  - 📝 ✔ Pasado irregular: *bring → brought*. ✖ ❌ *bringed.*
+- *My parents brought me up to be honest.* → Mis padres me criaron para ser honesto.
+  - 🔤 mai PE-rents brot mii ap tu bii AA-nest
+  - 📝 ✔ Otro sentido: criar. ✔ `honest`: la `h` no suena. ✖ No *raised me up.*
+- *Don't bring that up now.* → No saques ese tema ahora.
+  - 🔤 dount bring dhaet ap nau
+  - 📝 ✔ Imperativo negativo: `Don't` + verbo base. ✔ `that` en medio.
+
+### Get over · 🔒 No separable · superar, recuperarse de
+- *I got over my cold.* → Ya se me pasó el resfriado.
+  - 🔤 ai gaat OU-ver mai kould
+  - 📝 ✔ Pasado irregular: *get → got*. ✔ En inglés el sujeto eres tú, no el resfriado. ✖ Sin "se".
+- *She can't get over it.* → Ella no puede superarlo.
+  - 🔤 shii kaent guet OU-ver it
+  - 📝 ✔ Con pronombre va después de `over`. ✖ ❌ *get it over* (eso es otra cosa: *get it over with* = terminar algo de una vez).
+- *It takes time to get over a breakup.* → Lleva tiempo superar una ruptura.
+  - 🔤 it teiks taim tu guet OU-ver e BREIK-ap
+  - 📝 ✔ `It takes time to` + verbo base = lleva tiempo. ✖ No *it needs time.*
+- *My daughter gets over her fear of the dark.* → Mi hija supera su miedo a la oscuridad.
+  - 🔤 mai DO-ter guets OU-ver jer fir ev dhe daark
+  - 📝 ✔ 3ª persona con `s`. ✔ `fear of`, no *fear to*.
+- *Get over it!* → ¡Supéralo!
+  - 🔤 guet OU-ver it
+  - 📝 ✔ Imperativo. ✖ Suena brusco: úsalo con confianza.
+
+### Come across · 🔒 No separable · encontrarse con (por casualidad), dar una impresión
+- *I came across an old photo.* → Me encontré una foto vieja.
+  - 🔤 ai keim e-KROS aen ould FOU-tou
+  - 📝 ✔ Por casualidad, sin buscarla. ✔ Pasado irregular: *come → came*. ✖ Sin "me". ✖ No es *find* (encontrar algo que buscabas).
+- *I come across this error a lot.* → Me encuentro este error a menudo.
+  - 🔤 ai kam e-KROS dhis E-rer e lot
+  - 📝 ✔ `a lot` al final = a menudo. ✔ No se separa.
+- *If you come across it, tell me.* → Si te lo encuentras, avísame.
+  - 🔤 if yuu kam e-KROS it, tel mii
+  - 📝 ✔ Con pronombre va después de `across`. ✔ `if` + presente. ✖ ❌ *come it across.*
+- *He comes across as friendly.* → Da la impresión de ser amable.
+  - 🔤 ji kamz e-KROS aez FREND-lii
+  - 📝 ✔ Otro sentido: `come across as` + adjetivo = dar una impresión. ✔ 3ª persona con `s`.
+- *I want to come across as confident.* → Quiero transmitir seguridad.
+  - 🔤 ai waant tu kam e-KROS aez KAAN-fe-dent
+  - 📝 ✔ `want to` + verbo base. ✔ Útil para entrevistas. ✖ ❌ *come across like confident.*
+
+### Day off · 🧩 Sustantivo (no es phrasal verb) · día libre
+- *I have a day off tomorrow.* → Mañana tengo el día libre.
+  - 🔤 ai jaev e dei of tu-MO-rou
+  - 📝 ✔ `a day off`, con `a`. ✔ Tiempo al final. ✖ *a free day* se entiende, pero suena menos natural.
+- *I'm taking a day off on Friday.* → El viernes me tomo el día libre.
+  - 🔤 aim TEI-king e dei of aan FRAI-dei
+  - 📝 ✔ `take a day off` (ver *take off*, Comparativa 2). ✔ Presente continuo: plan ya decidido.
+- *Sunday is my day off.* → El domingo es mi día libre.
+  - 🔤 SAN-dei iz mai dei of
+  - 📝 ✔ Días de la semana con mayúscula. ✔ `my day off`: el mío.
+- *I need a few days off.* → Necesito unos días libres.
+  - 🔤 ai niid e fyuu deiz of
+  - 📝 ✔ Plural: *days off* (`off` no cambia). ✖ ❌ *days offs.*
+- *Enjoy your day off!* → ¡Disfruta tu día libre!
+  - 🔤 en-DYOI yor dei of
+  - 📝 ✔ Imperativo para despedirte. ✔ `your` = tu.
