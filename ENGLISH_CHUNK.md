@@ -92,6 +92,62 @@ Junta dos o tres bloques para hablar con fluidez:
 - *There are a few people working out, and some kids are playing soccer.* → Hay unas cuantas personas haciendo ejercicio y algunos niños están jugando fútbol.
 - *Tomorrow I start working around 10 a.m., and after that, I have a meeting with my project lead and a new team about security.* → Mañana empiezo a trabajar sobre las 10 a.m. y, después de eso, tengo una reunión con mi líder de proyecto y un equipo nuevo sobre seguridad.
 
+## Day 2
+
+> Bloques para dejar cosas en su sitio, contar lo que lograste, hablar de cuánto tiempo y de lo que más te gusta.
+
+### Bloque D2.1 · Leave it there. / Leave that there.
+- **¿Para qué se usa?** Para decirle a alguien que deje algo donde está o en un sitio, sin moverlo (equivale a "Déjalo ahí" / "Deja eso ahí").
+- **Estructura gramatical:** *Leave* + `it` / `that` + lugar. `it` = la cosa de la que ya hablan; `that` = la señalas y está un poco lejos. El pronombre va antes del lugar: ❌ *Leave there it.* Para "aquí", *leave it here*; para "no lo toques", *leave it alone*.
+
+**Ejemplos**
+- *Leave it there, I'll pick it up later.* → Déjalo ahí, luego lo recojo.
+- *Leave that there, it's for my daughter.* → Deja eso ahí, es para mi hija.
+- *Just leave it on the table.* → Déjalo en la mesa.
+
+### Bloque D2.2 · I was able to [verbo en forma base]...
+- **¿Para qué se usa?** Para contar que lograste hacer algo concreto en el pasado (equivale a "Pude..." / "Logré...").
+- **Estructura gramatical:** *Was able to* + verbo en forma base. Para un logro concreto en el pasado se usa *was able to*, no *could*: ❌ *I could finish it yesterday.* En negativa sirven los dos: *I wasn't able to* / *I couldn't*. Presente: *I'm able to*; futuro: *I'll be able to*.
+
+**Ejemplos**
+- *I was able to finish the task before lunch.* → Pude terminar la tarea antes del almuerzo.
+- *I was able to fix the bug yesterday.* → Logré arreglar el bug ayer.
+- *I wasn't able to join the meeting.* → No pude unirme a la reunión.
+
+### Bloque D2.3 · How long does it take to [verbo]? — It takes [tiempo]...
+- **¿Para qué se usa?** Para preguntar y decir cuánto tiempo lleva hacer algo (equivale a "¿Cuánto se tarda en...?" — "Se tarda...").
+- **Estructura gramatical:** *How long does it take (you) to* + verbo base? Respuesta: *It takes (me) about* + tiempo. En pasado: *How long did it take?* — *It took...* ❌ *How much time takes?* (falta *it* y el orden de pregunta).
+
+**Ejemplos**
+- *How long does it take you to get to work? — It takes me about 20 minutes.* → ¿Cuánto tardas en llegar al trabajo? — Tardo unos 20 minutos.
+- *How long does it take to deploy? — It takes about ten minutes.* → ¿Cuánto tarda el despliegue? — Tarda unos diez minutos.
+- *How long did it take to fix the bug? — It took two days.* → ¿Cuánto tardaron en arreglar el bug? — Tardamos dos días.
+
+### Bloque D2.4 · How long have you been [verbo en -ing]? — I've been [verbo en -ing] for / since...
+- **¿Para qué se usa?** Para preguntar y decir desde cuándo alguien hace algo que todavía sigue haciendo (equivale a "¿Cuánto tiempo llevas...?" — "Llevo...").
+- **Estructura gramatical:** Present perfect continuous: *have been* + *-ing*. `for` + duración (*for three years*); `since` + momento de inicio (*since 2022*). ❌ *How long are you working here?* ❌ *since two years.* Con *know* no se usa *-ing*: *How long have you known him?*
+
+**Ejemplos**
+- *How long have you been working here? — I've been working here for three years.* → ¿Cuánto llevas trabajando aquí? — Llevo tres años trabajando aquí.
+- *How long have you been learning English? — Since last year.* → ¿Desde cuándo estudias inglés? — Desde el año pasado.
+- *How long have you known him? — For about ten years.* → ¿Cuánto hace que lo conoces? — Unos diez años.
+
+### Bloque D2.5 · What do you like most about [cosa]? — What I like most is [sustantivo / verbo en -ing]...
+- **¿Para qué se usa?** Para preguntar y decir lo que más te gusta de algo: tu trabajo, una ciudad, una serie. Muy útil en entrevistas (equivale a "¿Qué es lo que más te gusta de...?" — "Lo que más me gusta es...").
+- **Estructura gramatical:** *Most* va al final, después de *like*: ❌ *What do you most like?* `about` + la cosa. En la respuesta, *What I like most (about X) is* + sustantivo, *-ing* o *that* + oración. Más corto: *I like the food the most.*
+
+**Ejemplos**
+- *What do you like most about your job? — What I like most is solving problems.* → ¿Qué es lo que más te gusta de tu trabajo? — Lo que más me gusta es resolver problemas.
+- *What do you like most about this city? — What I like most is the food.* → ¿Qué es lo que más te gusta de esta ciudad? — Lo que más me gusta es la comida.
+- *What I like most about my team is that everyone helps each other.* → Lo que más me gusta de mi equipo es que todos se ayudan.
+
+### Combinaciones · Day 2
+Junta dos o tres bloques para hablar con fluidez:
+- *How long did it take you? — It took me two hours, but I was able to finish it before lunch.* → ¿Cuánto te tomó? — Me llevó dos horas, pero pude terminarlo antes del almuerzo.
+- *Leave it there. I wasn't able to fix it yet, but it won't take long.* → Déjalo ahí. Todavía no pude arreglarlo, pero no tardaré mucho.
+- *How long have you been working here, and what do you like most about it? — I've been working here for three years, and what I like most is the team.* → ¿Cuánto llevas trabajando aquí y qué es lo que más te gusta? — Llevo tres años y lo que más me gusta es el equipo.
+- *What I like most about weekends is that I'm able to spend time with my daughter.* → Lo que más me gusta de los fines de semana es que puedo pasar tiempo con mi hija.
+
 ## Bloques fijos · Fase 0: Salvavidas (sirven en todas las fases)
 
 ### Bloque S1 · Sorry, could you say that again? / Sorry, what do you mean by [palabra]?

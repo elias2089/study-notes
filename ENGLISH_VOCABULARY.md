@@ -70,6 +70,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | bothered ✚ | /ˈbɑ.ðɚd/ | BAA-dherd | molesto |
 | gather ✚ | /ˈɡæ.ðɚ/ | GAE-dher | reunir |
 | further ✚ | /ˈfɝ.ðɚ/ | FER-dher | más, adicional |
+| whether ✚ | /ˈwɛ.ðɚ/ | WE-dher | si (suena igual que *weather*) |
 
 ### /ʃ/ → "sh"
 
@@ -113,6 +114,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | chart ✚ | /tʃɑrt/ | chaart | gráfico |
 | charger ✚ | /ˈtʃɑr.dʒɚ/ | CHAAR-dyer | cargador |
 | launch ✚ | /lɔntʃ/ | lonch | lanzar, lanzamiento |
+| lunch ✚ | /lʌntʃ/ | lanch | almuerzo (≠ *launch*) |
 
 ### /dʒ/ → "dy"
 
@@ -132,6 +134,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | jump ✚ | /dʒʌmp/ | dyamp | saltar |
 | budget ✚ | /ˈbʌ.dʒɪt/ | BA-dyit | presupuesto |
 | fridge ✚ | /frɪdʒ/ | fridy | nevera |
+| reject ✚ | /rɪˈdʒɛkt/ | ri-DYEKT | rechazar |
 
 ### /ʒ/ → "zh"
 
@@ -183,12 +186,13 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | well-being ✚ | /ˌwɛlˈbi.ɪŋ/ | wel-BII-ing | bienestar |
 | framing ✚ | /ˈfreɪ.mɪŋ/ | FREI-ming | enfoque, encuadre |
 | yawning ✚ | /ˈjɔ.nɪŋ/ | YO-ning | bostezando |
+| facing ✚ | /ˈfeɪ.sɪŋ/ | FEI-sing | enfrentando |
 
 ## 2. Letras mudas y s + consonante
 
 ### Letras que no se pronuncian
 
-> Ojo con la escritura: la **w** de written, write, whole, answered; la **t** de listener; la **c** de scene, scenery, scientist; la **l** de would, could, should, halfway; las **gh** de sightseeing, might y highlight.
+> Ojo con la escritura: la **w** de written, write, whole, answered, wrapper, sword; la **t** de listener; la **c** de scene, scenery, scientist; la **l** de would, could, should, halfway; las **gh** de sightseeing, might y highlight.
 
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
@@ -210,6 +214,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | write ✚ | /raɪt/ | rait | escribir |
 | highlight ✚ | /ˈhaɪ.laɪt/ | JAI-lait | resaltar, lo más destacado |
 | might ✚ | /maɪt/ | mait | podría |
+| wrapper ✚ | /ˈræ.pɚ/ | RAE-per | envoltorio, envoltura |
+| sword ✚ | /sɔrd/ | sord | espada |
 
 ### Empieza con s + consonante: no añadas "e" delante
 
@@ -234,6 +240,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | strategy ✚ | /ˈstræ.tə.dʒi/ | STRAE-te-dyii | estrategia |
 | spacious ✚ | /ˈspeɪ.ʃəs/ | SPEI-shes | espacioso |
 | story ✚ | /ˈstɔ.ri/ | STO-rii | historia, cuento |
+| starving ✚ | /ˈstɑr.vɪŋ/ | STAAR-ving | muerto de hambre |
 
 ## 3. Terminaciones
 
@@ -298,6 +305,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | disagreed ✚ | /ˌdɪs.əˈɡrid/ | dis-e-GRIID | no estuvo de acuerdo |
 | overwhelmed ✚ | /ˌoʊ.vɚˈwɛlmd/ | ou-ver-WELMD | abrumado |
 | decorated ✚ | /ˈdɛ.kəˌreɪ.tɪd/ | DE-ke-rei-tid | decorado |
+| refused ✚ | /rɪˈfjuzd/ | ri-FYUUZD | se negó, rechazó |
 
 ### -s / -es final: suena /s/, /z/ o /ɪz/
 
@@ -410,6 +418,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | negotiate ✚ | /nɪˈɡoʊ.ʃiˌeɪt/ | ni-GOU-shii-eit | negociar |
 | assimilate ✚ | /əˈsɪ.məˌleɪt/ | e-SI-me-leit | asimilar |
 | renovate ✚ | /ˈrɛ.nəˌveɪt/ | RE-ne-veit | renovar |
+| vibrate ✚ | /ˈvaɪ.breɪt/ | VAI-breit | vibrar |
+| climate ✚ | /ˈklaɪ.mət/ | KLAI-met | clima (es sustantivo: -ate suena "met", no "eit") |
 
 ### -ity: el acento cae justo antes
 
@@ -450,6 +460,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | consumer ✚ | /kənˈsu.mɚ/ | ken-SUU-mer | consumidor |
 | behavior ✚ | /bɪˈheɪ.vjɚ/ | bi-JEI-vyer | comportamiento |
 | eager ✚ | /ˈi.ɡɚ/ | II-guer | con muchas ganas |
+| reminder ✚ | /rɪˈmaɪn.dɚ/ | ri-MAIN-der | recordatorio |
 
 ## 4. Contracciones
 
@@ -491,6 +502,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | retrieve ✚ | /rɪˈtriv/ | ri-TRIIV | recuperar |
 | disagreement ✚ | /ˌdɪs.əˈɡri.mənt/ | dis-e-GRII-ment | desacuerdo |
 | museum ✚ | /mjuˈzi.əm/ | myuu-ZII-em | museo |
+| easy ✚ | /ˈi.zi/ | II-zii | fácil |
+| realize ✚ | /ˈri.əˌlaɪz/ | RII-e-laiz | darse cuenta |
+| indeed ✚ | /ɪnˈdid/ | in-DIID | en efecto, de verdad |
 
 ### /ɪ/ → "i" corta y relajada
 
@@ -553,6 +567,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | invasive ✚ | /ɪnˈveɪ.sɪv/ | in-VEI-siv | invasivo |
 | flavor ✚ | /ˈfleɪ.vɚ/ | FLEI-ver | sabor |
 | waste ✚ | /weɪst/ | weist | desperdicio, desperdiciar |
+| behave ✚ | /bɪˈheɪv/ | bi-JEIV | comportarse |
+| claim ✚ | /kleɪm/ | kleim | afirmar, reclamar |
 
 ### /ɛ/ → "e"
 
@@ -603,6 +619,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | recommend ✚ | /ˌrɛ.kəˈmɛnd/ | re-ke-MEND | recomendar |
 | ahead ✚ | /əˈhɛd/ | e-JED | adelante |
 | competitive ✚ | /kəmˈpɛ.tə.tɪv/ | kem-PE-te-tiv | competitivo |
+| pen ✚ | /pɛn/ | pen | bolígrafo |
+| desk ✚ | /dɛsk/ | desk | escritorio |
 
 ### /æ/ → "ae"
 
@@ -668,6 +686,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | evolve ✚ | /ɪˈvɑlv/ | i-VAALV | evolucionar |
 | colleague ✚ | /ˈkɑ.liɡ/ | KAA-liig | colega |
 | opposite ✚ | /ˈɑ.pə.zɪt/ | AA-pe-zit | opuesto |
+| depart ✚ | /dɪˈpɑrt/ | di-PAART | salir, partir |
 
 ### /ɔ/ → "o" abierta
 
@@ -692,6 +711,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | source ✚ | /sɔrs/ | sors | fuente |
 | broadcast ✚ | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
 | supportive ✚ | /səˈpɔr.tɪv/ | se-POR-tiv | que apoya, comprensivo |
+| performance ✚ | /pɚˈfɔr.məns/ | per-FOR-mens | rendimiento, actuación |
 
 ### /oʊ/ → "ou"
 
@@ -710,6 +730,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | promote ✚ | /prəˈmoʊt/ | pre-MOUT | promover, ascender |
 | approach ✚ | /əˈproʊtʃ/ | e-PROUCH | enfoque, acercarse |
 | below ✚ | /bɪˈloʊ/ | bi-LOU | debajo de |
+| propose ✚ | /prəˈpoʊz/ | pre-POUZ | proponer |
 
 ### /aɪ/ → "ai"
 
@@ -740,6 +761,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | guidance ✚ | /ˈɡaɪ.dəns/ | GAI-dens | orientación |
 | tie ✚ | /taɪ/ | tai | corbata, empate, atar |
 | compliance ✚ | /kəmˈplaɪ.əns/ | kem-PLAI-ens | cumplimiento (de normas) |
+| precise ✚ | /prɪˈsaɪs/ | pri-SAIS | preciso |
+| deny ✚ | /dɪˈnaɪ/ | di-NAI | negar |
 
 ### /aʊ/ → "au"
 
@@ -785,6 +808,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | concern ✚ | /kənˈsɝn/ | ken-SERN | preocupación |
 | diverse ✚ | /dɪˈvɝs/ | di-VERS | diverso |
 | workaround ✚ | /ˈwɝk.əˌraʊnd/ | WERK-e-raund | solución temporal |
+| learn ✚ | /lɝn/ | lern | aprender |
 
 ### /ʊ/ → "u" corta
 
@@ -796,6 +820,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | tourist | /ˈtʊ.rɪst/ | TU-rist | turista |
 | curious ✚ | /ˈkjʊr.i.əs/ | KYUR-ii-es | curioso |
 | during ✚ | /ˈdʊr.ɪŋ/ | DUR-ing | durante |
+| book ✚ | /bʊk/ | buk | libro, reservar |
 
 ### /u/ → "uu": la u larga
 
