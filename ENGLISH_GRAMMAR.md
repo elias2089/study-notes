@@ -1,6 +1,6 @@
 # English grammar
 
-Gramática por niveles (A1 → C2). Cada lección: título, para qué sirve, regla corta y ejemplos.
+Gramática por niveles (A1 → C). Cada lección: título, para qué sirve, regla corta y ejemplos.
 
 ## A1 · Principiante
 
@@ -331,3 +331,383 @@ Decir que algo existe o está en un lugar.
 - ✖ *There is many people.* → ✔ *There **are** many people.* (people es plural)
 - ✖ *There are a lot of water.* → ✔ *There **is** a lot of water.* (water es incontable)
 - ✖ *Are there a bank near here?* → ✔ ***Is there** a bank near here?* (singular → is)
+
+## A2 · Elemental
+
+### Comparativos
+Comparar dos cosas.
+
+**Resumen**
+- Adjetivo corto + **-er** + **than**: *taller than* (más alto que).
+- Adjetivo largo: **more** + adjetivo + **than**: *more expensive than*.
+- Igualdad: **as** + adjetivo + **as**: *as tall as* (tan alto como).
+
+**Regla rápida**
+
+| Adjetivo | Regla | Ejemplo |
+|---|---|---|
+| 1 sílaba | + **er** | tall → taller, cheap → cheaper |
+| termina en -e | + **r** | nice → nicer, large → larger |
+| 1 sílaba: consonante + vocal + consonante | dobla la última letra + **er** | big → bigger, hot → hotter |
+| 2 sílabas en -y | y → **ier** | easy → easier, happy → happier |
+| 2 sílabas o más | **more** + adjetivo | expensive → more expensive, interesting → more interesting |
+| irregulares | cambian | good → **better**, bad → **worse**, far → **farther / further** |
+
+💡 **than** = que (en comparaciones). No confundir con *that*.
+
+💡 Para decir "mucho más" o "un poco más": **much / a lot / a bit** + comparativo: *much cheaper*, *a bit taller*.
+
+💡 Lo contrario: **not as** + adjetivo + **as**: *It's not as cold as yesterday.* (no hace tanto frío como ayer)
+
+**Ejemplos**
+- *My brother is taller than me.* → Mi hermano es más alto que yo.
+- *This phone is more expensive than that one.* → Este teléfono es más caro que ese.
+- *Today is hotter than yesterday.* → Hoy hace más calor que ayer.
+- *Her English is much better than mine.* → Su inglés es mucho mejor que el mío.
+- *The book is not as good as the movie.* → El libro no es tan bueno como la película.
+
+**Errores típicos**
+- ✖ *more tall* → ✔ *taller* (adjetivo corto: -er)
+- ✖ *more better* → ✔ *better* (no se mezclan more y -er)
+- ✖ *taller that me* → ✔ *taller **than** me* (que = than)
+- ✖ *more easy* → ✔ *easier* (-y → -ier)
+- ✖ *as tall than me* → ✔ *as tall **as** me* (as … as)
+
+### Primer condicional
+Posibilidades reales en el futuro.
+
+**Resumen**
+- Algo **posible y real** en el futuro, y su resultado.
+- **If** + presente simple, **will** + verbo base.
+- Igual que en español: *Si llueve, me quedaré en casa.* (presente después de "si")
+
+**Regla rápida**
+
+| Condición | Resultado |
+|---|---|
+| **If** + presente simple | **will / won't** + verbo base |
+| If it rains, | I'll stay at home. |
+| If you don't hurry, | you'll miss the bus. |
+
+💡 El orden puede cambiar: *I'll stay at home if it rains.* Con **if** al principio va coma; con if en medio, no.
+
+💡 **Nunca will después de if**: el futuro ya está en la otra parte.
+
+💡 **unless** = if not: *Unless you hurry, you'll be late.* (si no te das prisa…)
+
+💡 En el resultado también vale **can, may, might** o una orden: *If you see him, **call** me.*
+
+💡 **when** = seguro que pasará · **if** = puede que pase: *When I get home, I'll call you.* · *If I have time, I'll call you.*
+
+**Ejemplos**
+- *If it rains, I'll stay at home.* → Si llueve, me quedaré en casa.
+- *If you study, you'll pass the exam.* → Si estudias, aprobarás el examen.
+- *She won't come if she's tired.* → Ella no vendrá si está cansada.
+- *What will you do if you lose your job?* → ¿Qué harás si pierdes tu trabajo?
+- *If you see Ana, tell her to call me.* → Si ves a Ana, dile que me llame. (orden)
+
+**Errores típicos**
+- ✖ *If it will rain, …* → ✔ *If it **rains**, …* (después de if, presente)
+- ✖ *If he come, …* → ✔ *If he **comes**, …* (he/she/it + -s también aquí)
+- ✖ *If it rains, I stay at home.* → ✔ *…, I**'ll** stay at home.* (resultado futuro = will)
+- ✖ *Unless you don't hurry, …* → ✔ *Unless you **hurry**, …* (unless ya es negativo)
+- ✖ *When it will be ready, …* → ✔ *When it**'s** ready, …* (con when, también presente)
+
+### Futuro con 'be going to'
+Planes e intenciones.
+
+**Resumen**
+- **Planes e intenciones** que ya decidiste **antes** de hablar.
+- **Predicciones con evidencia**: ves algo ahora que te lo indica.
+- Estructura: **am / is / are + going to** + verbo base. Igual que el español "voy a…".
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **am/is/are going to** + verbo base | I'm going to travel. |
+| Negativa | sujeto + **am not/isn't/aren't going to** + verbo base | She isn't going to come. |
+| Pregunta | **Am/Is/Are** + sujeto + **going to** + verbo base? | Are you going to call him? |
+| Respuesta corta | Yes, + sujeto + am/is/are. / No, + sujeto + 'm not/isn't/aren't. | Yes, I am. / No, she isn't. |
+| Pregunta wh- | wh- + **am/is/are** + sujeto + **going to** + verbo base? | What are you going to do? |
+
+🔊 Pronunciación: en el habla informal suena **"gonna"**: *I'm gonna call you.* Úsalo al hablar, no en textos formales.
+
+💡 **going to** = plan ya decidido · **will** = decisión en el momento:
+- *I'm going to buy a new laptop.* → ya lo había decidido.
+- *The phone is ringing. — I'll get it!* → lo decido ahora.
+
+**Ejemplos**
+- *I'm going to visit my parents this weekend.* → Voy a visitar a mis padres este fin de semana.
+- *She's going to start a new job next month.* → Ella va a empezar un trabajo nuevo el mes que viene.
+- *We aren't going to buy a new car.* → No vamos a comprar un auto nuevo.
+- *What are you going to do tonight?* → ¿Qué vas a hacer esta noche?
+- *Look at those clouds! It's going to rain.* → ¡Mira esas nubes! Va a llover. (predicción con evidencia)
+
+**Errores típicos**
+- ✖ *I going to travel.* → ✔ *I'**m** going to travel.* (falta am/is/are)
+- ✖ *I'm going to visiting.* → ✔ *I'm going to **visit**.* (verbo base, sin -ing)
+- ✖ *I'm go to travel.* → ✔ *I'm **going** to travel.* (going, no go)
+- ✖ *You going to come?* → ✔ ***Are** you going to come?* (pregunta: auxiliar primero)
+- ✖ *I'm gonna send the report.* (en un email) → ✔ *I'm **going to** send the report.* (gonna solo al hablar)
+
+### Preguntas con 'How much / How many'
+Preguntar sobre cantidad.
+
+**Resumen**
+- **How many** + sustantivo **plural** (contable) → cuántos/as.
+- **How much** + sustantivo **incontable** → cuánto/a.
+- **How much** también pregunta el **precio**.
+
+**Regla rápida**
+
+| Uso | Estructura | Ejemplo |
+|---|---|---|
+| Contables | **How many** + plural + auxiliar + sujeto + verbo? | How many brothers do you have? |
+| Incontables | **How much** + sustantivo + auxiliar + sujeto + verbo? | How much water do you drink? |
+| Con there | **How many / How much** + sustantivo + **are / is there**? | How many people are there? · How much milk is there? |
+| Precio | **How much is / are** + cosa? · How much **does** it **cost**? | How much is this shirt? |
+| Sin sustantivo (ya se sabe) | **How much / How many** + auxiliar + sujeto + verbo? | How many do you want? |
+
+💡 Truco: ¿se puede contar (1, 2, 3…)? → **many**. ¿No se puede? → **much**.
+
+💡 Respuestas: *a lot* (mucho/s) · *not many / not much* (no mucho/s) · *none* (ninguno).
+
+💡 En frases **afirmativas** se usa **a lot of**, no *much*: *I have a lot of work.*
+
+**Ejemplos**
+- *How many languages do you speak?* → ¿Cuántos idiomas hablas?
+- *How much time do we have?* → ¿Cuánto tiempo tenemos?
+- *How many people are there in your team?* → ¿Cuántas personas hay en tu equipo?
+- *How much is this coffee?* → ¿Cuánto cuesta este café?
+- *How much money did you spend?* → ¿Cuánto dinero gastaste?
+
+**Errores típicos**
+- ✖ *How many money?* → ✔ *How **much** money?* (money es incontable)
+- ✖ *How much people?* → ✔ *How **many** people?* (people es plural)
+- ✖ *How many brother do you have?* → ✔ *How many brother**s**…?* (many + plural)
+- ✖ *How much costs this?* → ✔ *How much **does** this **cost**?* / *How much **is** this?* (falta el auxiliar)
+- ✖ *I have much work.* → ✔ *I have **a lot of** work.* (afirmativa: a lot of)
+
+### Presente perfecto simple
+Pasado conectado al presente.
+
+**Resumen**
+- Algo del pasado que **conecta con el ahora**: experiencias, resultados, cosas que siguen, cosas recientes.
+- Estructura: **have / has** + **participio** (3ª forma del verbo: *worked, seen, been*).
+- Si dices **cuándo** (*yesterday, in 2020, last week*) → pasado simple, no presente perfecto.
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **have/has** + participio | I've finished. / She's worked here for two years. |
+| Negativa | sujeto + **haven't/hasn't** + participio | I haven't seen it. |
+| Pregunta | **Have/Has** + sujeto + participio? | Have you ever been to London? |
+| Respuesta corta | Yes, + sujeto + have/has. / No, + sujeto + haven't/hasn't. | Yes, I have. / No, she hasn't. |
+| Pregunta wh- | wh- + **have/has** + sujeto + participio? | How long have you lived here? |
+
+📚 Participios irregulares: [ENGLISH_REGULAR_IRREGULAR.md](ENGLISH_REGULAR_IRREGULAR.md)
+
+**Palabras clave**
+
+| Palabra | Significa | Ejemplo |
+|---|---|---|
+| ever | alguna vez (preguntas) | Have you ever tried sushi? |
+| never | nunca | I've never been to Japan. |
+| just | acabar de | I've just arrived. |
+| already | ya (afirmativa) | I've already eaten. |
+| yet | ¿ya? (pregunta) · todavía no (negativa); va al final | Have you finished yet? · I haven't finished yet. |
+| for | durante (cantidad de tiempo) | for two years, for a week |
+| since | desde (momento de inicio) | since 2020, since Monday |
+
+**Presente perfecto vs pasado simple**
+- *I've been to Mexico.* → alguna vez en mi vida, no digo cuándo.
+- *I went to Mexico last year.* → digo cuándo: pasado simple.
+
+💡 *been* vs *gone*: *She has **been** to Paris.* (fue y volvió) · *She has **gone** to Paris.* (está allí ahora)
+
+💡 Con acciones que todavía siguen y se quiere marcar la duración, se usa el continuo: *How long have you been studying English?* (ver chunk D2.4 en [ENGLISH_CHUNK.md](ENGLISH_CHUNK.md)).
+
+**Ejemplos**
+- *I've lived here for five years.* → Vivo aquí desde hace cinco años.
+- *Have you ever been to London?* → ¿Has estado alguna vez en Londres?
+- *She has just finished the report.* → Ella acaba de terminar el informe.
+- *We haven't decided yet.* → Todavía no hemos decidido.
+- *I've lost my keys.* → He perdido las llaves. (resultado: ahora no las tengo)
+
+**Errores típicos**
+- ✖ *I have seen him yesterday.* → ✔ *I **saw** him yesterday.* (con cuándo: pasado simple)
+- ✖ *I live here since 2020.* → ✔ *I**'ve lived** here since 2020.* (sigue hasta ahora: presente perfecto)
+- ✖ *since five years* → ✔ ***for** five years* (cantidad de tiempo = for)
+- ✖ *She have finished.* → ✔ *She **has** finished.* (he/she/it → has)
+- ✖ *I have went.* → ✔ *I have **gone**.* (participio, no pasado)
+
+### Segundo condicional
+Presente y futuro irreales.
+
+**Resumen**
+- Situaciones **imaginarias o poco probables**, ahora o en el futuro.
+- **If** + pasado simple, **would** + verbo base.
+- En español: *Si tuviera dinero, viajaría.* → *If I had money, I'd travel.*
+
+**Regla rápida**
+
+| Condición | Resultado |
+|---|---|
+| **If** + pasado simple | **would / wouldn't** + verbo base |
+| If I had more money, | I'd travel more. |
+| If she lived closer, | we'd see her more often. |
+
+💡 El pasado aquí **no habla del pasado**: indica que es imaginario (*If I had* = si tuviera, ahora).
+
+💡 **If I were you, I'd…** → para dar consejos (yo que tú…). Con *if*, se usa **were** para todas las personas.
+
+💡 **Nunca would después de if**, igual que en el primer condicional.
+
+💡 También vale **could / might** en el resultado: *If I had time, I could help you.*
+
+**Primer vs segundo condicional**
+- *If I win the match, I'll celebrate.* → es posible (primer condicional).
+- *If I won the lottery, I'd buy a house.* → es imaginario (segundo condicional).
+
+**Ejemplos**
+- *If I had more time, I'd learn to play the guitar.* → Si tuviera más tiempo, aprendería a tocar la guitarra.
+- *If I were you, I'd take the job.* → Yo que tú, aceptaría el trabajo.
+- *What would you do if you won the lottery?* → ¿Qué harías si ganaras la lotería?
+- *If I lived near the beach, I'd go swimming every day.* → Si viviera cerca de la playa, iría a nadar todos los días.
+- *I'd help you if I could.* → Te ayudaría si pudiera.
+
+**Errores típicos**
+- ✖ *If I would have money, …* → ✔ *If I **had** money, …* (después de if, pasado simple)
+- ✖ *If I have money, I would travel.* → ✔ *If I **had** money, …* (no se mezclan los condicionales)
+- ✖ *If I had money, I will travel.* → ✔ *…, I**'d** travel.* (imaginario = would)
+- ✖ *I would to travel.* → ✔ *I would **travel**.* (would + verbo base, sin to)
+- ✖ *If I was you, …* → ✔ *If I **were** you, …* (en consejos, siempre were)
+
+### Superlativos
+El mejor, el más grande, el más…
+
+**Resumen**
+- Comparar **una cosa con un grupo** (3 o más): el más…, el mejor…
+- Adjetivo corto: **the** + adjetivo**-est**: *the tallest*.
+- Adjetivo largo: **the most** + adjetivo: *the most expensive*.
+
+**Regla rápida**
+
+| Adjetivo | Regla | Ejemplo |
+|---|---|---|
+| 1 sílaba | **the** + **est** | tall → the tallest, cheap → the cheapest |
+| termina en -e | **the** + **st** | nice → the nicest, large → the largest |
+| 1 sílaba: consonante + vocal + consonante | dobla la última letra + **est** | big → the biggest, hot → the hottest |
+| 2 sílabas en -y | y → **iest** | easy → the easiest, happy → the happiest |
+| 2 sílabas o más | **the most** + adjetivo | expensive → the most expensive |
+| irregulares | cambian | good → **the best**, bad → **the worst**, far → **the farthest / furthest** |
+| lo contrario | **the least** + adjetivo | the least expensive (el menos caro) |
+
+**Las tres formas juntas**
+
+| Adjetivo | Comparativo | Superlativo |
+|---|---|---|
+| tall | taller | the tallest |
+| easy | easier | the easiest |
+| expensive | more expensive | the most expensive |
+| good | better | the best |
+| bad | worse | the worst |
+
+💡 Siempre con **the** (o un posesivo: *my best friend*).
+
+💡 Lugar o grupo → **in**: *in the world*, *in my family*, *in the team*. Número de cosas → **of**: *of all*, *of the three*.
+
+💡 Muy común con el presente perfecto: *It's **the best** movie **I've ever seen**.*
+
+💡 **one of the** + superlativo + **plural**: *one of the best restaurants*.
+
+**Ejemplos**
+- *Everest is the highest mountain in the world.* → El Everest es la montaña más alta del mundo.
+- *She's the smartest person in the team.* → Ella es la persona más inteligente del equipo.
+- *This is the most expensive phone in the store.* → Este es el teléfono más caro de la tienda.
+- *It's the best movie I've ever seen.* → Es la mejor película que he visto nunca.
+- *It's one of the biggest cities in Latin America.* → Es una de las ciudades más grandes de Latinoamérica.
+
+**Errores típicos**
+- ✖ *the most tall* → ✔ *the **tallest*** (adjetivo corto: -est)
+- ✖ *the more expensive of all* → ✔ *the **most** expensive of all* (superlativo = most)
+- ✖ *the best of the world* → ✔ *the best **in** the world* ("del mundo" = in the world)
+- ✖ *She is best student.* → ✔ *She is **the** best student.* (falta the)
+- ✖ *one of the best restaurant* → ✔ *one of the best restaurant**s*** (one of + plural)
+
+### Futuro con 'will'
+Predicciones y decisiones futuras.
+
+## B1 · Intermedio
+
+### Have to, need, ought to
+Obligación y necesidad.
+
+### Voz pasiva
+Enfoque en la acción.
+
+### Pasado perfecto simple
+Pasado antes del pasado.
+
+### Pasado perfecto continuo
+Acciones en curso antes de un momento en el pasado.
+
+### Phrasal verbs
+Expresiones comunes para acciones cotidianas.
+
+### Preguntas avanzadas
+Formas avanzadas de preguntas.
+
+### Oraciones de relativo
+Who, which, that.
+
+### Tercer condicional
+Imaginar un pasado diferente.
+
+## B2 · Intermedio alto
+
+### Oraciones hendidas
+Estructuras de énfasis.
+
+### Condicionales
+Todos los tipos de condicional.
+
+### Few, a few, little, a little, none of
+Hablar de cantidades pequeñas o cero.
+
+### Futuro perfecto simple
+Acciones futuras completadas.
+
+### Futuro perfecto continuo
+Duración en el futuro.
+
+### Palabras de enlace
+Conectar ideas.
+
+### Construcciones verbales
+Patrones verbales complejos.
+
+### 'Would rather' y otras estructuras modales
+Preferencias y alternativas.
+
+## C · Avanzado
+
+### Estructuras condicionales avanzadas
+Escenarios 'if' complejos.
+
+### Construcciones pasivas avanzadas
+Enfoque en acciones y procesos.
+
+### Construcciones verbales avanzadas
+Patrones de habla naturales.
+
+### Inversión
+Orden de palabras enfático.
+
+### Modales de deducción y especulación
+Suposiciones y conjeturas.
+
+### Rasgos del habla: elipsis y hedging
+Discurso diplomático.
