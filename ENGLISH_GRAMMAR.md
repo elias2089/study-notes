@@ -640,31 +640,415 @@ El mejor, el más grande, el más…
 ### Futuro con 'will'
 Predicciones y decisiones futuras.
 
+**Resumen**
+- **Decisiones en el momento** de hablar: *I'll have a coffee.*
+- **Predicciones** basadas en tu opinión: *I think it will rain.*
+- **Promesas, ofertas y peticiones**: *I'll call you.* · *I'll help you.* · *Will you help me?*
+- Estructura: **will** + verbo base, igual para todas las personas.
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **will** ('ll) + verbo base | I'll call you. |
+| Negativa | sujeto + **won't** (will not) + verbo base | She won't be late. |
+| Pregunta | **Will** + sujeto + verbo base? | Will you be there? |
+| Respuesta corta | Yes, + sujeto + will. / No, + sujeto + won't. | Yes, I will. / No, I won't. |
+| Pregunta wh- | wh- + **will** + sujeto + verbo base? | When will you arrive? |
+
+🔊 Pronunciación: **won't** suena "wount" (con o) y **want** suena "want". Ojo, cambian el significado: *I won't go* (no iré) · *I want to go* (quiero ir).
+
+💡 Con opiniones se usa mucho **I think / probably**: *I think she'll win.* · *It'll **probably** rain.* · *It **probably won't** rain.*
+
+**Will vs going to vs presente continuo**
+
+| Uso | Forma | Ejemplo |
+|---|---|---|
+| Decisión en el momento | **will** | *The phone is ringing. — I'll get it!* |
+| Plan ya decidido | **going to** | *I'm going to study tonight.* |
+| Plan fijo (con hora, lugar o persona) | **presente continuo** | *I'm meeting Ana at 6.* |
+| Predicción: opinión | **will** | *I think he'll win.* |
+| Predicción: evidencia | **going to** | *Look at him! He's going to fall.* |
+| Promesa u oferta | **will** | *I'll send it today.* · *I'll help you.* |
+
+**Ejemplos**
+- *I'll call you tomorrow.* → Te llamo mañana. (promesa)
+- *I think it will be a great year.* → Creo que será un gran año.
+- *She won't be late.* → Ella no llegará tarde.
+- *Will you help me with this?* → ¿Me ayudas con esto? (petición)
+- *"Tea or coffee?" — "I'll have coffee, thanks."* → "¿Té o café?" — "Tomaré café, gracias." (decisión en el momento)
+
+**Errores típicos**
+- ✖ *I will to call you.* → ✔ *I will **call** you.* (will + verbo base, sin to)
+- ✖ *She wills come.* → ✔ *She **will** come.* (will no lleva -s)
+- ✖ *I don't will go.* → ✔ *I **won't** go.* (negativa = won't, sin do)
+- ✖ *I call you tomorrow.* (promesa) → ✔ *I**'ll** call you tomorrow.* (promesa = will)
+- ✖ *The phone is ringing. I'm going to answer.* → ✔ *I**'ll** get it!* (decisión en el momento = will)
+
 ## B1 · Intermedio
 
 ### Have to, need, ought to
 Obligación y necesidad.
 
+**Resumen**
+- **have to** → tener que (obligación, normalmente de fuera: reglas, trabajo).
+- **need to** → necesitar, hacer falta.
+- **ought to** → debería (consejo; igual que *should*).
+- **must** → deber (obligación que sientes tú, o reglas escritas).
+
+**Regla rápida**
+
+| Verbo | Afirmativa | Negativa | Pregunta | Pasado |
+|---|---|---|---|---|
+| have to | I have to / she **has** to | I **don't have to** | **Do** you have to…? | **had to** |
+| need to | I need to / she **needs** to | I **don't need to** | **Do** you need to…? | **needed to** |
+| ought to | you ought to | you **ought not to** | (se usa *Should I…?*) | — |
+| must | I must | I **mustn't** | Must I…? (poco usado) | **had to** |
+
+💡 *have to* y *need to* funcionan como verbos normales: usan **do/does/did** y llevan **-s** con he/she/it.
+
+💡 *must* y *should* van **sin to**; *have to*, *need to* y *ought to* van **con to**.
+
+**Las negativas cambian el significado**
+
+| Negativa | Significa | Ejemplo |
+|---|---|---|
+| **don't have to** | no es necesario (puedes si quieres) | *You don't have to come.* |
+| **don't need to** | no hace falta | *You don't need to pay.* |
+| **mustn't** | está prohibido | *You mustn't smoke here.* |
+| **ought not to / shouldn't** | no deberías | *You shouldn't work so late.* |
+
+**Ejemplos**
+- *I have to wake up early tomorrow.* → Tengo que levantarme temprano mañana.
+- *She doesn't have to work on Fridays.* → Ella no tiene que trabajar los viernes.
+- *Do we need to bring anything?* → ¿Necesitamos traer algo?
+- *You ought to talk to your manager.* → Deberías hablar con tu jefe.
+- *I had to stay late yesterday.* → Tuve que quedarme hasta tarde ayer.
+
+**Errores típicos**
+- ✖ *She have to work.* → ✔ *She **has** to work.* (he/she/it → has)
+- ✖ *I must to go.* → ✔ *I must **go**.* (must sin to)
+- ✖ *You don't have to smoke here.* (prohibido) → ✔ *You **mustn't** smoke here.* (don't have to = no es necesario)
+- ✖ *I must work yesterday.* → ✔ *I **had to** work yesterday.* (must no tiene pasado)
+- ✖ *You ought see a doctor.* → ✔ *You ought **to** see a doctor.* (ought + to)
+
 ### Voz pasiva
 Enfoque en la acción.
+
+**Resumen**
+- Lo importante es **la acción o la cosa**, no quién lo hace (no se sabe, es obvio o no importa).
+- Estructura: **be** + **participio**. Solo cambia *be*; el participio no cambia.
+- Si quieres decir quién lo hizo: **by** + persona.
+
+**De activa a pasiva**
+- *Someone stole my phone.* → *My phone **was stolen**.*
+- *García Márquez wrote this book.* → *This book **was written by** García Márquez.*
+
+**Regla rápida**
+
+| Tiempo | Estructura | Ejemplo |
+|---|---|---|
+| Presente simple | **am/is/are** + participio | English is spoken here. |
+| Pasado simple | **was/were** + participio | The house was built in 1990. |
+| Presente continuo | **am/is/are being** + participio | The road is being repaired. |
+| Presente perfecto | **have/has been** + participio | The email has been sent. |
+| Futuro | **will be** + participio | It will be finished tomorrow. |
+| Con modales | **can/must/should be** + participio | It must be done today. |
+
+📚 Participios irregulares: [ENGLISH_REGULAR_IRREGULAR.md](ENGLISH_REGULAR_IRREGULAR.md)
+
+💡 Muchas frases con **"se"** en español son pasivas en inglés: *Se habla inglés* → *English **is spoken***. · *Se vende* → *For sale* / *It's sold*.
+
+💡 Preguntas: el auxiliar (*be*) va primero: *Was it sent?* · *Where was it made?*
+
+**Ejemplos**
+- *Spanish is spoken in 20 countries.* → Se habla español en 20 países.
+- *My bike was stolen last night.* → Me robaron la bici anoche.
+- *The report has been sent.* → El informe ya se ha enviado.
+- *The meeting will be held on Monday.* → La reunión se celebrará el lunes.
+- *This app was made by a small team.* → Esta app la hizo un equipo pequeño.
+
+**Errores típicos**
+- ✖ *The house was build in 1990.* → ✔ *The house was **built**…* (participio, no verbo base)
+- ✖ *The email sent yesterday.* → ✔ *The email **was** sent yesterday.* (falta be)
+- ✖ *written from Cervantes* → ✔ *written **by** Cervantes* ("por" = by)
+- ✖ *Is spoken English here.* → ✔ ***English is spoken** here.* (la cosa va primero, como sujeto)
+- ✖ *I was stolen my phone.* → ✔ ***My phone** was stolen.* (lo robado es el sujeto, no tú)
 
 ### Pasado perfecto simple
 Pasado antes del pasado.
 
+**Resumen**
+- Una acción que pasó **antes de otra acción pasada**.
+- Estructura: **had** + **participio**, igual para todas las personas.
+- En español: *había + participio*: *Cuando llegué, el tren ya **había salido**.*
+
+**Línea de tiempo**
+- 1º → *the train **had left*** (había salido) · 2º → *I **arrived*** (llegué) · ahora.
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **had** ('d) + participio | I'd finished. |
+| Negativa | sujeto + **hadn't** + participio | She hadn't slept. |
+| Pregunta | **Had** + sujeto + participio? | Had you eaten? |
+| Respuesta corta | Yes, + sujeto + had. / No, + sujeto + hadn't. | Yes, I had. / No, I hadn't. |
+| Pregunta wh- | wh- + **had** + sujeto + participio? | What had happened? |
+
+📚 Participios irregulares: [ENGLISH_REGULAR_IRREGULAR.md](ENGLISH_REGULAR_IRREGULAR.md)
+
+**Palabras frecuentes**: *already, just, never… before, when, after, by the time* (para cuando).
+
+**Pasado simple vs pasado perfecto**
+- *When I arrived, the train **left**.* → llegué y entonces salió.
+- *When I arrived, the train **had left**.* → ya había salido antes de que llegara.
+
+💡 Si el orden ya está claro con *after / before*, el pasado simple también vale: *After I finished, I left.*
+
+💡 **'d** puede ser *had* o *would*: mira el verbo. *I'd **finished*** (participio → had) · *I'd **finish*** (verbo base → would).
+
+**Ejemplos**
+- *When I arrived, the meeting had already started.* → Cuando llegué, la reunión ya había empezado.
+- *I had never seen the sea before that trip.* → Nunca había visto el mar antes de ese viaje.
+- *She was tired because she hadn't slept well.* → Estaba cansada porque no había dormido bien.
+- *Had you eaten before you came?* → ¿Habías comido antes de venir?
+- *By the time we got there, everyone had left.* → Para cuando llegamos, todos se habían ido.
+
+**Errores típicos**
+- ✖ *When I arrived, the train already left.* → ✔ *…, the train **had** already **left**.* (pasó antes: had)
+- ✖ *I had saw it.* → ✔ *I had **seen** it.* (participio, no pasado)
+- ✖ *Did you had eaten?* → ✔ ***Had** you eaten?* (la pregunta se hace con had, sin did)
+- ✖ *I had finished it yesterday.* (sin otra acción) → ✔ *I **finished** it yesterday.* (una sola acción: pasado simple)
+- ✖ *By the time I arrived, they left.* → ✔ *…, they **had left**.* (by the time + pasado perfecto)
+
 ### Pasado perfecto continuo
 Acciones en curso antes de un momento en el pasado.
+
+**Resumen**
+- Una acción que **duró un tiempo** antes de otro momento del pasado.
+- Sirve para marcar la **duración** o para explicar la **causa** de algo que se veía en el pasado.
+- Estructura: **had been** + verbo**-ing**.
+- En español: *llevaba + gerundio*: *Llevaba una hora esperando cuando llegó.*
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **had been** + verbo-ing | I'd been working. |
+| Negativa | sujeto + **hadn't been** + verbo-ing | She hadn't been sleeping well. |
+| Pregunta | **Had** + sujeto + **been** + verbo-ing? | Had you been waiting long? |
+| Respuesta corta | Yes, + sujeto + had. / No, + sujeto + hadn't. | Yes, I had. / No, I hadn't. |
+| Pregunta wh- | wh- + **had** + sujeto + **been** + verbo-ing? | How long had you been waiting? |
+
+💡 Con duración se usa **for / since**, igual que en el presente perfecto: *for an hour*, *since 2015*.
+
+💡 **Causa de algo visible**: *She was tired because she **had been running**.*
+
+💡 **Verbos de estado** no van en -ing: *I **had known** him for years.* (no *had been knowing*)
+
+**Simple vs continuo**
+- *I **had read** the book.* → terminado, importa el resultado.
+- *I **had been reading** for two hours.* → importa la actividad y cuánto duró.
+
+**Ejemplos**
+- *I had been waiting for an hour when she arrived.* → Llevaba una hora esperando cuando llegó.
+- *They had been working there since 2015 when the company closed.* → Llevaban trabajando allí desde 2015 cuando cerró la empresa.
+- *Her eyes were red because she had been crying.* → Tenía los ojos rojos porque había estado llorando.
+- *How long had you been living there?* → ¿Cuánto tiempo llevabas viviendo allí?
+- *We hadn't been talking for long when the phone rang.* → No llevábamos mucho rato hablando cuando sonó el teléfono.
+
+**Errores típicos**
+- ✖ *I was waiting for an hour when she arrived.* → ✔ *I **had been waiting** for an hour…* (duración antes de otro momento)
+- ✖ *I had been wait.* → ✔ *I had been **waiting**.* (falta -ing)
+- ✖ *I had being working.* → ✔ *I had **been** working.* (been, no being)
+- ✖ *She had been knowing him for years.* → ✔ *She **had known** him…* (verbo de estado)
+- ✖ *since two hours* → ✔ ***for** two hours* (cantidad de tiempo = for)
 
 ### Phrasal verbs
 Expresiones comunes para acciones cotidianas.
 
+**Resumen**
+- **Verbo + partícula** (*up, out, off, on, down, over…*) = un significado **nuevo**.
+- El significado no suele ser literal: *give up* = rendirse, dejar (no "dar arriba").
+- Hay 3 tipos según dónde va el objeto.
+
+📚 Lista completa con ejemplos: [ENGLISH_PHRASAL.md](ENGLISH_PHRASAL.md)
+
+**Regla rápida**
+
+| Tipo | Regla | Ejemplo |
+|---|---|---|
+| ✂️ Separable | el objeto puede ir en medio o al final; **un pronombre siempre va en medio** | turn off the light · turn the light off · turn **it** off |
+| 🔒 No separable | el objeto siempre va **después** | look after the kids · look after **them** |
+| 💬 Sin objeto | no lleva objeto | The plane took off. · Grow up! |
+| 3 palabras | siempre juntas, objeto al final | run out of milk · get along with her · look forward to it |
+
+💡 Se conjuga **solo el verbo**; la partícula no cambia: *She **gave** up.* · *She **has given** up.* · *She **is giving** up.*
+
+💡 Un phrasal verb puede tener **varios significados**: *take off* = despegar / quitarse (ropa).
+
+💡 Son más **informales** que su sinónimo de una palabra: *find out* ≈ discover · *put off* ≈ postpone. Al hablar, suenan más naturales.
+
+💡 ***look forward to*** + verbo**-ing**: *I look forward to **hearing** from you.* (aquí *to* es preposición)
+
+**Ejemplos**
+- *Can you turn it off, please?* → ¿Puedes apagarlo, por favor?
+- *I'm looking for my keys.* → Estoy buscando mis llaves.
+- *She gave up smoking last year.* → Ella dejó de fumar el año pasado.
+- *We ran out of coffee.* → Se nos acabó el café.
+- *I look forward to hearing from you.* → Quedo a la espera de tu respuesta.
+
+**Errores típicos**
+- ✖ *turn off it* → ✔ *turn **it** off* (pronombre en medio)
+- ✖ *look the kids after* → ✔ *look after the kids* (no separable)
+- ✖ *She gived up.* → ✔ *She **gave** up.* (se conjuga el verbo)
+- ✖ *We ran out milk.* → ✔ *We ran out **of** milk.* (3 palabras: no olvides la última)
+- ✖ *I look forward to hear from you.* → ✔ *…to **hearing** from you.* (look forward to + -ing)
+
 ### Preguntas avanzadas
 Formas avanzadas de preguntas.
+
+**Resumen**
+- **Preguntas indirectas**: más educadas; el orden vuelve a ser normal.
+- **Question tags**: el "¿verdad?" / "¿no?" del final.
+- **Preguntas negativas**: para mostrar sorpresa o esperar un sí.
+- **Preposición al final**: *Who are you talking to?*
+
+**1. Preguntas indirectas**
+Inicio + palabra wh- (o **if**) + **sujeto + verbo** (orden normal, sin do/does/did).
+Inicios: *Could you tell me…? · Do you know…? · I wonder… · I'd like to know…*
+
+| Directa | Indirecta |
+|---|---|
+| Where **is the station**? | Could you tell me where **the station is**? |
+| What time **does it start**? | Do you know what time **it starts**? |
+| **Is he** coming? | Do you know **if he's** coming? (sí/no → if / whether) |
+
+**2. Question tags**
+Afirmativa → tag **negativo** · Negativa → tag **afirmativo**. Se usa el mismo auxiliar de la frase.
+
+| Frase | Tag |
+|---|---|
+| You're coming, | aren't you? |
+| She works here, | doesn't she? |
+| You didn't call, | did you? |
+| They can swim, | can't they? |
+
+💡 Casos especiales: *I'm late, **aren't I**?* · *Let's go, **shall we**?*
+
+🔊 Entonación: **baja** al final = solo confirmas · **sube** = es una pregunta de verdad.
+
+**3. Preguntas negativas**
+Sorpresa o esperar un sí: *Don't you like it?* · *Isn't it beautiful?*
+
+💡 Responde según el hecho y añade el auxiliar para que quede claro: *Yes, I **do**.* (sí me gusta) · *No, I **don't**.* (no me gusta)
+
+**4. Preposición al final**
+*Who are you talking **to**?* · *What are you looking **for**?* · *What is it **about**?*
+
+**Ejemplos**
+- *Could you tell me where the bathroom is?* → ¿Podría decirme dónde está el baño?
+- *Do you know if the store is open?* → ¿Sabes si la tienda está abierta?
+- *It's a nice day, isn't it?* → Hace un día bonito, ¿verdad?
+- *Don't you want to come?* → ¿No quieres venir?
+- *What are you thinking about?* → ¿En qué estás pensando?
+
+**Errores típicos**
+- ✖ *Could you tell me where is the station?* → ✔ *…where **the station is**?* (indirecta: orden normal)
+- ✖ *Do you know what time does it start?* → ✔ *…what time **it starts**?* (indirecta: sin does)
+- ✖ *Do you know he's coming?* → ✔ *Do you know **if** he's coming?* (sí/no → if)
+- ✖ *You're coming, isn't it?* → ✔ *You're coming, **aren't you**?* (el tag usa el mismo auxiliar y sujeto)
+- ✖ *About what are you talking?* → ✔ *What are you talking **about**?* (preposición al final)
 
 ### Oraciones de relativo
 Who, which, that.
 
+**Resumen**
+- Sirven para **unir dos frases** y dar información sobre un sustantivo.
+- **who** = personas · **which** = cosas · **that** = personas o cosas.
+- Todos traducen el "que" (o "el/la que", "cuyo", "donde") del español.
+
+**Regla rápida**
+
+| Palabra | Para | Ejemplo |
+|---|---|---|
+| **who** | personas | The man **who** called you is my boss. |
+| **which** | cosas, animales | The book **which** I read was great. |
+| **that** | personas o cosas (sin comas) | The car **that** I bought is red. |
+| **where** | lugares | This is the café **where** we met. |
+| **whose** | posesión (cuyo) | She's the girl **whose** dad is a doctor. |
+| **when** | tiempo | I remember the day **when** we met. |
+
+**Con comas o sin comas**
+- **Sin comas** (información necesaria): *My brother **who** lives in Madrid is a doctor.* → tengo varios hermanos; hablo del de Madrid. Aquí vale *that*.
+- **Con comas** (información extra): *My brother**, who** lives in Madrid**,** is a doctor.* → solo tengo uno. Aquí **no** vale *that*.
+
+💡 Si el relativo es el **objeto**, se puede quitar: *The book **(that)** I read.* Si es el **sujeto**, no: *The man **who** called.*
+
+💡 La preposición puede ir al final: *The house I grew up **in**.* · *The person I was talking **to**.*
+
+💡 **what** = "lo que", no es relativo: *That's **what** I want.* (eso es lo que quiero)
+
+**Ejemplos**
+- *The woman who lives next door is a nurse.* → La mujer que vive al lado es enfermera.
+- *This is the app I told you about.* → Esta es la app de la que te hablé.
+- *Madrid, which is the capital of Spain, is very big.* → Madrid, que es la capital de España, es muy grande.
+- *That's the restaurant where we had dinner.* → Ese es el restaurante donde cenamos.
+- *I have a friend whose sister is an actress.* → Tengo un amigo cuya hermana es actriz.
+
+**Errores típicos**
+- ✖ *The man which called you…* → ✔ *The man **who** called you…* (personas = who)
+- ✖ *The book that I read it…* → ✔ *The book that I read…* (no repitas el objeto)
+- ✖ *My mom, that lives in Lima, …* → ✔ *My mom, **who** lives in Lima, …* (con comas, no that)
+- ✖ *I don't know that you want.* → ✔ *I don't know **what** you want.* ("lo que" = what)
+- ✖ *the man who his car was stolen* → ✔ *the man **whose** car was stolen* (posesión = whose)
+
 ### Tercer condicional
 Imaginar un pasado diferente.
+
+**Resumen**
+- Imaginar un **pasado que no ocurrió** y su resultado: arrepentimientos, críticas, alivio.
+- **If** + **had** + participio, **would have** + participio.
+- En español: *Si lo hubiera sabido, habría venido.* → *If I had known, I would have come.*
+
+**Regla rápida**
+
+| Condición | Resultado |
+|---|---|
+| **If** + had + participio | **would have / wouldn't have** + participio |
+| If I had known, | I would have come. |
+| If she hadn't missed the bus, | she wouldn't have been late. |
+
+📚 Participios irregulares: [ENGLISH_REGULAR_IRREGULAR.md](ENGLISH_REGULAR_IRREGULAR.md)
+
+🔊 Pronunciación: *would have* suena **"would've"** ("wúdov"). Y **'d** sirve para los dos: *If I**'d** known, I**'d** have come.* (had · would)
+
+💡 **Nunca would después de if**, igual que en los otros condicionales.
+
+💡 También vale **could have / might have**: *If I had studied, I **could have** passed.*
+
+**Los tres condicionales juntos**
+
+| Tipo | Estructura | Ejemplo |
+|---|---|---|
+| 1º · futuro real | If + presente, **will** + verbo | If it rains, I'll stay home. |
+| 2º · presente/futuro imaginario | If + pasado, **would** + verbo | If it rained, I'd stay home. |
+| 3º · pasado imaginario | If + **had** + participio, **would have** + participio | If it had rained, I'd have stayed home. |
+
+**Ejemplos**
+- *If I had known, I would have called you.* → Si lo hubiera sabido, te habría llamado.
+- *If we had left earlier, we wouldn't have missed the flight.* → Si hubiéramos salido antes, no habríamos perdido el vuelo.
+- *She would have passed if she had studied more.* → Habría aprobado si hubiera estudiado más.
+- *What would you have done if you had lost your job?* → ¿Qué habrías hecho si hubieras perdido el trabajo?
+- *If it hadn't rained, we could have gone to the beach.* → Si no hubiera llovido, podríamos haber ido a la playa.
+
+**Errores típicos**
+- ✖ *If I would have known, …* → ✔ *If I **had** known, …* (después de if, had)
+- ✖ *If I knew, I would have come.* → ✔ *If I **had known**, …* (pasado imaginario: had + participio)
+- ✖ *I would have went.* → ✔ *I would have **gone**.* (participio, no pasado)
+- ✖ *I would of come.* → ✔ *I would **have** come.* (suena "would've", pero se escribe have)
+- ✖ *If I had know, …* → ✔ *If I had **known**, …* (falta el participio)
 
 ## B2 · Intermedio alto
 
