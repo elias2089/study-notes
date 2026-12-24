@@ -1,5 +1,7 @@
 # English chunks
 
+> ✚ = bloque añadido después.
+
 ## Day 1
 
 > Bloques sacados de 21 frases de mi día: paseo con el perro, horarios, lo que veo en el parque, trabajo y conversaciones.
@@ -242,6 +244,15 @@ Junta dos o tres bloques para hablar con fluidez:
 - *What if we watch an action movie after dinner?* → ¿Y si vemos una película de acción después de cenar?
 - *How about we call it a day and go to sleep?* → ¿Qué tal si damos el día por terminado y nos vamos a dormir?
 
+### Bloque 22 ✚ · I'm about to [verbo en forma base]...
+- **¿Para qué se usa?** Para decir que vas a hacer algo ya mismo, en un momento, en casa o en el trabajo (equivale a "Estoy a punto de...").
+- **Estructura gramatical:** *Be about to* + verbo en forma base; solo cambia *be*: *I'm / she's / we're about to*. En pasado, *I was about to* (estaba a punto de… cuando…). ❌ *I'm about to going.* Lo contrario, "acabo de", es *I've just* + participio.
+
+**Ejemplos**
+- *I'm about to give our daughter a bath, can I call you back?* → Estoy a punto de bañar a nuestra hija, ¿te llamo luego?
+- *We're about to have dinner.* → Estamos a punto de cenar.
+- *I was about to call you when you texted me.* → Estaba a punto de llamarte cuando me escribiste.
+
 ## Bloques fijos · Fase 2: Reuniones y trabajo remoto (entorno tech)
 
 ### Bloque 7 · I'm running into an issue with [sustantivo / verbo en -ing]...
@@ -297,6 +308,60 @@ Junta dos o tres bloques para hablar con fluidez:
 - *Could you walk me through how to reproduce this bug?* → ¿Podrías explicarme paso a paso cómo reproducir este bug?
 - *Could you walk me through your changes in this PR?* → ¿Podrías explicarme paso a paso tus cambios en este PR?
 - *Could you walk me through what happens when a user logs in?* → ¿Podrías explicarme paso a paso qué pasa cuando un usuario inicia sesión?
+
+### Bloque 23 ✚ · Sorry, you're on mute. / Sorry, you're breaking up.
+- **¿Para qué se usa?** Para avisar en una videollamada de que no se oye a la otra persona: tiene el micrófono silenciado o la conexión falla.
+- **Estructura gramatical:** *On mute* = con el micrófono silenciado (❌ *in mute*). *Break up* aquí = cortarse el audio; va en presente continuo porque pasa ahora. Si el problema es tuyo: *Can you hear me?* / *I think I'm breaking up.*
+
+**Ejemplos**
+- *Sorry, you're on mute.* → Perdón, tienes el micro silenciado.
+- *Sorry, you're breaking up. Could you say that again?* → Perdón, se te corta. ¿Puedes repetirlo?
+- *Can you hear me okay? I think my connection is unstable.* → ¿Me escuchas bien? Creo que mi conexión está inestable.
+
+### Bloque 24 ✚ · Sorry to interrupt, but [sujeto + verbo]... / Can I jump in here?
+- **¿Para qué se usa?** Para pedir la palabra en una reunión sin sonar brusco (equivale a "Perdón que interrumpa, pero..." / "¿Puedo decir algo?").
+- **Estructura gramatical:** *Sorry to* + verbo en forma base (o *sorry for* + *-ing*): ❌ *Sorry for interrupt.* Después de *but* va una oración normal. *Jump in* = meterse en la conversación (phrasal verb).
+
+**Ejemplos**
+- *Sorry to interrupt, but I think we're missing something.* → Perdón que interrumpa, pero creo que se nos escapa algo.
+- *Can I jump in here? I worked on that feature last month.* → ¿Puedo decir algo? Trabajé en esa funcionalidad el mes pasado.
+- *Sorry to interrupt, but we only have five minutes left.* → Perdón que interrumpa, pero solo nos quedan cinco minutos.
+
+### Bloque 25 ✚ · Let me share my screen. / Does that make sense?
+- **¿Para qué se usa?** Para mostrar algo en una llamada y comprobar que te entendieron cuando explicas (equivale a "Déjame compartir pantalla" / "¿Se entiende?").
+- **Estructura gramatical:** *Let me* + verbo en forma base. *Does that make sense?* lleva *does* porque *that* es el sujeto. Es más amable que *Do you understand?*, que puede sonar brusco. Respuesta: *Yes, that makes sense.* / *Makes sense.*
+
+**Ejemplos**
+- *Let me share my screen so you can see the error.* → Déjame compartir pantalla para que veas el error.
+- *So the token expires after one hour. Does that make sense?* → Entonces el token caduca después de una hora. ¿Se entiende?
+- *Can you see my screen now?* → ¿Ves mi pantalla ahora?
+
+### Bloque 26 ✚ · It should be ready by [hora / día]...
+- **¿Para qué se usa?** Para dar una estimación de cuándo estará terminado algo, sin prometerlo al cien por cien (equivale a "Debería estar listo para...").
+- **Estructura gramatical:** *Should be* + adjetivo (*ready, done, fixed*). *By* + momento = como muy tarde; ❌ *until Friday* (ver *Futuro perfecto simple* en ENGLISH_GRAMMAR.md). Más seguro: *It will be ready by…*; con más duda: *It might be ready by…*
+
+**Ejemplos**
+- *It should be ready by Friday.* → Debería estar listo para el viernes.
+- *The fix should be done by the end of the day.* → El arreglo debería estar listo para el final del día.
+- *It should be ready by 3, but I'll let you know if anything changes.* → Debería estar listo para las 3, pero te aviso si algo cambia.
+
+### Bloque 27 ✚ · Can we push this to [día]? / Does [hora / día] work for you?
+- **¿Para qué se usa?** Para mover una reunión o una entrega y proponer otro momento (equivale a "¿Podemos pasarlo al...?" / "¿Te viene bien...?").
+- **Estructura gramatical:** *Push (back) to* + día = aplazar. *Does* + momento + *work for you?*: el momento es el sujeto, sin preposición. ❌ *Is good for you Monday?* Respuesta: *That works for me.* / *Works for me.*
+
+**Ejemplos**
+- *Can we push the meeting to Thursday?* → ¿Podemos pasar la reunión al jueves?
+- *Does 4 p.m. work for you?* → ¿Te viene bien a las 4?
+- *Tomorrow doesn't work for me. How about Wednesday?* → Mañana no me viene bien. ¿Qué tal el miércoles?
+
+### Bloque 28 ✚ · I'll keep you posted [on + sustantivo].
+- **¿Para qué se usa?** Para cerrar una actualización prometiendo que avisarás de las novedades (equivale a "Te mantengo al tanto"). Va bien con *get back to you* (Bloque 10).
+- **Estructura gramatical:** *Keep* + persona + *posted* (siempre *posted*). El tema va con `on`: *on the deploy*. Variantes: *I'll keep you updated.* / *I'll let you know.*
+
+**Ejemplos**
+- *I'll keep you posted on the deploy.* → Te mantengo al tanto del despliegue.
+- *We're still testing it, but I'll keep you posted.* → Todavía lo estamos probando, pero te mantengo al tanto.
+- *Thanks! Keep me posted.* → ¡Gracias! Mantenme al tanto.
 
 ## Bloques fijos · Fase 3: Conversación espontánea y opiniones (social y amistades)
 
@@ -380,3 +445,30 @@ Junta dos o tres bloques para hablar con fluidez:
 - *What would you recommend for dinner?* → ¿Qué me recomiendas para cenar?
 - *What would you recommend if I want to learn React?* → ¿Qué me recomiendas si quiero aprender React?
 - *Do you have any recommendations for a good series?* → ¿Me recomiendas alguna serie buena?
+
+### Bloque 29 ✚ · How have you been? / What have you been up to?
+- **¿Para qué se usa?** Para empezar a hablar con alguien a quien no ves desde hace tiempo (equivale a "¿Cómo has estado?" / "¿Qué has estado haciendo?").
+- **Estructura gramatical:** Presente perfecto (*have been*) porque va desde la última vez que se vieron hasta ahora. *Be up to* = andar haciendo. ❌ *How are you been?* Respuestas: *Pretty good, thanks.* / *Not much, just…* / *I've been busy with…*
+
+**Ejemplos**
+- *Hey! How have you been?* → ¡Hola! ¿Cómo has estado?
+- *What have you been up to lately? — Not much, just working a lot.* → ¿Qué has estado haciendo últimamente? — No mucho, trabajando mucho.
+- *I've been busy with work, but I've been getting back into boxing.* → He estado ocupado con el trabajo, pero he vuelto a hacer boxeo.
+
+### Bloque 30 ✚ · I'm really into [sustantivo / verbo en -ing]...
+- **¿Para qué se usa?** Para decir que algo te encanta o te tiene enganchado; es lo contrario del Bloque 13 (equivale a "Me encanta..." / "Estoy muy metido en...").
+- **Estructura gramatical:** *Be into* + sustantivo o verbo en *-ing*; *really* lo refuerza. ❌ *I'm into to watch* → ✅ *I'm into watching*. Para preguntar: *What are you into?* / *Are you into…?*
+
+**Ejemplos**
+- *I'm really into action movies.* → Me encantan las películas de acción.
+- *Lately, I'm really into cooking.* → Últimamente me gusta mucho cocinar.
+- *Are you into sports? — Yeah, I'm really into boxing.* → ¿Te gustan los deportes? — Sí, me encanta el boxeo.
+
+### Bloque 31 ✚ · I used to [verbo en forma base]..., but now [sujeto + verbo]...
+- **¿Para qué se usa?** Para hablar de costumbres o situaciones del pasado que ya no son así (equivale a "Antes solía..., pero ahora...").
+- **Estructura gramatical:** *Used to* + verbo en forma base, igual para todas las personas. Negativa y pregunta sin *d*: *didn't use to* / *Did you use to…?* No existe en presente: ❌ *I use to* → ✅ *I usually*. Se pronuncia "yuustu".
+
+**Ejemplos**
+- *I used to play soccer every weekend, but now I don't have time.* → Antes jugaba fútbol todos los fines de semana, pero ahora no tengo tiempo.
+- *I used to work in an office, but now I work from home.* → Antes trabajaba en una oficina, pero ahora trabajo desde casa.
+- *Did you use to watch cartoons as a kid?* → ¿Veías caricaturas de niño?
