@@ -5,6 +5,8 @@ const ITEM_RE = /^(\s*)- (?:([^\s:*]+): )?\*(.+?)\*\s*→\s*(.+?)\s*$/;
 const SAY_RE = /^\s+- 🔤 (.+?)\s*$/;
 const WHY_RE = /^\s+- 📝 (.+?)\s*$/;
 const PARAGRAPH_LABEL_RE = /^\*\*(English|Español)\*\*\s*$/;
+// `- **Label** → explanation` bullets are Spanish notes, not English phrases to speak
+const BOLD_BULLET_RE = /^\s*- \*\*/;
 const SETTINGS_KEY = 'english-listen-settings';
 
 /**
@@ -48,8 +50,8 @@ function parseMarkdown(md) {
       const cells = line.split('|').slice(1, -1).map((cell) => cell.trim());
       if (cells.every((cell) => /^:?-{3,}:?$/.test(cell))) continue;
       if (!table) {
-        // first row of a table is its header; a "Palabra" header marks a vocabulary table
-        table = { words: cells[0] === 'Palabra', rows: [] };
+        // first row of a table is its header; "Palabra | Fonética" marks a vocabulary table
+        table = { words: cells[0] === 'Palabra' && cells[1] === 'Fonética', rows: [] };
         if (!table.words) currentSection().items.push({ type: 'table', header: cells, rows: table.rows });
       } else if (table.words) {
         currentSection().items.push({ type: 'word', word: cells[0], ipa: cells[1], say: cells[2], es: cells[3] });
@@ -77,7 +79,7 @@ function parseMarkdown(md) {
       lastItem.say = line.match(SAY_RE)[1];
     } else if (WHY_RE.test(line) && lastItem && lastItem.type === 'item') {
       lastItem.why = line.match(WHY_RE)[1];
-    } else if (ITEM_RE.test(line)) {
+    } else if (ITEM_RE.test(line) && !BOLD_BULLET_RE.test(line)) {
       const [, indent, tense, en, es] = line.match(ITEM_RE);
       if (indent.length === 0) {
         lastItem = { type: 'item', en, es, children: [] };
@@ -270,7 +272,9 @@ function initPage() {
     const row = el('div', 'row');
     const text = el('div', 'text');
     if (tense) text.append(el('span', 'tense', tense));
-    const en = el('span', 'en', entry.en);
+    // inline markdown so bold words inside an example (`the train **had left**`) render as bold
+    const en = el('span', 'en');
+    en.innerHTML = inlineMarkdown(entry.en);
     en.lang = 'en';
     text.append(en);
     if (entry.say) text.append(el('span', 'say', entry.say));

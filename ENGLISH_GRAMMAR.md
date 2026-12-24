@@ -1,5 +1,7 @@
 # English grammar
 
+> 🔊 Escúchalo aquí: https://elias2089.github.io/study-notes/listen-grammar.html
+
 Gramática por niveles (A1 → C). Cada lección: título, para qué sirve, regla corta y ejemplos.
 
 ## A1 · Principiante
@@ -1055,26 +1057,373 @@ Imaginar un pasado diferente.
 ### Oraciones hendidas
 Estructuras de énfasis.
 
+**Resumen**
+- Se "parte" una frase en dos para **destacar** una parte.
+- **It-cleft**: *It was Ana who called.* → Fue Ana la que llamó.
+- **Wh-cleft**: *What I need is a break.* → Lo que necesito es un descanso.
+- El español hace lo mismo ("fue… quien", "lo que… es"), así que la idea ya la conoces.
+
+**Una frase, varios énfasis**
+*Ana broke the window yesterday.*
+- *It was **Ana** who broke the window.* → fue Ana, no otra persona.
+- *It was **the window** that Ana broke.* → fue la ventana, no otra cosa.
+- *It was **yesterday** that Ana broke the window.* → fue ayer, no otro día.
+
+**Regla rápida**
+
+| Tipo | Estructura | Ejemplo |
+|---|---|---|
+| It-cleft | **It is / It was** + parte destacada + **who / that** + resto | It was Ana who called. |
+| Wh-cleft | **What** + sujeto + verbo + **is / was** + parte destacada | What I need is a break. |
+| Con una acción | **What** + sujeto + **do / did** + **is / was** + verbo base | What I did was call the police. |
+| All | **All** + sujeto + verbo + **is** (lo único que…) | All I want is some sleep. |
+| The reason / thing / place | **The reason (why)** + frase + **is** … | The reason I'm late is the traffic. |
+
+💡 En conversación es muy común **The thing is, …** (lo que pasa es que…): *The thing is, I don't have time.*
+
+**Ejemplos**
+- *It was my boss who told me.* → Fue mi jefe quien me lo dijo.
+- *What I like most is the people.* → Lo que más me gusta es la gente. (ver chunk D2.5 en [ENGLISH_CHUNK.md](ENGLISH_CHUNK.md))
+- *All I need is a coffee.* → Lo único que necesito es un café.
+- *The reason I called is to ask you something.* → La razón por la que llamé es para preguntarte algo.
+- *What we need to do is talk to the client.* → Lo que tenemos que hacer es hablar con el cliente.
+
+**Errores típicos**
+- ✖ *Was Ana who called.* → ✔ ***It** was Ana who called.* (falta it)
+- ✖ *What I need it is a break.* → ✔ *What I need **is** a break.* (sin it)
+- ✖ *That I need is a break.* → ✔ ***What** I need is a break.* ("lo que" = what)
+- ✖ *The thing what I like…* → ✔ *The thing **(that)** I like…* (después de un sustantivo: that, no what)
+- ✖ *What I did was I called the police.* → ✔ *What I did was **call** the police.* (verbo base, sin repetir el sujeto)
+
 ### Condicionales
 Todos los tipos de condicional.
+
+**Resumen**
+- **Condicional cero**: hechos que siempre se cumplen.
+- **Condicionales mixtos**: mezclan tiempos (pasado → presente, presente → pasado).
+- **Otras palabras en vez de if**: *unless, as long as, in case, otherwise, even if, what if*.
+- Primer, segundo y tercer condicional: ver A2 y B1 (tabla en *Tercer condicional*).
+
+**Todos los tipos**
+
+| Tipo | Estructura | Ejemplo |
+|---|---|---|
+| 0 · hechos, siempre | If + presente, presente | If you heat water, it boils. |
+| 1 · futuro real | If + presente, **will** + verbo | If it rains, I'll stay home. |
+| 2 · imaginario ahora | If + pasado, **would** + verbo | If I had time, I'd help you. |
+| 3 · pasado imaginario | If + had + participio, **would have** + participio | If I'd known, I'd have come. |
+| Mixto · pasado → presente | If + had + participio, **would** + verbo | If I had studied medicine, I'd be a doctor now. |
+| Mixto · presente → pasado | If + pasado, **would have** + participio | If I were braver, I would have said something. |
+
+💡 En el condicional cero, **if = when** (siempre que): *When / If you press this, it turns off.*
+
+💡 Mixto: mira **cuándo** pasa cada parte. Condición en el pasado + resultado ahora → *had + participio … would + verbo*.
+
+**Otras palabras en vez de if**
+
+| Palabra | Significa | Ejemplo |
+|---|---|---|
+| **unless** | a menos que (= if not) | I won't go unless you come. |
+| **as long as / provided (that)** | siempre que, con tal de que | You can borrow it as long as you return it. |
+| **in case** | por si (acaso) | Take an umbrella in case it rains. |
+| **otherwise** | si no, de lo contrario | Hurry, otherwise we'll be late. |
+| **even if** | aunque, incluso si | I'll go even if it rains. |
+| **what if** | ¿y si…? | What if we miss the train? |
+
+💡 **in case ≠ if**: *Take an umbrella **in case** it rains.* (llévalo ya, por si acaso) · *Take an umbrella **if** it rains.* (solo si llueve)
+
+💡 Igual que con *if*: **sin will** después de *unless, as long as, in case, even if*.
+
+**Ejemplos**
+- *If you mix red and white, you get pink.* → Si mezclas rojo y blanco, sale rosa.
+- *If I had taken that job, I would live in London now.* → Si hubiera aceptado ese trabajo, ahora viviría en Londres.
+- *I'll help you as long as you tell me the truth.* → Te ayudaré siempre que me digas la verdad.
+- *Save your work, otherwise you'll lose it.* → Guarda tu trabajo; si no, lo perderás.
+- *What if it doesn't work?* → ¿Y si no funciona?
+
+**Errores típicos**
+- ✖ *If I had studied, I would have been a doctor now.* → ✔ *…, I **would be** a doctor now.* (resultado ahora: would + verbo)
+- ✖ *Take an umbrella in case it will rain.* → ✔ *…in case it **rains**.* (sin will)
+- ✖ *I'll go even it rains.* → ✔ *I'll go **even if** it rains.* (even if, no even solo)
+- ✖ *Take an umbrella if it rains.* (= por si acaso) → ✔ *…**in case** it rains.* (por si = in case)
+- ✖ *You can use it as long as you will return it.* → ✔ *…as long as you **return** it.* (sin will)
 
 ### Few, a few, little, a little, none of
 Hablar de cantidades pequeñas o cero.
 
+**Resumen**
+- Contables (plural) → **few / a few** · Incontables → **little / a little**.
+- **Con a** = positivo (algunos, un poco: suficiente) · **Sin a** = negativo (pocos, casi nada: no suficiente).
+- **none of** = ninguno de.
+
+**Regla rápida**
+
+| | Contable (plural) | Incontable |
+|---|---|---|
+| Positivo: algunos, un poco | **a few** friends | **a little** money |
+| Negativo: pocos, casi nada | **few** friends | **little** money |
+| Cero | **none of** my friends · **no** friends | **none of** the money · **no** money |
+
+**La "a" cambia el significado**
+- *I have **a few** friends here.* → tengo algunos amigos (bien).
+- *I have **few** friends here.* → tengo pocos amigos (mal).
+- *There's **a little** time.* → hay un poco de tiempo (tranquilo).
+- *There's **little** time.* → hay poco tiempo (date prisa).
+
+💡 Al hablar, *few / little* solos suenan formales; es más normal **not many / not much**: *I don't have many friends here.*
+
+💡 **quite a few** = bastantes (¡muchos!) · **only a few** = solo unos pocos.
+
+💡 **none of** + *the / my / these…* + sustantivo, o + pronombre: *None of my friends.* · *None of them.* Sin sustantivo: *"How many?" — "**None**."*
+
+💡 **a little** también va con adjetivos: *I'm a little tired.* (un poco cansado)
+
+**Ejemplos**
+- *I've got a few questions.* → Tengo algunas preguntas.
+- *Few people know this.* → Poca gente sabe esto.
+- *Can I have a little sugar?* → ¿Me das un poco de azúcar?
+- *There's little hope now.* → Ya queda poca esperanza.
+- *None of my friends came.* → No vino ninguno de mis amigos.
+
+**Errores típicos**
+- ✖ *a few money* → ✔ ***a little** money* (money es incontable)
+- ✖ *a little people* → ✔ ***a few** people* (people es contable)
+- ✖ *None of friends came.* → ✔ *None of **my** friends came.* (none of + the/my/these…)
+- ✖ *None of them didn't come.* → ✔ *None of them **came**.* (none ya es negativo)
+- ✖ *I'm few tired.* → ✔ *I'm **a little** tired.* (con adjetivos: a little)
+
 ### Futuro perfecto simple
 Acciones futuras completadas.
+
+**Resumen**
+- Una acción que estará **terminada antes** de un momento del futuro.
+- Estructura: **will have** + **participio**, igual para todas las personas.
+- En español: *habré + participio*: *Para las 6 **habré terminado**.*
+
+**Línea de tiempo**
+- ahora → *I'**ll have finished*** (ya terminado) → las 6 (momento futuro).
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **will have** ('ll have) + participio | I'll have finished. |
+| Negativa | sujeto + **won't have** + participio | She won't have arrived. |
+| Pregunta | **Will** + sujeto + **have** + participio? | Will you have finished by 6? |
+| Respuesta corta | Yes, + sujeto + will. / No, + sujeto + won't. | Yes, I will. / No, I won't. |
+| Pregunta wh- | wh- + **will** + sujeto + **have** + participio? | How much will you have saved by then? |
+
+📚 Participios irregulares: [ENGLISH_REGULAR_IRREGULAR.md](ENGLISH_REGULAR_IRREGULAR.md)
+
+🔊 Pronunciación: *I'll have* suena "ailov", muy rápido.
+
+**Palabras clave**: **by** (para, como muy tarde): *by Friday, by 2030, by then* · **by the time** (para cuando).
+
+💡 **by ≠ until**: *by Friday* = como muy tarde el viernes · *until Friday* = hasta el viernes (todo el tiempo).
+
+💡 **by the time** + presente (sin will): *By the time you **arrive**, I'll have left.*
+
+💡 Con *be* indica cuánto durará algo: *In 2030, we'll have been married for ten years.* (llevaremos diez años casados)
+
+**Ejemplos**
+- *By 6 p.m., I'll have finished the report.* → Para las 6 habré terminado el informe.
+- *By the time you arrive, we'll have eaten.* → Para cuando llegues, ya habremos comido.
+- *She won't have finished university by next year.* → Ella no habrá terminado la universidad para el año que viene.
+- *Will you have read it by Monday?* → ¿Lo habrás leído para el lunes?
+- *In 2030, we'll have been married for ten years.* → En 2030 llevaremos diez años casados.
+
+**Errores típicos**
+- ✖ *I will have finish.* → ✔ *I will have **finished**.* (participio)
+- ✖ *I will finished.* → ✔ *I will **have** finished.* (falta have)
+- ✖ *She will has finished.* → ✔ *She will **have** finished.* (después de will, siempre have)
+- ✖ *By the time you will arrive, …* → ✔ *By the time you **arrive**, …* (sin will)
+- ✖ *I'll have finished until Friday.* → ✔ *…**by** Friday.* ("para" = by)
 
 ### Futuro perfecto continuo
 Duración en el futuro.
 
+**Resumen**
+- Cuánto tiempo **llevará** pasando una acción en un momento del futuro.
+- Estructura: **will have been** + verbo**-ing**.
+- En español: *llevaré + gerundio*: *En junio **llevaré** cinco años **trabajando** aquí.*
+
+**Regla rápida**
+
+| Forma | Estructura | Ejemplo |
+|---|---|---|
+| Afirmativa | sujeto + **will have been** + verbo-ing | I'll have been working. |
+| Negativa | sujeto + **won't have been** + verbo-ing | She won't have been waiting long. |
+| Pregunta | **Will** + sujeto + **have been** + verbo-ing? | Will you have been living here long? |
+| Respuesta corta | Yes, + sujeto + will. / No, + sujeto + won't. | Yes, I will. / No, I won't. |
+| Pregunta wh- | wh- + **will** + sujeto + **have been** + verbo-ing? | How long will you have been working here? |
+
+💡 Casi siempre lleva **for** + duración y un momento futuro (*by June, next year, by the time…*).
+
+💡 **Verbos de estado** → futuro perfecto simple: *By June, I'll **have known** her for ten years.*
+
+💡 Al hablar, es más común decir: *In June, **it'll be** five years since I started.*
+
+**Simple vs continuo**
+- *I'll have written three chapters.* → resultado: cuántos.
+- *I'll have been writing for three hours.* → duración: cuánto tiempo.
+
+**Los tres perfectos continuos**
+
+| Tiempo | Estructura | Ejemplo |
+|---|---|---|
+| Presente | **have / has been** + -ing | I've been working here for five years. (hasta ahora) |
+| Pasado | **had been** + -ing | I had been working there for five years when it closed. |
+| Futuro | **will have been** + -ing | By June, I'll have been working here for five years. |
+
+**Ejemplos**
+- *By June, I'll have been working here for five years.* → En junio llevaré cinco años trabajando aquí.
+- *Next month, we'll have been living in this house for a decade.* → El mes que viene llevaremos una década viviendo en esta casa.
+- *By the time she retires, she'll have been teaching for 40 years.* → Cuando se jubile, llevará 40 años dando clases.
+- *How long will you have been studying English by the end of the year?* → ¿Cuánto tiempo llevarás estudiando inglés a final de año?
+- *She'll be exhausted; she'll have been driving all day.* → Estará agotada; habrá estado conduciendo todo el día.
+
+**Errores típicos**
+- ✖ *I will have being working.* → ✔ *I will have **been** working.* (been, no being)
+- ✖ *I will have been work.* → ✔ *I will have been **working**.* (falta -ing)
+- ✖ *By June, I will be working here for five years.* → ✔ *…I **will have been working**…* (duración hasta un momento: perfecto continuo)
+- ✖ *I'll have been knowing her for years.* → ✔ *I'll **have known** her…* (verbo de estado)
+- ✖ *By the time she will retire, …* → ✔ *By the time she **retires**, …* (sin will)
+
 ### Palabras de enlace
 Conectar ideas.
+
+**Resumen**
+- Unen ideas: añadir, contrastar, dar causa, dar resultado, ordenar, poner ejemplos, concluir.
+- Algunas suenan **informales** (para hablar) y otras **formales** (para escribir).
+- Lo importante: **qué va detrás** de cada una (una frase, un sustantivo o una coma).
+
+**Por función**
+
+| Función | Informal (hablar) | Formal (escribir) |
+|---|---|---|
+| Añadir | and, also, too, as well | in addition, moreover, furthermore |
+| Contraste | but, though | however, although, even though, whereas, on the other hand |
+| Contraste + sustantivo | — | despite, in spite of |
+| Causa | because, since, as | because of, due to |
+| Resultado | so, that's why | therefore, as a result |
+| Orden | first, then, after that, finally | firstly, subsequently, lastly |
+| Ejemplos | like | for example, for instance, such as |
+| Conclusión | anyway, so basically | in conclusion, to sum up, overall |
+
+**Qué va detrás**
+
+| Palabras | Detrás va… | Ejemplo |
+|---|---|---|
+| **although, even though, because, while, whereas** | sujeto + verbo | *Although **it was late**, we kept working.* |
+| **despite, in spite of, because of, due to** | sustantivo o verbo-ing | *Despite **the rain**, …* · *Despite **being** tired, …* |
+| **however, therefore, moreover** | al principio de la frase + **coma** | *It was late. **However,** we kept working.* |
+| **but, so, and** | en medio, uniendo dos frases | *It was late, **but** we kept working.* |
+
+💡 Para usar *despite* con una frase: **despite the fact that** + sujeto + verbo.
+
+💡 **even though** es más fuerte que *although* (aunque de verdad…).
+
+**Ejemplos**
+- *Although it was raining, we went for a walk.* → Aunque llovía, salimos a caminar.
+- *Despite the traffic, I arrived on time.* → A pesar del tráfico, llegué a tiempo.
+- *The project was late. However, the client was happy.* → El proyecto se retrasó. Sin embargo, el cliente quedó contento.
+- *I was tired, so I went to bed early.* → Estaba cansado, así que me fui a dormir temprano.
+- *The flight was cancelled due to bad weather.* → El vuelo se canceló debido al mal tiempo.
+
+**Errores típicos**
+- ✖ *Despite it was raining, …* → ✔ ***Although** it was raining, …* / ***Despite the rain**, …* (despite + sustantivo)
+- ✖ *Despite of the rain* → ✔ ***Despite** the rain* / ***In spite of** the rain* (despite va sin of)
+- ✖ *Because of it was late, …* → ✔ ***Because** it was late, …* (because + frase · because of + sustantivo)
+- ✖ *I like it, however it's expensive.* → ✔ *I like it. **However,** it's expensive.* / *I like it, **but** it's expensive.* (however no une dos frases con coma)
+- ✖ *Although it was late, but we kept working.* → ✔ *Although it was late, we kept working.* (although y but no van juntos)
 
 ### Construcciones verbales
 Patrones verbales complejos.
 
+**Resumen**
+- Cuando un verbo va detrás de otro, el segundo puede ir en **-ing**, con **to** o en **forma base**.
+- Depende del **primer verbo**: hay que aprenderlo con su patrón.
+- Algunos verbos **cambian de significado** según el patrón (*stop doing* ≠ *stop to do*).
+
+**Regla rápida**
+
+| Patrón | Verbos frecuentes | Ejemplo |
+|---|---|---|
+| verbo + **-ing** | enjoy, finish, avoid, mind, suggest, keep, consider, miss, can't stand | I enjoy cooking. |
+| verbo + **to** + verbo | want, decide, plan, hope, need, agree, refuse, promise, manage, afford | I decided to leave. |
+| verbo + **objeto + to** + verbo | want, ask, tell, expect, allow, remind, would like | I want **you to** come. |
+| verbo + **objeto + verbo base** | make, let, help | She made **me laugh**. · Let **me go**. |
+| **preposición + -ing** | after, before, without, instead of, good at, interested in, look forward to | I'm good at drawing. |
+| las dos formas, mismo significado | like, love, hate, start, begin, continue | I like swimming. = I like to swim. |
+
+💡 "Quiero **que** vengas" → *I want **you to** come.* En inglés no hay *that* + subjuntivo: **objeto + to**.
+
+**Cambian de significado**
+
+| Verbo | + -ing | + to |
+|---|---|---|
+| **stop** | *stop smoking* = dejar de fumar | *stop to smoke* = parar para fumar |
+| **remember** | *remember meeting her* = recordar algo pasado | *remember to call* = acordarse de hacer algo |
+| **forget** | *forget meeting her* = olvidar algo que pasó | *forget to call* = olvidarse de hacer algo |
+| **try** | *try restarting it* = probar (a ver si funciona) | *try to sleep* = intentar (con esfuerzo) |
+
+**Ejemplos**
+- *I enjoy working from home.* → Disfruto trabajando desde casa.
+- *We decided to change the plan.* → Decidimos cambiar el plan.
+- *My manager asked me to send the report.* → Mi jefe me pidió que enviara el informe.
+- *They let us leave early.* → Nos dejaron salir antes.
+- *Remember to lock the door.* → Acuérdate de cerrar la puerta con llave.
+
+**Errores típicos**
+- ✖ *I want that you come.* → ✔ *I want **you to** come.* (objeto + to, sin that)
+- ✖ *I enjoy to cook.* → ✔ *I enjoy **cooking**.* (enjoy + -ing)
+- ✖ *She made me to laugh.* → ✔ *She made me **laugh**.* (make/let + verbo base, sin to)
+- ✖ *I'm interested in learn.* → ✔ *…interested in **learning**.* (preposición + -ing)
+- ✖ *I stopped to smoke.* (= dejé de fumar) → ✔ *I stopped **smoking**.* (stop + -ing = dejar de)
+
 ### 'Would rather' y otras estructuras modales
 Preferencias y alternativas.
+
+**Resumen**
+- **would rather / would prefer** → preferir (en una situación concreta).
+- **prefer** → preferir (en general).
+- **had better** → más vale que… (consejo fuerte o aviso).
+- **might as well** → ya puestos…, total… (no hay una opción mejor).
+
+**Regla rápida**
+
+| Estructura | Detrás va… | Ejemplo |
+|---|---|---|
+| **would rather** ('d rather) | verbo base (+ **than**) | I'd rather stay home (than go out). |
+| **would rather** + otra persona | sujeto + **pasado** | I'd rather you **didn't** tell her. |
+| **would prefer** ('d prefer) | **to** + verbo | I'd prefer to wait. |
+| **prefer** (en general) | -ing o sustantivo + **to** | I prefer walking **to** driving. |
+| **had better** ('d better) | verbo base | You'd better leave now. |
+| **might / may as well** | verbo base | We might as well go home. |
+
+**Negativas**: *I'd rather **not**.* · *I'd prefer **not to**.* · *You'd better **not** be late.*
+
+💡 **'d** = *would* en *I'd rather / I'd prefer*, pero = **had** en *I'd better*.
+
+💡 *had better* habla del **ahora o el futuro**, aunque lleve *had*. Es más fuerte que *should*: suena a aviso.
+
+💡 **would rather … than** · **prefer … to**: *I'd rather walk **than** drive.* · *I prefer tea **to** coffee.*
+
+💡 Respuesta corta muy útil: *"Do you want to go out?" — "I'd rather not."* (prefiero que no)
+
+**Ejemplos**
+- *I'd rather work from home today.* → Hoy prefiero trabajar desde casa.
+- *I'd rather you didn't call me after 10.* → Preferiría que no me llamaras después de las 10.
+- *You'd better take a jacket; it's cold.* → Más te vale llevar chaqueta; hace frío.
+- *I prefer tea to coffee.* → Prefiero el té al café.
+- *The bus isn't coming. We might as well walk.* → No viene el bus. Ya puestos, vamos caminando.
+
+**Errores típicos**
+- ✖ *I'd rather to stay.* → ✔ *I'd rather **stay**.* (would rather + verbo base)
+- ✖ *I'd rather you don't tell her.* → ✔ *I'd rather you **didn't** tell her.* (otra persona: pasado)
+- ✖ *You had better to go.* → ✔ *You'd better **go**.* (had better + verbo base)
+- ✖ *I'd rather stay home that go out.* → ✔ *…**than** go out.* (rather … than)
+- ✖ *I prefer tea than coffee.* → ✔ *I prefer tea **to** coffee.* (prefer … to)
 
 ## C · Avanzado
 
