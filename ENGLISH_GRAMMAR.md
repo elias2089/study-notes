@@ -1430,11 +1430,146 @@ Preferencias y alternativas.
 ### Estructuras condicionales avanzadas
 Escenarios 'if' complejos.
 
+**Resumen**
+- En inglés formal puedes **quitar el if** e **invertir** el orden: *If I had known* → ***Had I known***.
+- Solo funciona con tres palabras: **had, should, were**.
+- Hay otras formas de poner una condición: *but for, if it weren't for, supposing*.
+- El significado no cambia; cambia el tono (más formal o con más énfasis).
+
+**Regla rápida: sin if**
+
+| Con if | Sin if (formal) | Significa |
+|---|---|---|
+| If I **had** known, … | **Had I** known, … | Si lo hubiera sabido… |
+| If you **should** need help, … | **Should you** need help, … | Si necesitaras / en caso de que necesites… |
+| If I **were** you, … | **Were I** you, … | Si yo fuera tú… |
+| If we **were to** lose, … | **Were we to** lose, … | Si llegáramos a perder… |
+
+💡 En negativo, **not** va después del sujeto: *Had I **not** seen it, …* (nunca *Hadn't I seen it*)
+
+💡 *Should you…* es muy común en emails de trabajo: *Should you have any questions, please let me know.*
+
+**Otras estructuras**
+
+| Estructura | Significa | Ejemplo |
+|---|---|---|
+| **if it weren't for** + sustantivo | si no fuera por (ahora) | If it weren't for you, I'd quit. |
+| **if it hadn't been for** + sustantivo | si no hubiera sido por (pasado) | If it hadn't been for the traffic, we'd have arrived on time. |
+| **but for** + sustantivo (formal) | de no ser por | But for your help, I would have failed. |
+| **supposing / suppose** + frase | supongamos que, ¿y si…? | Supposing you won the lottery, what would you do? |
+
+🔊 Al hablar, lo normal es usar **if**. *Had I known* se oye a veces; *Were I you* suena muy formal: di *If I were you*.
+
+📚 Repaso: *Tercer condicional* (B1) y *Condicionales* (B2).
+
+**Ejemplos**
+- *Had I known, I would have called you.* → Si lo hubiera sabido, te habría llamado.
+- *Should you need anything, just let me know.* → Si necesitas algo, avísame.
+- *Were we to accept the offer, we would have to move.* → Si aceptáramos la oferta, tendríamos que mudarnos.
+- *If it weren't for my kids, I'd live abroad.* → Si no fuera por mis hijos, viviría en el extranjero.
+- *But for the rain, it would have been a perfect day.* → De no ser por la lluvia, habría sido un día perfecto.
+
+**Errores típicos**
+- ✖ *If had I known, …* → ✔ ***Had I** known, …* (if o inversión, no los dos)
+- ✖ *Hadn't I seen it, …* → ✔ *Had I **not** seen it, …* (not separado)
+- ✖ *Should you needs help, …* → ✔ *Should you **need** help, …* (should + verbo base)
+- ✖ *If it weren't by you, …* → ✔ *If it weren't **for** you, …* ("si no fuera por" = for)
+- ✖ *But for you helped me, …* → ✔ *But for **your help**, …* (but for + sustantivo)
+
 ### Construcciones pasivas avanzadas
 Enfoque en acciones y procesos.
 
+**Resumen**
+- **Have / get something done**: otra persona lo hace por ti. *I had my hair cut.* → Me corté el pelo (en la peluquería).
+- **Pasiva de opinión**: "se dice que…", "se cree que…". *He **is said to** be rich.*
+- **Pasiva con get**: más informal, para cosas que te pasan. *I **got fired**.*
+- **Pasiva con being / to be**: después de otro verbo. *I hate **being ignored**.*
+
+**Regla rápida**
+
+| Tipo | Estructura | Ejemplo |
+|---|---|---|
+| Encargar algo | **have / get** + cosa + participio | I had my car repaired. |
+| Se dice que… (con it) | **It is said / believed / expected that** + frase | It is said that he is rich. |
+| Se dice que… (con sujeto) | sujeto + **is said / believed / expected to** + verbo | He is said to be rich. |
+| Lo mismo, sobre el pasado | sujeto + **is said to have** + participio | He is said to have lived here. |
+| Pasiva con get | **get** + participio | She got promoted. |
+| Después de un verbo | **being** / **to be** + participio | I want to be paid. |
+| Modal en pasado | **should / could / must have been** + participio | It should have been tested. |
+
+💡 **Compara quién lo hace**: *I **cut my hair**.* (yo mismo) · *I **had my hair cut**.* (el peluquero)
+
+💡 **have = get** en este uso; *get* es más informal: *I need to **get** my phone **fixed**.*
+
+💡 *have something done* también sirve para cosas malas: *I **had my phone stolen**.* → Me robaron el teléfono.
+
+💡 *It is said that…* suena a noticia o texto formal. Al hablar: ***People say** he's rich.* / ***Apparently**, he's rich.*
+
+📚 Repaso: *Voz pasiva* (B1).
+
+**Ejemplos**
+- *I'm having my kitchen painted this week.* → Me están pintando la cocina esta semana.
+- *Where did you get your laptop fixed?* → ¿Dónde te arreglaron el portátil?
+- *The company is expected to grow next year.* → Se espera que la empresa crezca el próximo año.
+- *He got fired after two weeks.* → Lo despidieron a las dos semanas.
+- *The bug should have been found earlier.* → El error debería haberse encontrado antes.
+
+**Errores típicos**
+- ✖ *I had cut my hair.* (= en la peluquería) → ✔ *I had **my hair cut**.* (la cosa va antes del participio)
+- ✖ *I need to get my car repair.* → ✔ *I need to get my car **repaired**.* (participio)
+- ✖ *Is said that he is rich.* → ✔ ***It** is said that he is rich.* (falta it)
+- ✖ *He is said that he is rich.* → ✔ *He is said **to be** rich.* (con sujeto: to + verbo)
+- ✖ *It should have be tested.* → ✔ *It should have **been** tested.* (have + been + participio)
+
 ### Construcciones verbales avanzadas
 Patrones de habla naturales.
+
+**Resumen**
+- **Verbo + persona + preposición + -ing**: *She thanked me **for helping**.*
+- **Ver u oír a alguien**: *I saw him **leave*** (todo) ≠ *I saw him **leaving*** (en proceso).
+- **Sugerir a otra persona**: *I suggest (that) you **talk** to her*, nunca *suggest you to*.
+- **Hablar del pasado**: *having done* / *to have done*. *He denied **having seen** it.*
+
+**Regla rápida**
+
+| Patrón | Se usa con | Ejemplo |
+|---|---|---|
+| verbo + persona + **preposición + -ing** | thank for, blame for, accuse of, stop / prevent from, congratulate on, talk into | He talked me into going. |
+| verbo + persona + **verbo base / -ing** | see, hear, watch, notice, feel | I heard her sing / singing. |
+| verbo + **(that)** + persona + **verbo base** | suggest, recommend, insist, demand | I suggest you take a break. |
+| **having** + participio | deny, admit, regret, after | She admitted having lied. |
+| **to have** + participio | seem, claim, pretend, happen | He seems to have forgotten. |
+| expresión + **-ing** | it's worth, there's no point (in), have trouble, can't help, be / get used to | It's worth trying. |
+
+💡 **-ing o verbo base con see / hear**: *I saw him **cross** the street.* (vi todo) · *I saw him **crossing** the street.* (lo vi a mitad)
+
+💡 **used to ≠ be used to**: *I **used to work** late.* (antes lo hacía) · *I'm **used to working** late.* (estoy acostumbrado)
+
+💡 Al hablar, *having done* suele simplificarse: *He denied **seeing** it.* significa lo mismo.
+
+**Más verbos que cambian de significado**
+
+| Verbo | + -ing | + to |
+|---|---|---|
+| **regret** | *I regret saying it* = me arrepiento de haberlo dicho | *I regret to say…* = lamento decir… (formal) |
+| **go on** | *go on talking* = seguir hablando | *go on to talk about…* = pasar a hablar de… |
+| **mean** | *it means waiting* = implica esperar | *I meant to call* = tenía la intención de llamar |
+
+📚 Repaso: *Construcciones verbales* (B2).
+
+**Ejemplos**
+- *Thanks for letting me know.* → Gracias por avisarme.
+- *My friends talked me into buying it.* → Mis amigos me convencieron de comprarlo.
+- *There's no point in arguing.* → No tiene sentido discutir.
+- *I'm still getting used to living here.* → Todavía me estoy acostumbrando a vivir aquí.
+- *Sorry, I meant to call you yesterday.* → Perdona, tenía la intención de llamarte ayer.
+
+**Errores típicos**
+- ✖ *I suggest you to talk to her.* → ✔ *I suggest you **talk** to her.* (suggest nunca lleva objeto + to)
+- ✖ *Thanks for help me.* → ✔ *Thanks for **helping** me.* (preposición + -ing)
+- ✖ *I'm used to work late.* → ✔ *I'm used to **working** late.* (aquí to es preposición)
+- ✖ *It's worth to try.* → ✔ *It's worth **trying**.* (worth + -ing)
+- ✖ *I saw him to leave.* → ✔ *I saw him **leave**.* (see + persona + verbo base, sin to)
 
 ### Inversión
 Orden de palabras enfático.
