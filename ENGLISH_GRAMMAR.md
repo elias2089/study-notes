@@ -1574,8 +1574,155 @@ Patrones de habla naturales.
 ### Inversión
 Orden de palabras enfático.
 
+**Resumen**
+- **Inversión** = poner el **auxiliar antes del sujeto**, como en una pregunta, pero sin preguntar.
+- Se usa cuando una expresión **negativa o limitante** va al principio: *I have never seen this* → ***Never have I** seen this*.
+- Si no hay auxiliar, añade **do / does / did**: *She rarely complains* → *Rarely **does she complain***.
+- En conversación, la más útil es la de respuesta corta: ***So do I*** / ***Neither do I***.
+
+**Para hablar: yo también / yo tampoco**
+
+| Te dicen | Yo también / tampoco | Regla |
+|---|---|---|
+| I'm tired. | **So am I.** | be → be |
+| I like coffee. | **So do I.** | presente → do / does |
+| I went home. | **So did I.** | pasado → did |
+| I don't smoke. | **Neither do I.** | negativo → neither |
+| I can't swim. | **Neither can I.** | mismo auxiliar |
+
+💡 Más informal: ***Me too*** (yo también) · ***Me neither*** (yo tampoco).
+
+**Regla rápida: énfasis (formal)**
+
+| Al principio | Significa | Ejemplo |
+|---|---|---|
+| **Never / Rarely / Seldom** | nunca / rara vez | Never have I felt so happy. |
+| **Not only** … but also | no solo… sino también | Not only did he call, but he also came. |
+| **No sooner** … than | apenas… cuando | No sooner had I sat down than the phone rang. |
+| **Hardly** … when | apenas… cuando | Hardly had we left when it started to rain. |
+| **Only then / Only when / Only after** | solo entonces / solo cuando / solo después de | Only then did I understand. |
+| **Under no circumstances** | bajo ningún concepto | Under no circumstances should you share it. |
+| **So** + adjetivo … that | tan… que | So tired was she that she fell asleep. |
+
+💡 Con *only when / only after* + frase, se invierte la **segunda** parte: *Only when I got home **did I notice** it.*
+
+💡 Al hablar, usa el orden normal: *I've **never** felt so happy.* La inversión suena a discurso, artículo o relato.
+
+📚 Inversión sin if (*Had I known*): *Estructuras condicionales avanzadas* (C).
+
+**Ejemplos**
+- *I love this song. — So do I!* → Me encanta esta canción. — ¡A mí también!
+- *I didn't sleep well. — Neither did I.* → No dormí bien. — Yo tampoco.
+- *Never have I seen such a beautiful place.* → Nunca he visto un lugar tan bonito.
+- *Not only is it cheap, but it's also good.* → No solo es barato, sino que además es bueno.
+- *Only later did I realize my mistake.* → Solo más tarde me di cuenta de mi error.
+
+**Errores típicos**
+- ✖ *Never I have seen this.* → ✔ *Never **have I** seen this.* (auxiliar antes del sujeto)
+- ✖ *Not only he called, but…* → ✔ *Not only **did he call**, but…* (sin auxiliar: do/does/did)
+- ✖ *Rarely does she complains.* → ✔ *Rarely does she **complain**.* (después de does, verbo base)
+- ✖ *I like it. — So I do.* (= yo también) → ✔ *So **do I**.* (auxiliar + sujeto)
+- ✖ *I don't smoke. — So do I.* / *Me too.* → ✔ ***Neither** do I.* / *Me **neither**.* (negativo: neither)
+
 ### Modales de deducción y especulación
 Suposiciones y conjeturas.
 
+**Resumen**
+- Los modales dicen **cuánta seguridad tienes** cuando no lo sabes con certeza.
+- **must** → seguro que sí. **might / may / could** → quizás. **can't** → seguro que no.
+- Presente: modal + **verbo base**. *She must **be** tired.* → Debe de estar cansada.
+- Pasado: modal + **have** + participio. *She must **have been** tired.* → Debía de estar cansada.
+
+**Regla rápida**
+
+| Seguridad | Ahora | Pasado |
+|---|---|---|
+| Casi seguro que **sí** | He **must be** at home. | He **must have left**. |
+| **Quizás** sí | He **might / may / could be** at home. | He **might / may / could have left**. |
+| **Quizás** no | He **might not / may not be** at home. | He **might not / may not have left**. |
+| Casi seguro que **no** | He **can't be** at home. | He **can't / couldn't have left**. |
+
+💡 Lo contrario de *must* (deducción) es **can't**, no *mustn't*: *It **must** be true.* ↔ *It **can't** be true.* (*mustn't* = prohibido)
+
+💡 Acción en proceso: modal + **be + -ing**. *He **must be sleeping**.* → Debe de estar durmiendo.
+
+💡 **should** = lo esperable: *They **should be** here soon.* → Deberían llegar pronto.
+
+**Cuidado: no son deducción**
+
+| Estructura | Significa | Ejemplo |
+|---|---|---|
+| **should have** + participio | crítica o arrepentimiento | I should have called. → Debería haber llamado. |
+| **could have** + participio | posible, pero no pasó | We could have won. → Podríamos haber ganado. |
+
+🔊 Pronunciación: *must have* → **"must've"** ("mástav") · *might have* → **"might've"** ("máitav") · *can't have* → "cant-av".
+
+📚 Repaso: *Have to, need, ought to* (B1), donde *must* = obligación.
+
+**Ejemplos**
+- *You must be hungry after the trip.* → Debes de tener hambre después del viaje.
+- *I might be late tonight.* → Puede que llegue tarde esta noche.
+- *That can't be right.* → Eso no puede ser correcto.
+- *I must have left my keys at work.* → Debo de haberme dejado las llaves en el trabajo.
+- *She might not have seen your message.* → Puede que no haya visto tu mensaje.
+
+**Errores típicos**
+- ✖ *He mustn't be at home; the lights are off.* → ✔ *He **can't** be at home…* (seguro que no = can't)
+- ✖ *She must to be tired.* → ✔ *She must **be** tired.* (modal sin to)
+- ✖ *He must left early.* → ✔ *He must **have left** early.* (pasado: have + participio)
+- ✖ *She must has forgotten.* → ✔ *She must **have** forgotten.* (siempre have, también con she)
+- ✖ *Maybe he can be at home.* → ✔ *He **might** be at home.* (quizás ahora: might / could, no can)
+
 ### Rasgos del habla: elipsis y hedging
 Discurso diplomático.
+
+**Resumen**
+- **Elipsis** = quitar palabras que ya se entienden. *(Do you) want a coffee?* → *Want a coffee?*
+- **Hedging** = suavizar lo que dices para no sonar brusco o demasiado seguro. *You're wrong* → *I'm not sure that's right*.
+- La elipsis es **informal**. El hedging sirve siempre, sobre todo en el **trabajo**.
+
+**Elipsis: qué se puede quitar**
+
+| Se quita | Completo | Al hablar |
+|---|---|---|
+| auxiliar + you | Are you ready? · Do you want some? | Ready? · Want some? |
+| I / it al principio | I don't know. · It sounds good. | Don't know. · Sounds good. |
+| el verbo repetido | I'd like to go, but I can't go. | I'd like to go, but I **can't**. |
+| el verbo después de **to** | I don't want to go. | I don't want **to**. |
+| la frase después de **so / not** | I think it's true. · I hope it isn't true. | I think **so**. · I hope **not**. |
+
+💡 *think, hope, guess, suppose* + **so** = "que sí / eso": *Is he coming? — I **think so**.* En negativo: *I **don't think so***, pero *I **hope not***.
+
+**Hedging: cómo suavizar**
+
+| Recurso | Directo | Suave |
+|---|---|---|
+| **I think / I'd say / I guess** | It's too expensive. | I'd say it's too expensive. |
+| **might / could** | This is a problem. | This might be a problem. |
+| **seem / tend to** | You're always late. | You tend to be late. |
+| **a bit / kind of / sort of** | It's confusing. | It's kind of confusing. |
+| **not very** + adjetivo positivo | It's bad. | It's not very good. |
+| **I'm not sure** + frase | That won't work. | I'm not sure that will work. |
+| **pasado cortés** | I want to ask you something. | I was wondering if I could ask you something. |
+
+💡 *I was wondering if…* parece pasado, pero habla de **ahora**: es solo cortesía.
+
+💡 No acumules: *I think maybe it might be kind of…* suena inseguro. Con **uno o dos** basta.
+
+🔊 Pronunciación: *kind of* → **"kinda"** ("cáinda") · *sort of* → **"sorta"**. Escríbelos así solo en chats.
+
+📚 Relacionado: *Modales de deducción y especulación* (C) · Bloque 13, *To be honest…*, en [ENGLISH_CHUNK.md](ENGLISH_CHUNK.md)
+
+**Ejemplos**
+- *Sounds good. See you tomorrow!* → Suena bien. ¡Nos vemos mañana!
+- *Is it going to rain? — I hope not.* → ¿Va a llover? — Espero que no.
+- *You can come if you want to.* → Puedes venir si quieres.
+- *I was wondering if you could help me.* → Quería saber si podrías ayudarme.
+- *It might be better to wait a bit.* → Quizás sería mejor esperar un poco.
+
+**Errores típicos**
+- ✖ *I think that yes.* → ✔ *I think **so**.* (creo que sí = so)
+- ✖ *I hope that no.* → ✔ *I hope **not**.* (espero que no = not)
+- ✖ *I don't want.* (= no quiero ir) → ✔ *I don't want **to**.* (se queda el to)
+- ✖ *Is good.* → ✔ ***It's** good.* / *Sounds good.* (no quites solo it y dejes is)
+- ✖ *I was wondering if can you help me.* → ✔ *…if **you could** help me.* (orden normal, sin inversión)
