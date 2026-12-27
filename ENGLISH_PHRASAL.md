@@ -13,7 +13,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 > - 🔒 **No separable:** el objeto va siempre después, nunca en medio: ❌ *look my keys for.*
 > - 💬 **Sin objeto:** la acción termina en el verbo (*log in, go off, meet up*).
 > - El inglés no usa "me/se" reflexivo ni la `a` personal: *I get up*, *I pick up my daughter.*
-> ✚ = verbo o comparativa añadidos después.
+> ✚ = lo más nuevo: verbos de la última tanda (2026-12-26).
 
 ## Índice de verbos
 
@@ -58,7 +58,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 - Hang out · 💬 Sin objeto · 🔒 *hang out with* · pasar el rato, juntarse, estar (en un lugar)
 - Drop by · 🔒 No separable · pasar de visita
 - Go out · 💬 Sin objeto · 🔒 *go out with* · salir (a divertirse), salir con alguien, apagarse
-- Run into ✚ · 🔒 No separable · encontrarse con (por casualidad), toparse con (un problema)
+- Run into · 🔒 No separable · encontrarse con (por casualidad), toparse con (un problema)
 
 **Comparativa 7 · Cuentas y configuración**
 - Log in · 💬 Sin objeto · entrar, iniciar sesión
@@ -92,26 +92,26 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 **Comparativa 11 · Revisar y explicar: go over, look over, go through y walk through**
 - Go over · 🔒 No separable · revisar con detalle, repasar, pasarse de
 - Look over · ✂️ Separable · revisar por encima, echar un vistazo
-- Go through ✚ · 🔒 No separable · revisar todo paso a paso, pasar por (algo difícil)
-- Walk through ✚ · 🔒 No separable · ✂️ persona en medio · explicar paso a paso
+- Go through · 🔒 No separable · revisar todo paso a paso, pasar por (algo difícil)
+- Walk through · 🔒 No separable · ✂️ persona en medio · explicar paso a paso
 
 **Comparativa 12 · Más con turn, y work out**
 - Turn down · ✂️ Separable · bajar (volumen), rechazar
 - Turn out · 💬 Sin objeto · resultar, salir (bien o mal)
-- Work out ✚ · 💬 Sin objeto · ✂️ separable al resolver · hacer ejercicio, salir bien, resolver
+- Work out · 💬 Sin objeto · ✂️ separable al resolver · hacer ejercicio, salir bien, resolver
 
-**Comparativa 13 · Comunicación en el trabajo ✚**
-- Reach out ✚ · 💬 Sin objeto · 🔒 *reach out to* · contactar, escribir a alguien
-- Follow up ✚ · 💬 Sin objeto · 🔒 *follow up on / with* · hacer seguimiento, volver a escribir
-- Point out ✚ · ✂️ Separable · señalar, hacer notar
-- Push back ✚ · ✂️ Separable · 🔒 *push back on* al oponerse · aplazar, oponerse
+**Comparativa 13 · Comunicación en el trabajo**
+- Reach out · 💬 Sin objeto · 🔒 *reach out to* · contactar, escribir a alguien
+- Follow up · 💬 Sin objeto · 🔒 *follow up on / with* · hacer seguimiento, volver a escribir
+- Point out · ✂️ Separable · señalar, hacer notar
+- Push back · ✂️ Separable · 🔒 *push back on* al oponerse · aplazar, oponerse
 
-**Comparativa 14 · Sistemas y despliegues ✚**
-- Roll out ✚ · ✂️ Separable · 💬 sin objeto · lanzar (poco a poco), desplegar
-- Roll back ✚ · ✂️ Separable · 💬 sin objeto · revertir, volver a la versión anterior
-- Back up ✚ · ✂️ Separable · hacer copia de seguridad, respaldar a alguien
-- Shut down ✚ · ✂️ Separable · 💬 sin objeto · apagar (un sistema), cerrar (una empresa)
-- Break down ✚ · 💬 Sin objeto · ✂️ separable al desglosar · averiarse, desglosar
+**Comparativa 14 · Sistemas y despliegues**
+- Roll out · ✂️ Separable · 💬 sin objeto · lanzar (poco a poco), desplegar
+- Roll back · ✂️ Separable · 💬 sin objeto · revertir, volver a la versión anterior
+- Back up · ✂️ Separable · hacer copia de seguridad, respaldar a alguien
+- Shut down · ✂️ Separable · 💬 sin objeto · apagar (un sistema), cerrar (una empresa)
+- Break down · 💬 Sin objeto · ✂️ separable al desglosar · averiarse, desglosar
 
 **Sin comparación**
 - Fill out · ✂️ Separable · llenar un formulario
@@ -133,13 +133,18 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 - Get over · 🔒 No separable · superar, recuperarse de
 - Come across · 🔒 No separable · encontrarse con (por casualidad), dar una impresión
 - Day off · 🧩 Sustantivo (no es phrasal verb) · día libre
-- Hold on / Hang on ✚ · 💬 Sin objeto · espera (un momento), agárrate
-- Give up ✚ · ✂️ Separable · 💬 sin objeto · rendirse, dejar (un hábito)
-- Come up with ✚ · 🔒 No separable · ocurrirse, proponer (una idea)
-- Jump in ✚ · 💬 Sin objeto · intervenir, meterse (en la conversación)
-- Calm down ✚ · 💬 Sin objeto · ✂️ separable con persona · calmarse, tranquilizar
-- Slow down ✚ · 💬 Sin objeto · ✂️ separable · ir más despacio, bajar el ritmo
-- Put up with ✚ · 🔒 No separable · aguantar, soportar
+- Hold on / Hang on · 💬 Sin objeto · espera (un momento), agárrate
+- Give up · ✂️ Separable · 💬 sin objeto · rendirse, dejar (un hábito)
+- Come up with · 🔒 No separable · ocurrirse, proponer (una idea)
+- Jump in · 💬 Sin objeto · intervenir, meterse (en la conversación)
+- Calm down · 💬 Sin objeto · ✂️ separable con persona · calmarse, tranquilizar
+- Slow down · 💬 Sin objeto · ✂️ separable · ir más despacio, bajar el ritmo
+- Put up with · 🔒 No separable · aguantar, soportar
+- Head over ✚ · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
+- Break up ✚ · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
+- Leave off ✚ · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
+- Piss off ✚ · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
+- Trade off ✚ · ✂️ Separable · sacrificar una cosa por otra, compensar
 
 ## Comparativa 1 · Subir y bajar de transporte
 
@@ -726,7 +731,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *hang out* | pasar el rato con alguien | Sin plan concreto, relajado. |
 | *drop by* | pasar de visita | Improvisado, de paso. |
 | *go out* | salir a divertirte (cine, cena, fiesta) | Sales de casa por un plan. |
-| *run into* ✚ | encontrarte con alguien sin buscarlo | No había plan: fue casualidad. |
+| *run into* | encontrarte con alguien sin buscarlo | No había plan: fue casualidad. |
 
 **Regla rápida:** te esperan → *show up*. Quedaron → *meet up*. Ya están juntos y pasan el rato → *hang out*. Pasas de paso → *drop by*. Sales de casa a divertirte → *go out*. Te lo encuentras por casualidad → *run into* (también con problemas: *run into an issue*). *Drop in* es sinónimo de *drop by.* *Come across* (Sin comparación) es parecido a *run into*, pero se usa más con cosas.
 
@@ -745,8 +750,8 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *go out* | salir (a divertirse) | *We go out on Fridays.* | Salimos los viernes. |
 | *go out* | salir con alguien (pareja) | *She's going out with my friend.* | Ella está saliendo con mi amigo. |
 | *go out* | apagarse (luz, fuego) | *The lights went out.* | Se fue la luz. |
-| *run into* ✚ | encontrarse con alguien (por casualidad) | *I ran into my teacher.* | Me encontré con mi profesor. |
-| *run into* ✚ | toparse con un problema | *We ran into a problem.* | Nos topamos con un problema. |
+| *run into* | encontrarse con alguien (por casualidad) | *I ran into my teacher.* | Me encontré con mi profesor. |
+| *run into* | toparse con un problema | *We ran into a problem.* | Nos topamos con un problema. |
 
 ### Show up · 💬 Sin objeto · llegar, aparecer
 - *I show up at 8.* → Llego a las 8.
@@ -833,7 +838,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 du yuu waant tu gou aut tu-NAIT
   - 📝 ✔ `want to` + verbo base. ✔ `tonight` sin preposición. ✖ No *this night.*
 
-### Run into ✚ · 🔒 No separable · encontrarse con (por casualidad), toparse con (un problema)
+### Run into · 🔒 No separable · encontrarse con (por casualidad), toparse con (un problema)
 - *I ran into an old friend at the mall.* → Me encontré con un viejo amigo en el centro comercial.
   - 🔤 ai raen IN-tu an ould frend aet dhe mool
   - 📝 ✔ Por casualidad: no había plan. ✔ Pasado irregular: *run → ran*. ✖ No es *meet up* (eso es quedar).
@@ -1337,8 +1342,8 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 |---|---|---|
 | *go over* | con detalle, punto por punto, a menudo con otra persona | *Let's go over the plan.* |
 | *look over* | rápido, por encima | *Can you look over my email?* |
-| *go through* ✚ | todo, paso a paso, de principio a fin | *Let's go through the steps.* |
-| *walk through* ✚ | le explicas algo a alguien paso a paso | *Can you walk me through it?* |
+| *go through* | todo, paso a paso, de principio a fin | *Let's go through the steps.* |
+| *walk through* | le explicas algo a alguien paso a paso | *Can you walk me through it?* |
 
 **Regla rápida:** con detalle → *go over*. Rápido → *look over*. Todo, paso a paso → *go through*. Le explicas algo a alguien paso a paso → *walk someone through*. Para mirar algo concreto usa *look at*, y para investigar un problema, *look into* (Comparativa 9). *Go over* y *go through* no se separan (*go over it*, *go through it*); *look over* sí (*look it over*); *walk through* lleva la persona en medio (*walk me through it*).
 
@@ -1351,9 +1356,9 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *go over* | pasarse de un límite | *We went over budget.* | Nos pasamos del presupuesto. |
 | *look over* | revisar por encima | *Can you look over my email?* | ¿Puedes echarle un vistazo a mi correo? |
 | *look over* | con pronombre | *I look it over.* | Le echo un vistazo. |
-| *go through* ✚ | revisar todo paso a paso | *Let's go through the list.* | Repasemos la lista entera. |
-| *go through* ✚ | pasar por (algo difícil) | *She's going through a hard time.* | Ella está pasando por un momento difícil. |
-| *walk through* ✚ | explicar paso a paso | *Can you walk me through the code?* | ¿Me explicas el código paso a paso? |
+| *go through* | revisar todo paso a paso | *Let's go through the list.* | Repasemos la lista entera. |
+| *go through* | pasar por (algo difícil) | *She's going through a hard time.* | Ella está pasando por un momento difícil. |
+| *walk through* | explicar paso a paso | *Can you walk me through the code?* | ¿Me explicas el código paso a paso? |
 
 ### Go over · 🔒 No separable · revisar con detalle, repasar, pasarse de
 - *Let's go over the plan.* → Repasemos el plan.
@@ -1389,7 +1394,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 let mii luk OU-ver yor pii-AAR
   - 📝 ✔ *Let* + persona + verbo base, sin `to`. ✔ Típico en el trabajo. ✖ ❌ *let me to look over.*
 
-### Go through ✚ · 🔒 No separable · revisar todo paso a paso, pasar por (algo difícil)
+### Go through · 🔒 No separable · revisar todo paso a paso, pasar por (algo difícil)
 - *Let's go through the steps.* → Repasemos los pasos.
   - 🔤 lets gou thruu dhe steps
   - 📝 ✔ `Let's` + verbo base. ✔ Todo, de principio a fin. ✖ ❌ *go the steps through.*
@@ -1406,7 +1411,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 mai MAE-ne-dyer went thruu mai pii-AAR
   - 📝 ✔ Pasado irregular: *went*. ✔ Más completo que *look over* (por encima). ✖ No *goed.*
 
-### Walk through ✚ · 🔒 No separable · ✂️ persona en medio · explicar paso a paso
+### Walk through · 🔒 No separable · ✂️ persona en medio · explicar paso a paso
 - *Can you walk me through the process?* → ¿Me explicas el proceso paso a paso?
   - 🔤 kaen yuu wook mii thruu dhe PRAA-ses
   - 📝 ✔ La persona va en medio: *walk me through*. ✔ `can` + verbo base. ✖ ❌ *walk through me the process.*
@@ -1431,7 +1436,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 |---|---|---|
 | *turn down* | bajas algo (volumen, temperatura) o rechazas una oferta | *Turn down the music.* |
 | *turn out* | algo resulta ser de una forma al final | *It turned out well.* |
-| *work out* ✚ | algo sale bien; también hacer ejercicio o resolver algo | *It worked out.* |
+| *work out* | algo sale bien; también hacer ejercicio o resolver algo | *It worked out.* |
 
 **Regla rápida:** *turn on / off* enciende o apaga (Comparativa 2). *Turn up* sube y *turn down* baja o rechaza. *Turn out* no lleva objeto y significa "resultar": *it turned out well*, *it turned out that...*, *it turned out to be...* *Work out* se parece a *turn out*, pero casi siempre es positivo: *it worked out* = salió bien. Además significa hacer ejercicio (*I work out*) y resolver (*work it out*).
 
@@ -1444,9 +1449,9 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *turn out* | salir (bien o mal) | *It turned out well.* | Salió bien. |
 | *turn out* | resultar que | *It turns out that he was right.* | Resulta que él tenía razón. |
 | *turn out* | resultar ser | *The test turned out to be easy.* | El examen resultó ser fácil. |
-| *work out* ✚ | salir bien, funcionar | *It worked out in the end.* | Al final salió bien. |
-| *work out* ✚ | hacer ejercicio | *I work out three times a week.* | Hago ejercicio tres veces por semana. |
-| *work out* ✚ | resolver, encontrar la solución | *We'll work it out.* | Lo resolveremos. |
+| *work out* | salir bien, funcionar | *It worked out in the end.* | Al final salió bien. |
+| *work out* | hacer ejercicio | *I work out three times a week.* | Hago ejercicio tres veces por semana. |
+| *work out* | resolver, encontrar la solución | *We'll work it out.* | Lo resolveremos. |
 
 ### Turn down · ✂️ Separable · bajar (volumen), rechazar
 - *Turn down the music, please.* → Baja la música, por favor.
@@ -1482,7 +1487,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 lets sii jau it ternz aut
   - 📝 ✔ Después de `how` el orden es de oración afirmativa. ✖ ❌ *how does it turn out.*
 
-### Work out ✚ · 💬 Sin objeto · ✂️ separable al resolver · hacer ejercicio, salir bien, resolver
+### Work out · 💬 Sin objeto · ✂️ separable al resolver · hacer ejercicio, salir bien, resolver
 - *I work out three times a week.* → Hago ejercicio tres veces por semana.
   - 🔤 ai werk aut thrii taimz a wiik
   - 📝 ✔ Sin objeto: hacer ejercicio. ✔ Frecuencia al final. ✖ No *I make exercise.*
@@ -1499,7 +1504,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 ai joup EV-rii-thing werks aut
   - 📝 ✔ Después de *hope* va presente aunque hables del futuro (el español usa subjuntivo: "salga"). ✔ `everything` es singular: *works*.
 
-## Comparativa 13 · Comunicación en el trabajo ✚
+## Comparativa 13 · Comunicación en el trabajo
 
 **Cuándo usar cada uno**
 
@@ -1524,7 +1529,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *push back* | aplazar | *They pushed back the release.* | Aplazaron el lanzamiento. |
 | *push back* | oponerse | *The team pushed back on the idea.* | El equipo se opuso a la idea. |
 
-### Reach out ✚ · 💬 Sin objeto · 🔒 *reach out to* · contactar, escribir a alguien
+### Reach out · 💬 Sin objeto · 🔒 *reach out to* · contactar, escribir a alguien
 - *I'll reach out to the client.* → Contactaré al cliente.
   - 🔤 ail riich aut tu dhe KLAI-ent
   - 📝 ✔ La persona va con `to`. ✔ `I'll` = decisión o promesa. ✖ ❌ *reach out the client.*
@@ -1541,7 +1546,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 thaenks for RII-ching aut
   - 📝 ✔ Después de `for` va *-ing*. ✔ Respuesta educada a un mensaje. ✖ ❌ *Thanks for reach out.*
 
-### Follow up ✚ · 💬 Sin objeto · 🔒 *follow up on / with* · hacer seguimiento, volver a escribir
+### Follow up · 💬 Sin objeto · 🔒 *follow up on / with* · hacer seguimiento, volver a escribir
 - *I'll follow up on this tomorrow.* → Mañana le hago seguimiento a esto.
   - 🔤 ail FAA-lou ap aan dhis tu-MAA-rou
   - 📝 ✔ El tema va con `on`. ✔ `I'll` = promesa. ✖ ❌ *follow up this.*
@@ -1558,7 +1563,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 lets SKE-dyuul a FAA-lou-ap MII-ting
   - 📝 ✔ Como sustantivo o adjetivo lleva guion: *a follow-up*. ✔ El verbo va sin guion: *follow up*.
 
-### Point out ✚ · ✂️ Separable · señalar, hacer notar
+### Point out · ✂️ Separable · señalar, hacer notar
 - *She pointed out a bug in my code.* → Ella señaló un bug en mi código.
   - 🔤 shii POIN-ted aut a bag in mai koud
   - 📝 ✔ Pasado regular: *pointed* (suena /ɪd/). ✔ `a bug`: uno cualquiera. ✖ Sin "me".
@@ -1575,7 +1580,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 aez yuu POIN-ted aut, wii niid mor tests
   - 📝 ✔ `As you pointed out` = como dijiste. ✔ Educado para retomar la idea de otra persona. ✖ En un email formal, mejor *as* que *like*.
 
-### Push back ✚ · ✂️ Separable · 🔒 *push back on* al oponerse · aplazar, oponerse
+### Push back · ✂️ Separable · 🔒 *push back on* al oponerse · aplazar, oponerse
 - *Can we push back the meeting?* → ¿Podemos aplazar la reunión?
   - 🔤 kaen wii push baek dhe MII-ting
   - 📝 ✔ Aplazar = moverlo más tarde. ✔ Separable: también *push the meeting back*.
@@ -1592,7 +1597,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 if dhe skoup iz tuu big, push baek
   - 📝 ✔ Sin objeto: oponerse. ✔ Imperativo: sin sujeto. ✔ `if` + presente.
 
-## Comparativa 14 · Sistemas y despliegues ✚
+## Comparativa 14 · Sistemas y despliegues
 
 **Cuándo usar cada uno**
 
@@ -1619,7 +1624,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 | *break down* | averiarse | *My car broke down.* | Se me averió el carro. |
 | *break down* | desglosar, dividir | *Let's break down the task.* | Dividamos la tarea. |
 
-### Roll out ✚ · ✂️ Separable · 💬 sin objeto · lanzar (poco a poco), desplegar
+### Roll out · ✂️ Separable · 💬 sin objeto · lanzar (poco a poco), desplegar
 - *We're rolling out the new feature next week.* → La semana que viene lanzamos la nueva funcionalidad.
   - 🔤 wiir ROU-ling aut dhe nuu FII-cher nekst wiik
   - 📝 ✔ Presente continuo para un plan fijo. ✔ Separable: también *rolling the feature out*.
@@ -1636,7 +1641,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 dhe ROUL-aut went wel
   - 📝 ✔ El sustantivo va junto: *a rollout*. ✔ El verbo va separado: *roll out*.
 
-### Roll back ✚ · ✂️ Separable · 💬 sin objeto · revertir, volver a la versión anterior
+### Roll back · ✂️ Separable · 💬 sin objeto · revertir, volver a la versión anterior
 - *We need to roll back the deploy.* → Tenemos que revertir el despliegue.
   - 🔤 wii niid tu roul baek dhe di-PLOI
   - 📝 ✔ *need to* + verbo base. ✔ Separable: también *roll the deploy back*.
@@ -1653,7 +1658,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 wii jaed tu duu a ROUL-baek
   - 📝 ✔ El sustantivo va junto: *a rollback*. ✔ *had to* = pasado de *have to*.
 
-### Back up ✚ · ✂️ Separable · hacer copia de seguridad, respaldar a alguien
+### Back up · ✂️ Separable · hacer copia de seguridad, respaldar a alguien
 - *Back up your files before the update.* → Haz copia de tus archivos antes de la actualización.
   - 🔤 baek ap yor failz bi-FOR dhi AP-deit
   - 📝 ✔ Imperativo: sin sujeto. ✔ Separable: también *back your files up*.
@@ -1670,7 +1675,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 kaen yuu baek mii ap aan dhis
   - 📝 ✔ `on` + el tema. ✔ `can` + verbo base. ✖ ❌ *back up me.*
 
-### Shut down ✚ · ✂️ Separable · 💬 sin objeto · apagar (un sistema), cerrar (una empresa)
+### Shut down · ✂️ Separable · 💬 sin objeto · apagar (un sistema), cerrar (una empresa)
 - *Shut down the server before the update.* → Apaga el servidor antes de la actualización.
   - 🔤 shat daun dhe SER-ver bi-FOR dhi AP-deit
   - 📝 ✔ Apagar un sistema del todo. ✔ Separable: también *shut the server down*. ✖ Para una luz basta *turn off*.
@@ -1687,7 +1692,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
   - 🔤 wiir SHA-ting daun dhi ould SIS-tem
   - 📝 ✔ Doble t: *shutting*. ✔ Presente continuo: está pasando.
 
-### Break down ✚ · 💬 Sin objeto · ✂️ separable al desglosar · averiarse, desglosar
+### Break down · 💬 Sin objeto · ✂️ separable al desglosar · averiarse, desglosar
 - *My car broke down on the highway.* → Se me averió el carro en la carretera.
   - 🔤 mai kaar brouk daun aan dhe JAI-wei
   - 📝 ✔ Sin objeto: averiarse. ✔ Pasado irregular: *break → broke*. ✖ El español dice "se me"; en inglés el sujeto es el carro.
@@ -2035,7 +2040,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 en-DYOI yor dei of
   - 📝 ✔ Imperativo para despedirte. ✔ `your` = tu.
 
-### Hold on / Hang on ✚ · 💬 Sin objeto · espera (un momento), agárrate
+### Hold on / Hang on · 💬 Sin objeto · espera (un momento), agárrate
 - *Hold on a second.* → Espera un segundo.
   - 🔤 jould aan a SE-kend
   - 📝 ✔ Imperativo: sin sujeto. ✔ `a second / a minute` = un momento. ✖ No *wait on a second.*
@@ -2052,7 +2057,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 shii jeld aan tu dhe baar
   - 📝 ✔ Agarrar algo: `hold on to` + cosa. ✔ Pasado irregular: *hold → held*. ✖ Sin "se".
 
-### Give up ✚ · ✂️ Separable · 💬 sin objeto · rendirse, dejar (un hábito)
+### Give up · ✂️ Separable · 💬 sin objeto · rendirse, dejar (un hábito)
 - *Don't give up!* → ¡No te rindas!
   - 🔤 dount guiv ap
   - 📝 ✔ Sin objeto: rendirse. ✔ Imperativo negativo: `Don't` + verbo. ✖ Sin "te".
@@ -2069,7 +2074,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 ji gueiv ap jiz siit for an ould WU-men
   - 📝 ✔ Otro sentido: ceder. ✔ `for` + persona. ✖ Sin `a` personal.
 
-### Come up with ✚ · 🔒 No separable · ocurrirse, proponer (una idea)
+### Come up with · 🔒 No separable · ocurrirse, proponer (una idea)
 - *I came up with a new idea.* → Se me ocurrió una idea nueva.
   - 🔤 ai keim ap widh a nuu ai-DII-a
   - 📝 ✔ Tres palabras: no se separan. ✔ Pasado irregular: *come → came*. ✖ El español dice "se me"; en inglés el sujeto es *I*.
@@ -2086,7 +2091,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 ai kaent kam ap widh E-nii-thing
   - 📝 ✔ En negativa, `anything`. ✖ ❌ *can't come up with nothing* (doble negación).
 
-### Jump in ✚ · 💬 Sin objeto · intervenir, meterse (en la conversación)
+### Jump in · 💬 Sin objeto · intervenir, meterse (en la conversación)
 - *Can I jump in here?* → ¿Puedo decir algo?
   - 🔤 kaen ai dyamp in jiir
   - 📝 ✔ Pedir la palabra en una reunión. ✔ Es el Bloque 24 de ENGLISH_CHUNK.md.
@@ -2103,7 +2108,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 dhe kidz dyampt in dhe puul
   - 📝 ✔ Sentido literal: saltar dentro. ✔ También *jumped into the pool*. ✖ Sin "se".
 
-### Calm down ✚ · 💬 Sin objeto · ✂️ separable con persona · calmarse, tranquilizar
+### Calm down · 💬 Sin objeto · ✂️ separable con persona · calmarse, tranquilizar
 - *Calm down, it's okay.* → Tranquilo, no pasa nada.
   - 🔤 kaam daun, its ou-KEI
   - 📝 ✔ Imperativo: sin sujeto. ✔ La `l` no suena: "kaam". ✖ Con un adulto enfadado puede sonar brusco; mejor *Take it easy.*
@@ -2120,7 +2125,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 thingz kaamd daun AEF-ter dhe ri-LIIS
   - 📝 ✔ Sujeto cosa. ✔ Pasado regular: *calmed* (suena /d/). ✖ Sin "se".
 
-### Slow down ✚ · 💬 Sin objeto · ✂️ separable · ir más despacio, bajar el ritmo
+### Slow down · 💬 Sin objeto · ✂️ separable · ir más despacio, bajar el ritmo
 - *Slow down, please.* → Más despacio, por favor.
   - 🔤 slou daun, pliiz
   - 📝 ✔ Imperativo: sin sujeto. ✔ Al conducir o al hablar.
@@ -2137,7 +2142,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 ai niid tu slou daun aend rest
   - 📝 ✔ Otro sentido: bajar el ritmo de vida. ✔ *need to* + verbo base.
 
-### Put up with ✚ · 🔒 No separable · aguantar, soportar
+### Put up with · 🔒 No separable · aguantar, soportar
 - *I can't put up with this noise.* → No aguanto este ruido.
   - 🔤 ai kaent put ap widh dhis noiz
   - 📝 ✔ Tres palabras: no se separan. ✔ `can't` + verbo base. ✖ ❌ *put up this noise* (falta `with`).
@@ -2153,3 +2158,88 @@ Estos verbos no se confunden con otros de la lista.
 - *You don't have to put up with that.* → No tienes por qué aguantar eso.
   - 🔤 yuu dount jaev tu put ap widh dhaet
   - 📝 ✔ *don't have to* = no es necesario. ✖ No *mustn't* (eso es "está prohibido").
+
+### Head over ✚ · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
+- *I'm heading over now.* → Voy para allá ahora.
+  - 🔤 aim JE-ding OU-ver nau
+  - 📝 ✔ Sin lugar: el otro ya sabe adónde vas. ✔ Presente continuo: ya estás saliendo. ✖ Sin "me".
+- *She headed over to the office.* → Ella se fue para la oficina.
+  - 🔤 shii JE-did OU-ver tu dhi O-fis
+  - 📝 ✔ Con lugar: `head over to` + lugar. ✔ Pasado regular: *headed* (suena /ɪd/). ✖ ❌ *headed over the office* (falta `to`).
+- *I'll head over to your place after work.* → Iré a tu casa después del trabajo.
+  - 🔤 ail jed OU-ver tu yor pleis AEF-ter werk
+  - 📝 ✔ `your place` = tu casa (informal). ✔ `after work` sin artículo.
+- *Let's head over there.* → Vamos para allá.
+  - 🔤 lets jed OU-ver dher
+  - 📝 ✔ Con `there` y `here` no se usa `to`. ✖ ❌ *head over to there.*
+- *What time should we head over?* → ¿A qué hora vamos para allá?
+  - 🔤 wat taim shud wii jed OU-ver
+  - 📝 ✔ `should we` = para proponer o acordar algo. ✔ Al hablar, *What time* sin `at` (*At what time* suena formal).
+
+### Break up ✚ · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
+- *They broke up last month.* → Terminaron el mes pasado.
+  - 🔤 dhei brouk ap laest manth
+  - 📝 ✔ Sin objeto: terminar una relación. ✔ Pasado irregular: *break → broke*. ✖ No *break down* (averiarse).
+- *She broke up with her boyfriend.* → Ella terminó con su novio.
+  - 🔤 shii brouk ap widh jer BOI-frend
+  - 📝 ✔ Con persona: `break up with`. ✖ ❌ *broke up her boyfriend.*
+- *You're breaking up. Can you repeat that?* → Se te corta el audio. ¿Puedes repetirlo?
+  - 🔤 yur BREI-king ap. kaen yuu ri-PIIT dhaet
+  - 📝 ✔ Otro sentido: el audio se corta en una llamada. ✔ El sujeto es la persona: *You're breaking up*. ✖ Sin "se te".
+- *Let's break it up into smaller tasks.* → Dividámoslo en tareas más pequeñas.
+  - 🔤 lets breik it ap IN-tu SMO-ler taesks
+  - 📝 ✔ Dividir: separable, con pronombre en medio. ✔ `into` + las partes. ✔ Muy parecido a *break down* (desglosar).
+- *We had a bad breakup.* → Tuvimos una ruptura difícil.
+  - 🔤 wii jaed a baed BREIK-ap
+  - 📝 ✔ El sustantivo va junto: *a breakup*. ✔ El verbo va separado: *break up*.
+
+### Leave off ✚ · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
+- *Where did we leave off?* → ¿Dónde nos quedamos?
+  - 🔤 wer did wii liiv of
+  - 📝 ✔ Para retomar algo: una clase, una reunión, una serie. ✔ Con `did`, verbo base: *leave*. ✖ ❌ *Where did we stay?*
+- *Let's continue where we left off.* → Sigamos donde lo dejamos.
+  - 🔤 lets ken-TI-nyuu wer wii left of
+  - 📝 ✔ Pasado irregular: *leave → left*. ✔ Después de `where`, orden normal. ✖ Sin "lo": ❌ *where we left it off.*
+- *He picked up where he left off.* → Retomó donde lo había dejado.
+  - 🔤 ji pikt ap wer ji left of
+  - 📝 ✔ Frase muy común: `pick up where you left off`. ✔ Aquí *pick up* = retomar.
+- *You left my name off the list.* → Dejaste mi nombre fuera de la lista.
+  - 🔤 yuu left mai neim of dhe list
+  - 📝 ✔ Otro sentido: omitir. ✔ `leave` + cosa + `off` + lista. ✖ No *out of the list.*
+- *Did you leave it off on purpose?* → ¿Lo omitiste a propósito?
+  - 🔤 did yuu liiv it of aan PER-pes
+  - 📝 ✔ Pronombre en medio. ✖ ❌ *leave off it.* ✔ `on purpose` = a propósito.
+
+### Piss off ✚ · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
+- *That really pissed me off.* → Eso me cabreó mucho.
+  - 🔤 dhaet RII-lii pist mii of
+  - 📝 ✔ Pronombre en medio. ✖ ❌ *pissed off me.* ⚠️ Vulgar: solo con amigos. En el trabajo: *That really annoyed me.*
+- *I'm pissed off.* → Estoy cabreado.
+  - 🔤 aim pist of
+  - 📝 ✔ `be pissed off` = estar enfadado. ✔ En EE. UU. también solo *I'm pissed*. ✖ En inglés británico, *pissed* solo = borracho.
+- *He's pissed off at his boss.* → Está cabreado con su jefe.
+  - 🔤 jiiz pist of aet jiz bos
+  - 📝 ✔ `at` o `with` + persona; `about` + cosa. ✖ Sin `a` personal.
+- *It pisses me off when people are late.* → Me cabrea que la gente llegue tarde.
+  - 🔤 it PI-siz mii of wen PII-pel aar leit
+  - 📝 ✔ 3ª persona con `es` (*pisses*). ✔ `when` + oración. ✔ Versión educada: *It bothers me when…*
+- *He told me to piss off.* → Me dijo que me largara.
+  - 🔤 ji tould mii tu pis of
+  - 📝 ✔ Otro sentido, sobre todo británico: "lárgate". ⚠️ *Piss off!* es un insulto: entiéndelo, pero no lo uses.
+
+### Trade off ✚ · ✂️ Separable · sacrificar una cosa por otra, compensar
+- *We traded off quality for speed.* → Sacrificamos calidad por velocidad.
+  - 🔤 wii TREI-did of KWAA-le-tii for spiid
+  - 📝 ✔ `trade off` + lo que pierdes + `for` + lo que ganas. ✔ Pasado regular: *traded* (suena /ɪd/).
+- *I don't want to trade off my free time for money.* → No quiero sacrificar mi tiempo libre por dinero.
+  - 🔤 ai dount waant tu treid of mai frii taim for MA-nii
+  - 📝 ✔ *want to* + verbo base. ✔ `my free time` = lo que pierdes. ✖ No *by money.*
+- *You have to trade off cost against performance.* → Tienes que buscar el equilibrio entre costo y rendimiento.
+  - 🔤 yuu jaev tu treid of kost e-GUENST per-FOR-mens
+  - 📝 ✔ `trade off A against B` = comparar dos cosas y buscar un equilibrio. ✔ *have to* + verbo base.
+- *We can't trade it off for anything.* → No podemos sacrificarlo por nada.
+  - 🔤 wii kaent treid it of for E-nii-thing
+  - 📝 ✔ Pronombre en medio. ✖ ❌ *trade off it.* ✔ En negativa, `anything`.
+- *There's always a trade-off.* → Siempre hay que renunciar a algo.
+  - 🔤 dherz OL-weiz a TREID-of
+  - 📝 ✔ El sustantivo lleva guion: *a trade-off*. ✔ Es la forma más común, sobre todo en entrevistas técnicas.

@@ -4,7 +4,7 @@
 > Cada palabra lleva su fonética (como en tu app), cómo se lee con letras del español y su traducción.
 > Las palabras están agrupadas por el sonido o la regla que comparten, para aprender el patrón.
 > ✱ = fonética completada o corregida con un diccionario en internet (tu app la mostraba cortada o con error).
-> ✚ = palabra añadida después de las capturas de tu app: su fonética viene de un diccionario en internet.
+> ✚ = lo más nuevo: palabras de la última tanda (2026-12-26). Las palabras añadidas después de las capturas de tu app llevan la fonética de un diccionario en internet.
 
 ## Cómo leer la fonética
 
@@ -47,13 +47,13 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | within | /wɪˈθɪn/ | wi-THIN | dentro de |
 | theater | /ˈθi.ə.tɚ/ | THII-e-ter | teatro |
 | hypothetical ✱ | /ˌhaɪ.pəˈθɛ.tɪ.kəl/ | jai-pe-THE-ti-kel | hipotético |
-| thin ✚ | /θɪn/ | thin | delgado |
-| threat ✚ | /θrɛt/ | thret | amenaza |
-| threats ✚ | /θrɛts/ | threts | amenazas |
-| through ✚ | /θru/ | thruu | a través de |
-| healthy ✚ | /ˈhɛl.θi/ | JEL-thii | sano, saludable |
-| thrown ✚ | /θroʊn/ | throun | lanzado, tirado |
-| aesthetics ✚ | /ɛsˈθɛ.tɪks/ | es-THE-tiks | estética |
+| thin | /θɪn/ | thin | delgado |
+| threat | /θrɛt/ | thret | amenaza |
+| threats | /θrɛts/ | threts | amenazas |
+| through | /θru/ | thruu | a través de |
+| healthy | /ˈhɛl.θi/ | JEL-thii | sano, saludable |
+| thrown | /θroʊn/ | throun | lanzado, tirado |
+| aesthetics | /ɛsˈθɛ.tɪks/ | es-THE-tiks | estética |
 
 ### /ð/ → "dh" con voz
 
@@ -65,12 +65,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | otherwise | /ˈʌ.ðɚˌwaɪz/ | A-dher-waiz | de lo contrario |
 | algorithm | /ˈæl.ɡɚ.ɪ.ðəm/ | AEL-guer-i-dhem | algoritmo |
 | furthest ✱ | /ˈfɝ.ðɪst/ | FER-dhist | más lejano |
-| smooth ✚ | /smuð/ | smuudh | suave, fluido |
-| although ✚ | /ɔlˈðoʊ/ | ol-DHOU | aunque |
-| bothered ✚ | /ˈbɑ.ðɚd/ | BAA-dherd | molesto |
-| gather ✚ | /ˈɡæ.ðɚ/ | GAE-dher | reunir |
-| further ✚ | /ˈfɝ.ðɚ/ | FER-dher | más, adicional |
-| whether ✚ | /ˈwɛ.ðɚ/ | WE-dher | si (suena igual que *weather*) |
+| smooth | /smuð/ | smuudh | suave, fluido |
+| although | /ɔlˈðoʊ/ | ol-DHOU | aunque |
+| bothered | /ˈbɑ.ðɚd/ | BAA-dherd | molesto |
+| gather | /ˈɡæ.ðɚ/ | GAE-dher | reunir |
+| further | /ˈfɝ.ðɚ/ | FER-dher | más, adicional |
+| whether | /ˈwɛ.ðɚ/ | WE-dher | si (suena igual que *weather*) |
 
 ### /ʃ/ → "sh"
 
@@ -90,14 +90,16 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | patience | /ˈpeɪ.ʃəns/ | PEI-shens | paciencia |
 | musician | /mjuˈzɪ.ʃən/ | myuu-ZI-shen | músico |
 | relationship | /rɪˈleɪ.ʃən.ʃɪp/ | ri-LEI-shen-ship | relación |
-| sufficient ✚ | /səˈfɪ.ʃənt/ | se-FI-shent | suficiente |
-| troubleshoot ✚ | /ˈtrʌ.bəl.ˌʃut/ | TRA-bel-shuut | solucionar problemas |
-| session ✚ | /ˈsɛ.ʃən/ | SE-shen | sesión |
-| crucial ✚ | /ˈkru.ʃəl/ | KRUU-shel | crucial |
-| social media ✚ | /ˈsoʊ.ʃəl ˈmi.di.ə/ | SOU-shel MII-dii-e | redes sociales |
-| passionate ✚ | /ˈpæ.ʃə.nət/ | PAE-she-net | apasionado |
-| anxious ✚ | /ˈæŋk.ʃəs/ | AENGK-shes | ansioso |
-| cautious ✚ | /ˈkɔ.ʃəs/ | KO-shes | cauteloso |
+| sufficient | /səˈfɪ.ʃənt/ | se-FI-shent | suficiente |
+| troubleshoot | /ˈtrʌ.bəl.ˌʃut/ | TRA-bel-shuut | solucionar problemas |
+| session | /ˈsɛ.ʃən/ | SE-shen | sesión |
+| crucial | /ˈkru.ʃəl/ | KRUU-shel | crucial |
+| social media | /ˈsoʊ.ʃəl ˈmi.di.ə/ | SOU-shel MII-dii-e | redes sociales |
+| passionate | /ˈpæ.ʃə.nət/ | PAE-she-net | apasionado |
+| anxious | /ˈæŋk.ʃəs/ | AENGK-shes | ansioso |
+| cautious | /ˈkɔ.ʃəs/ | KO-shes | cauteloso |
+| shelter ✚ | /ˈʃɛl.tɚ/ | SHEL-ter | refugio |
+| ship ✚ | /ʃɪp/ | ship | barco, enviar |
 
 ### /tʃ/ → "ch"
 
@@ -111,10 +113,11 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | structure | /ˈstrʌk.tʃɚ/ | STRAK-cher | estructura |
 | architecture | /ˈɑr.kəˌtɛk.tʃɚ/ | AAR-ke-tek-cher | arquitectura |
 | natural | /ˈnætʃ.rəl/ | NAECH-rel | natural |
-| chart ✚ | /tʃɑrt/ | chaart | gráfico |
-| charger ✚ | /ˈtʃɑr.dʒɚ/ | CHAAR-dyer | cargador |
-| launch ✚ | /lɔntʃ/ | lonch | lanzar, lanzamiento |
-| lunch ✚ | /lʌntʃ/ | lanch | almuerzo (≠ *launch*) |
+| chart | /tʃɑrt/ | chaart | gráfico |
+| charger | /ˈtʃɑr.dʒɚ/ | CHAAR-dyer | cargador |
+| launch | /lɔntʃ/ | lonch | lanzar, lanzamiento |
+| lunch | /lʌntʃ/ | lanch | almuerzo (≠ *launch*) |
+| charm ✚ | /tʃɑrm/ | chaarm | encanto |
 
 ### /dʒ/ → "dy"
 
@@ -127,14 +130,14 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | objective | /əbˈdʒɛk.tɪv/ | eb-DYEK-tiv | objetivo |
 | regional | /ˈri.dʒə.nəl/ | RII-dye-nel | regional |
 | apologize | /əˈpɑ.ləˌdʒaɪz/ | e-PAA-le-dyaiz | disculparse |
-| imaginary ✚ | /ɪˈmæ.dʒɪˌnɛ.ri/ | i-MAE-dyi-ne-rii | imaginario |
-| strategies ✚ | /ˈstræ.tə.dʒiz/ | STRAE-te-dyiiz | estrategias |
-| management ✚ | /ˈmæ.nɪdʒ.mənt/ | MAE-nidy-ment | gestión |
-| engine ✚ | /ˈɛn.dʒɪn/ | EN-dyin | motor |
-| jump ✚ | /dʒʌmp/ | dyamp | saltar |
-| budget ✚ | /ˈbʌ.dʒɪt/ | BA-dyit | presupuesto |
-| fridge ✚ | /frɪdʒ/ | fridy | nevera |
-| reject ✚ | /rɪˈdʒɛkt/ | ri-DYEKT | rechazar |
+| imaginary | /ɪˈmæ.dʒɪˌnɛ.ri/ | i-MAE-dyi-ne-rii | imaginario |
+| strategies | /ˈstræ.tə.dʒiz/ | STRAE-te-dyiiz | estrategias |
+| management | /ˈmæ.nɪdʒ.mənt/ | MAE-nidy-ment | gestión |
+| engine | /ˈɛn.dʒɪn/ | EN-dyin | motor |
+| jump | /dʒʌmp/ | dyamp | saltar |
+| budget | /ˈbʌ.dʒɪt/ | BA-dyit | presupuesto |
+| fridge | /frɪdʒ/ | fridy | nevera |
+| reject | /rɪˈdʒɛkt/ | ri-DYEKT | rechazar |
 
 ### /ʒ/ → "zh"
 
@@ -144,9 +147,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 |---|---|---|---|
 | genre | /ˈʒɑn.rə/ | ZHAAN-re | género |
 | arbitrage | /ˈɑr.bɪˌtrɑʒ/ | AAR-bi-traazh | arbitraje |
-| pleasure ✚ | /ˈplɛ.ʒɚ/ | PLE-zher | placer |
-| measure ✚ | /ˈmɛ.ʒɚ/ | ME-zher | medida, medir |
-| measures ✚ | /ˈmɛ.ʒɚz/ | ME-zherz | medidas |
+| pleasure | /ˈplɛ.ʒɚ/ | PLE-zher | placer |
+| measure | /ˈmɛ.ʒɚ/ | ME-zher | medida, medir |
+| measures | /ˈmɛ.ʒɚz/ | ME-zherz | medidas |
 
 ### gh y ph suenan /f/
 
@@ -177,16 +180,18 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | relaxing | /riˈlæks.ɪŋ/ | rii-LAEKS-ing | relajante |
 | daring | /ˈdɛ.rɪŋ/ | DE-ring | atrevido |
 | mountaineering | /ˌmaʊn.təˈnɪ.rɪŋ/ | maun-te-NI-ring | alpinismo |
-| angry ✚ | /ˈæŋ.ɡri/ | AENG-grii | enojado |
-| struggling ✚ | /ˈstrʌ.ɡə.lɪŋ/ | STRA-gue-ling | luchando |
-| prioritizing ✚ | /praɪˈɔ.rə.taɪ.zɪŋ/ | prai-O-re-tai-zing | priorizando |
-| generating ✚ | /ˈdʒɛ.nɚˌeɪ.tɪŋ/ | DYE-ne-rei-ting | generando |
-| rang ✚ | /ræŋ/ | raeng | sonó (de ring) |
-| being ✚ | /ˈbi.ɪŋ/ | BII-ing | ser, siendo |
-| well-being ✚ | /ˌwɛlˈbi.ɪŋ/ | wel-BII-ing | bienestar |
-| framing ✚ | /ˈfreɪ.mɪŋ/ | FREI-ming | enfoque, encuadre |
-| yawning ✚ | /ˈjɔ.nɪŋ/ | YO-ning | bostezando |
-| facing ✚ | /ˈfeɪ.sɪŋ/ | FEI-sing | enfrentando |
+| angry | /ˈæŋ.ɡri/ | AENG-grii | enojado |
+| struggling | /ˈstrʌ.ɡə.lɪŋ/ | STRA-gue-ling | luchando |
+| prioritizing | /praɪˈɔ.rə.taɪ.zɪŋ/ | prai-O-re-tai-zing | priorizando |
+| generating | /ˈdʒɛ.nɚˌeɪ.tɪŋ/ | DYE-ne-rei-ting | generando |
+| rang | /ræŋ/ | raeng | sonó (de ring) |
+| being | /ˈbi.ɪŋ/ | BII-ing | ser, siendo |
+| well-being | /ˌwɛlˈbi.ɪŋ/ | wel-BII-ing | bienestar |
+| framing | /ˈfreɪ.mɪŋ/ | FREI-ming | enfoque, encuadre |
+| yawning | /ˈjɔ.nɪŋ/ | YO-ning | bostezando |
+| facing | /ˈfeɪ.sɪŋ/ | FEI-sing | enfrentando |
+| flagging ✚ | /ˈflæ.ɡɪŋ/ | FLAE-guing | señalando, avisando de |
+| wandering ✚ | /ˈwɑn.də.rɪŋ/ | WAAN-de-ring | deambulando, errante |
 
 ## 2. Letras mudas y s + consonante
 
@@ -210,12 +215,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | would | /wʊd/ | wud | haría |
 | could ✱ | /kʊd/ | kud | podría |
 | should | /ʃʊd/ | shud | debería |
-| calm ✚ | /kɑm/ | kaam | calmado |
-| write ✚ | /raɪt/ | rait | escribir |
-| highlight ✚ | /ˈhaɪ.laɪt/ | JAI-lait | resaltar, lo más destacado |
-| might ✚ | /maɪt/ | mait | podría |
-| wrapper ✚ | /ˈræ.pɚ/ | RAE-per | envoltorio, envoltura |
-| sword ✚ | /sɔrd/ | sord | espada |
+| calm | /kɑm/ | kaam | calmado |
+| write | /raɪt/ | rait | escribir |
+| highlight | /ˈhaɪ.laɪt/ | JAI-lait | resaltar, lo más destacado |
+| might | /maɪt/ | mait | podría |
+| wrapper | /ˈræ.pɚ/ | RAE-per | envoltorio, envoltura |
+| sword | /sɔrd/ | sord | espada |
 
 ### Empieza con s + consonante: no añadas "e" delante
 
@@ -230,17 +235,18 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | spicy | /ˈspaɪ.si/ | SPAI-sii | picante |
 | stylish | /ˈstaɪ.lɪʃ/ | STAI-lish | elegante |
 | stunning | /ˈstʌ.nɪŋ/ | STA-ning | impresionante |
-| stale ✚ | /steɪl/ | steil | obsoleto |
-| scared ✚ | /skɛrd/ | skerd | asustado |
-| spot on ✚ | /spɑt ɑn/ | spaat aan | exacto |
-| statistics ✚ | /stəˈtɪs.tɪks/ | ste-TIS-tiks | estadísticas |
-| spooky ✚ | /ˈspu.ki/ | SPUU-kii | espeluznante |
-| schedule ✚ | /ˈskɛ.dʒul/ | SKE-dyul | horario |
-| statement ✚ | /ˈsteɪt.mənt/ | STEIT-ment | declaración, extracto |
-| strategy ✚ | /ˈstræ.tə.dʒi/ | STRAE-te-dyii | estrategia |
-| spacious ✚ | /ˈspeɪ.ʃəs/ | SPEI-shes | espacioso |
-| story ✚ | /ˈstɔ.ri/ | STO-rii | historia, cuento |
-| starving ✚ | /ˈstɑr.vɪŋ/ | STAAR-ving | muerto de hambre |
+| stale | /steɪl/ | steil | obsoleto |
+| scared | /skɛrd/ | skerd | asustado |
+| spot on | /spɑt ɑn/ | spaat aan | exacto |
+| statistics | /stəˈtɪs.tɪks/ | ste-TIS-tiks | estadísticas |
+| spooky | /ˈspu.ki/ | SPUU-kii | espeluznante |
+| schedule | /ˈskɛ.dʒul/ | SKE-dyul | horario |
+| statement | /ˈsteɪt.mənt/ | STEIT-ment | declaración, extracto |
+| strategy | /ˈstræ.tə.dʒi/ | STRAE-te-dyii | estrategia |
+| spacious | /ˈspeɪ.ʃəs/ | SPEI-shes | espacioso |
+| story | /ˈstɔ.ri/ | STO-rii | historia, cuento |
+| starving | /ˈstɑr.vɪŋ/ | STAAR-ving | muerto de hambre |
+| spike ✚ | /spaɪk/ | spaik | pico, aumento repentino |
 
 ## 3. Terminaciones
 
@@ -255,13 +261,13 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | imagination | /ɪˌmæ.dʒəˈneɪ.ʃən/ | i-mae-dye-NEI-shen | imaginación |
 | migration | /maɪˈɡreɪ.ʃən/ | mai-GREI-shen | migración |
 | relocation ✱ | /ˌri.loʊˈkeɪ.ʃən/ | rii-lou-KEI-shen | reubicación |
-| function ✚ | /ˈfʌŋk.ʃən/ | FANGK-shen | función |
-| satisfaction ✚ | /ˌsæ.tɪsˈfæk.ʃən/ | sae-tis-FAEK-shen | satisfacción |
-| pollution ✚ | /pəˈlu.ʃən/ | pe-LUU-shen | contaminación |
-| action ✚ | /ˈæk.ʃən/ | AEK-shen | acción |
-| affection ✚ | /əˈfɛk.ʃən/ | e-FEK-shen | cariño, afecto |
-| preservation ✚ | /ˌprɛ.zɚˈveɪ.ʃən/ | pre-zer-VEI-shen | conservación |
-| population ✚ | /ˌpɑ.pjəˈleɪ.ʃən/ | paa-pye-LEI-shen | población |
+| function | /ˈfʌŋk.ʃən/ | FANGK-shen | función |
+| satisfaction | /ˌsæ.tɪsˈfæk.ʃən/ | sae-tis-FAEK-shen | satisfacción |
+| pollution | /pəˈlu.ʃən/ | pe-LUU-shen | contaminación |
+| action | /ˈæk.ʃən/ | AEK-shen | acción |
+| affection | /əˈfɛk.ʃən/ | e-FEK-shen | cariño, afecto |
+| preservation | /ˌprɛ.zɚˈveɪ.ʃən/ | pre-zer-VEI-shen | conservación |
+| population | /ˌpɑ.pjəˈleɪ.ʃən/ | paa-pye-LEI-shen | población |
 
 ### -ge(s) → /ɪdʒ/ o /ədʒ/ (plural /ɪdʒɪz/)
 
@@ -276,9 +282,10 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | leverage | /ˈlɛ.vɚ.ɪdʒ/ | LE-ver-idy | apalancamiento |
 | luggage | /ˈlʌ.ɡɪdʒ/ | LA-guidy | equipaje |
 | courage | /ˈkɝ.ədʒ/ | KER-edy | coraje |
-| wages ✚ | /ˈweɪ.dʒɪz/ | WEI-dyiz | salarios |
-| messages ✚ | /ˈmɛ.sɪ.dʒɪz/ | ME-si-dyiz | mensajes |
-| heritage ✚ | /ˈhɛ.rɪ.tɪdʒ/ | JE-ri-tidy | patrimonio, herencia |
+| wages | /ˈweɪ.dʒɪz/ | WEI-dyiz | salarios |
+| messages | /ˈmɛ.sɪ.dʒɪz/ | ME-si-dyiz | mensajes |
+| heritage | /ˈhɛ.rɪ.tɪdʒ/ | JE-ri-tidy | patrimonio, herencia |
+| outage ✚ | /ˈaʊ.tɪdʒ/ | AU-tidy | apagón, caída del servicio |
 
 ### -ed final: suena /t/, /d/ o /ɪd/
 
@@ -296,16 +303,16 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | entered | /ˈɛ.nɚd/ | E-nerd | entró |
 | declared | /dɪˈklɛrd/ | di-KLERD | declaró |
 | tired | /ˈtaɪ.ɚd/ | TAI-erd | cansado |
-| postponed ✚ | /poʊstˈpoʊnd/ | poust-POUND | pospuesto |
-| enhanced ✚ | /ɪnˈhænst/ | in-JAENST | mejorado |
-| encountered ✚ | /ɪnˈkaʊn.tɚd/ | in-KAUN-terd | encontró |
-| honored ✚ | /ˈɑ.nɚd/ | AA-nerd | honrado (la h no suena) |
-| deceased ✚ | /dɪˈsist/ | di-SIIST | fallecido |
-| arranged ✚ | /əˈreɪndʒd/ | e-REINDYD | organizado, acordado |
-| disagreed ✚ | /ˌdɪs.əˈɡrid/ | dis-e-GRIID | no estuvo de acuerdo |
-| overwhelmed ✚ | /ˌoʊ.vɚˈwɛlmd/ | ou-ver-WELMD | abrumado |
-| decorated ✚ | /ˈdɛ.kəˌreɪ.tɪd/ | DE-ke-rei-tid | decorado |
-| refused ✚ | /rɪˈfjuzd/ | ri-FYUUZD | se negó, rechazó |
+| postponed | /poʊstˈpoʊnd/ | poust-POUND | pospuesto |
+| enhanced | /ɪnˈhænst/ | in-JAENST | mejorado |
+| encountered | /ɪnˈkaʊn.tɚd/ | in-KAUN-terd | encontró |
+| honored | /ˈɑ.nɚd/ | AA-nerd | honrado (la h no suena) |
+| deceased | /dɪˈsist/ | di-SIIST | fallecido |
+| arranged | /əˈreɪndʒd/ | e-REINDYD | organizado, acordado |
+| disagreed | /ˌdɪs.əˈɡrid/ | dis-e-GRIID | no estuvo de acuerdo |
+| overwhelmed | /ˌoʊ.vɚˈwɛlmd/ | ou-ver-WELMD | abrumado |
+| decorated | /ˈdɛ.kəˌreɪ.tɪd/ | DE-ke-rei-tid | decorado |
+| refused | /rɪˈfjuzd/ | ri-FYUUZD | se negó, rechazó |
 
 ### -s / -es final: suena /s/, /z/ o /ɪz/
 
@@ -330,15 +337,15 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | describes | /dɪsˈkraɪbz/ | dis-KRAIBZ | describe |
 | bumps | /bʌmps/ | bamps | baches |
 | centuries | /ˈsɛn.tʃɚ.iz/ | SEN-cher-iiz | siglos |
-| characters ✚ | /ˈkɛr.ək.tɚz/ | KER-ek-terz | caracteres |
-| basics ✚ | /ˈbeɪ.sɪks/ | BEI-siks | conceptos básicos |
-| determiners ✚ | /dɪˈtɝ.mɪ.nɚz/ | di-TER-mi-nerz | determinantes |
-| identifiers ✚ | /aɪˈdɛn.tɪˌfaɪ.ɚz/ | ai-DEN-ti-fai-erz | identificadores |
-| ideas ✚ | /aɪˈdi.əz/ | ai-DII-ez | ideas |
-| exercises ✚ | /ˈɛk.sɚˌsaɪ.zɪz/ | EK-ser-sai-ziz | ejercicios |
-| twists ✚ | /twɪsts/ | twists | giros |
-| sales ✚ | /seɪlz/ | seilz | ventas |
-| odds ✚ | /ɑdz/ | aadz | probabilidades |
+| characters | /ˈkɛr.ək.tɚz/ | KER-ek-terz | caracteres |
+| basics | /ˈbeɪ.sɪks/ | BEI-siks | conceptos básicos |
+| determiners | /dɪˈtɝ.mɪ.nɚz/ | di-TER-mi-nerz | determinantes |
+| identifiers | /aɪˈdɛn.tɪˌfaɪ.ɚz/ | ai-DEN-ti-fai-erz | identificadores |
+| ideas | /aɪˈdi.əz/ | ai-DII-ez | ideas |
+| exercises | /ˈɛk.sɚˌsaɪ.zɪz/ | EK-ser-sai-ziz | ejercicios |
+| twists | /twɪsts/ | twists | giros |
+| sales | /seɪlz/ | seilz | ventas |
+| odds | /ɑdz/ | aadz | probabilidades |
 
 ### -ly: "li" corta y sin acento
 
@@ -362,17 +369,17 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | confidently | /ˈkɑn.fə.dənt.li/ | KAAN-fe-dent-lii | con confianza |
 | typically | /ˈtɪ.pɪ.kə.li/ | TI-pi-ke-lii | típicamente |
 | generally | /ˈdʒɛn.rə.li/ | DYEN-re-lii | generalmente |
-| actually ✚ | /ˈæk.tʃu.ə.li/ | AEK-chuu-e-lii | en realidad |
-| unfairly ✚ | /ʌnˈfɛr.li/ | an-FER-lii | injustamente |
-| mistakenly ✚ | /mɪˈsteɪ.kən.li/ | mi-STEI-ken-lii | por error |
-| mostly ✚ | /ˈmoʊst.li/ | MOUST-lii | mayormente |
-| merely ✚ | /ˈmɪr.li/ | MIR-lii | meramente, simplemente |
-| instantly ✚ | /ˈɪn.stənt.li/ | IN-stent-lii | al instante |
-| immediately ✚ | /ɪˈmi.di.ət.li/ | i-MII-dii-et-lii | inmediatamente |
-| entirely ✚ | /ɪnˈtaɪɚ.li/ | in-TAIER-lii | completamente |
-| solely ✚ | /ˈsoʊl.li/ | SOUL-lii | únicamente |
-| significantly ✚ | /sɪɡˈnɪ.fɪ.kənt.li/ | sig-NI-fi-kent-lii | considerablemente |
-| rarely ✚ | /ˈrɛr.li/ | RER-lii | rara vez |
+| actually | /ˈæk.tʃu.ə.li/ | AEK-chuu-e-lii | en realidad |
+| unfairly | /ʌnˈfɛr.li/ | an-FER-lii | injustamente |
+| mistakenly | /mɪˈsteɪ.kən.li/ | mi-STEI-ken-lii | por error |
+| mostly | /ˈmoʊst.li/ | MOUST-lii | mayormente |
+| merely | /ˈmɪr.li/ | MIR-lii | meramente, simplemente |
+| instantly | /ˈɪn.stənt.li/ | IN-stent-lii | al instante |
+| immediately | /ɪˈmi.di.ət.li/ | i-MII-dii-et-lii | inmediatamente |
+| entirely | /ɪnˈtaɪɚ.li/ | in-TAIER-lii | completamente |
+| solely | /ˈsoʊl.li/ | SOUL-lii | únicamente |
+| significantly | /sɪɡˈnɪ.fɪ.kənt.li/ | sig-NI-fi-kent-lii | considerablemente |
+| rarely | /ˈrɛr.li/ | RER-lii | rara vez |
 
 ### -le / -al final: sílaba débil "bel", "pel", "tel"
 
@@ -387,20 +394,20 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | multiple | /ˈmʌl.tə.pəl/ | MAL-te-pel | múltiple |
 | fatal ✱ | /ˈfeɪ.təl/ | FEI-tel | mortal |
 | vowel | /ˈvaʊ.əl/ | VAU-el | vocal |
-| trouble ✚ | /ˈtrʌ.bəl/ | TRA-bel | problema |
-| illegal ✚ | /ɪˈli.ɡəl/ | i-LII-guel | ilegal |
-| several ✚ | /ˈsɛv.rəl/ | SEV-rel | varios |
-| possible ✚ | /ˈpɑ.sə.bəl/ | PAA-se-bel | posible |
-| little ✚ | /ˈlɪ.təl/ | LI-tel | poco |
-| memorable ✚ | /ˈmɛm.rə.bəl/ | MEM-re-bel | memorable |
-| reliable ✚ | /rɪˈlaɪ.ə.bəl/ | ri-LAI-e-bel | confiable |
-| renewable ✚ | /rɪˈnu.ə.bəl/ | ri-NUU-e-bel | renovable |
-| title ✚ | /ˈtaɪ.təl/ | TAI-tel | título |
-| article ✚ | /ˈɑr.tɪ.kəl/ | AAR-ti-kel | artículo |
-| handle ✚ | /ˈhæn.dəl/ | JAEN-del | manejar |
-| profitable ✚ | /ˈprɑ.fɪ.tə.bəl/ | PRAA-fi-te-bel | rentable |
-| reusable ✚ | /riˈju.zə.bəl/ | rii-YUU-ze-bel | reutilizable |
-| sustainable ✚ | /səˈsteɪ.nə.bəl/ | se-STEI-ne-bel | sostenible |
+| trouble | /ˈtrʌ.bəl/ | TRA-bel | problema |
+| illegal | /ɪˈli.ɡəl/ | i-LII-guel | ilegal |
+| several | /ˈsɛv.rəl/ | SEV-rel | varios |
+| possible | /ˈpɑ.sə.bəl/ | PAA-se-bel | posible |
+| little | /ˈlɪ.təl/ | LI-tel | poco |
+| memorable | /ˈmɛm.rə.bəl/ | MEM-re-bel | memorable |
+| reliable | /rɪˈlaɪ.ə.bəl/ | ri-LAI-e-bel | confiable |
+| renewable | /rɪˈnu.ə.bəl/ | ri-NUU-e-bel | renovable |
+| title | /ˈtaɪ.təl/ | TAI-tel | título |
+| article | /ˈɑr.tɪ.kəl/ | AAR-ti-kel | artículo |
+| handle | /ˈhæn.dəl/ | JAEN-del | manejar |
+| profitable | /ˈprɑ.fɪ.tə.bəl/ | PRAA-fi-te-bel | rentable |
+| reusable | /riˈju.zə.bəl/ | rii-YUU-ze-bel | reutilizable |
+| sustainable | /səˈsteɪ.nə.bəl/ | se-STEI-ne-bel | sostenible |
 
 ### -ate en verbos: /eɪt/ ("eit")
 
@@ -412,14 +419,14 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | violate | /ˈvaɪ.ə.leɪt/ | VAI-e-leit | violar |
 | appreciate | /əˈpri.ʃi.eɪt/ | e-PRII-shii-eit | agradecer |
 | separate | /ˈsɛ.prət/ | SE-pret | separado |
-| hesitate ✚ | /ˈhɛ.zəˌteɪt/ | JE-ze-teit | dudar |
-| participate ✚ | /pɑrˈtɪ.sə.peɪt/ | paar-TI-se-peit | participar |
-| graduate ✚ | /ˈɡræ.dʒu.eɪt/ | GRAE-dyuu-eit | graduarse (verbo) |
-| negotiate ✚ | /nɪˈɡoʊ.ʃiˌeɪt/ | ni-GOU-shii-eit | negociar |
-| assimilate ✚ | /əˈsɪ.məˌleɪt/ | e-SI-me-leit | asimilar |
-| renovate ✚ | /ˈrɛ.nəˌveɪt/ | RE-ne-veit | renovar |
-| vibrate ✚ | /ˈvaɪ.breɪt/ | VAI-breit | vibrar |
-| climate ✚ | /ˈklaɪ.mət/ | KLAI-met | clima (es sustantivo: -ate suena "met", no "eit") |
+| hesitate | /ˈhɛ.zəˌteɪt/ | JE-ze-teit | dudar |
+| participate | /pɑrˈtɪ.sə.peɪt/ | paar-TI-se-peit | participar |
+| graduate | /ˈɡræ.dʒu.eɪt/ | GRAE-dyuu-eit | graduarse (verbo) |
+| negotiate | /nɪˈɡoʊ.ʃiˌeɪt/ | ni-GOU-shii-eit | negociar |
+| assimilate | /əˈsɪ.məˌleɪt/ | e-SI-me-leit | asimilar |
+| renovate | /ˈrɛ.nəˌveɪt/ | RE-ne-veit | renovar |
+| vibrate | /ˈvaɪ.breɪt/ | VAI-breit | vibrar |
+| climate | /ˈklaɪ.mət/ | KLAI-met | clima (es sustantivo: -ate suena "met", no "eit") |
 
 ### -ity: el acento cae justo antes
 
@@ -429,11 +436,11 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 |---|---|---|---|
 | curiosity | /ˌkjʊ.riˈɑ.sə.ti/ | kyu-rii-AA-se-tii | curiosidad |
 | university ✱ | /ˌju.nɪˈvɝ.sə.ti/ | yuu-ni-VER-se-tii | universidad |
-| variety ✚ | /vəˈraɪ.ə.ti/ | ve-RAI-e-tii | variedad |
-| tenacity ✚ | /təˈnæ.sə.ti/ | te-NAE-se-tii | tenacidad |
-| vulnerabilities ✚ | /ˌvʌl.nɚ.əˈbɪ.lə.tiz/ | val-ner-e-BI-le-tiiz | vulnerabilidades |
-| fragility ✚ | /frəˈdʒɪ.lə.ti/ | fre-DYI-le-tii | fragilidad |
-| society ✚ | /səˈsaɪ.ə.ti/ | se-SAI-e-tii | sociedad |
+| variety | /vəˈraɪ.ə.ti/ | ve-RAI-e-tii | variedad |
+| tenacity | /təˈnæ.sə.ti/ | te-NAE-se-tii | tenacidad |
+| vulnerabilities | /ˌvʌl.nɚ.əˈbɪ.lə.tiz/ | val-ner-e-BI-le-tiiz | vulnerabilidades |
+| fragility | /frəˈdʒɪ.lə.ti/ | fre-DYI-le-tii | fragilidad |
+| society | /səˈsaɪ.ə.ti/ | se-SAI-e-tii | sociedad |
 
 ### -er / -or final → /ɚ/ ("er" con r suave)
 
@@ -455,12 +462,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | neighborhood | /ˈneɪ.bɚˌhʊd/ | NEI-ber-jud | vecindario |
 | exercise | /ˈɛks.ɚˌsaɪz/ | EKS-er-saiz | ejercicio |
 | failure | /ˈfeɪl.jɚ/ | FEIL-yer | fracaso |
-| limiter ✚ | /ˈlɪ.mɪ.tɚ/ | LI-mi-ter | limitador |
-| competitor ✚ | /kəmˈpɛ.tɪ.tɚ/ | kem-PE-ti-ter | competidor |
-| consumer ✚ | /kənˈsu.mɚ/ | ken-SUU-mer | consumidor |
-| behavior ✚ | /bɪˈheɪ.vjɚ/ | bi-JEI-vyer | comportamiento |
-| eager ✚ | /ˈi.ɡɚ/ | II-guer | con muchas ganas |
-| reminder ✚ | /rɪˈmaɪn.dɚ/ | ri-MAIN-der | recordatorio |
+| limiter | /ˈlɪ.mɪ.tɚ/ | LI-mi-ter | limitador |
+| competitor | /kəmˈpɛ.tɪ.tɚ/ | kem-PE-ti-ter | competidor |
+| consumer | /kənˈsu.mɚ/ | ken-SUU-mer | consumidor |
+| behavior | /bɪˈheɪ.vjɚ/ | bi-JEI-vyer | comportamiento |
+| eager | /ˈi.ɡɚ/ | II-guer | con muchas ganas |
+| reminder | /rɪˈmaɪn.dɚ/ | ri-MAIN-der | recordatorio |
 
 ## 4. Contracciones
 
@@ -498,13 +505,18 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | agree | /əˈɡri/ | e-GRII | estar de acuerdo |
 | delete | /dɪˈlit/ | di-LIIT | eliminar |
 | least | /list/ | liist | menos |
-| brief ✚ | /brif/ | briif | breve |
-| retrieve ✚ | /rɪˈtriv/ | ri-TRIIV | recuperar |
-| disagreement ✚ | /ˌdɪs.əˈɡri.mənt/ | dis-e-GRII-ment | desacuerdo |
-| museum ✚ | /mjuˈzi.əm/ | myuu-ZII-em | museo |
-| easy ✚ | /ˈi.zi/ | II-zii | fácil |
-| realize ✚ | /ˈri.əˌlaɪz/ | RII-e-laiz | darse cuenta |
-| indeed ✚ | /ɪnˈdid/ | in-DIID | en efecto, de verdad |
+| brief | /brif/ | briif | breve |
+| retrieve | /rɪˈtriv/ | ri-TRIIV | recuperar |
+| disagreement | /ˌdɪs.əˈɡri.mənt/ | dis-e-GRII-ment | desacuerdo |
+| museum | /mjuˈzi.əm/ | myuu-ZII-em | museo |
+| easy | /ˈi.zi/ | II-zii | fácil |
+| realize | /ˈri.əˌlaɪz/ | RII-e-laiz | darse cuenta |
+| indeed | /ɪnˈdid/ | in-DIID | en efecto, de verdad |
+| lead ✚ | /lid/ | liid | liderar, guiar (como "plomo" suena "led") |
+| ceiling ✚ | /ˈsi.lɪŋ/ | SII-ling | techo (por dentro) |
+| meal ✚ | /mil/ | miil | comida (desayuno, almuerzo, cena) |
+| meat ✚ | /mit/ | miit | carne (suena igual que *meet*) |
+| debrief ✚ | /diˈbrif/ | dii-BRIIF | reunión de repaso, hacer balance |
 
 ### /ɪ/ → "i" corta y relajada
 
@@ -525,22 +537,22 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | history | /ˈhɪs.tri/ | JIS-trii | historia |
 | victory | /ˈvɪk.tri/ | VIK-trii | victoria |
 | trick | /trɪk/ | trik | truco |
-| fix ✚ | /fɪks/ | fiks | arreglar |
-| until ✚ | /ənˈtɪl/ | en-TIL | hasta que |
-| criteria ✚ | /kraɪˈtɪr.i.ə/ | krai-TIR-ii-e | criterios |
-| realistic ✚ | /ˌri.əˈlɪs.tɪk/ | rii-e-LIS-tik | realista |
-| busy ✚ | /ˈbɪ.zi/ | BI-zii | ocupado |
-| tip ✚ | /tɪp/ | tip | consejo, propina |
-| hit ✚ | /hɪt/ | jit | golpear, éxito |
-| insights ✚ | /ˈɪn.saɪts/ | IN-saits | ideas clave |
-| principles ✚ | /ˈprɪn.sə.pəlz/ | PRIN-se-pelz | principios |
-| minute ✚ | /ˈmɪ.nɪt/ | MI-nit | minuto |
-| curriculum ✚ | /kəˈrɪ.kjə.ləm/ | ke-RI-kye-lem | plan de estudios |
-| significance ✚ | /sɪɡˈnɪ.fɪ.kəns/ | sig-NI-fi-kens | importancia |
-| tick ✚ | /tɪk/ | tik | marcar (*tick the box*) |
-| hint ✚ | /hɪnt/ | jint | pista |
-| hidden ✚ | /ˈhɪ.dən/ | JI-den | oculto |
-| resilient ✚ | /rɪˈzɪl.jənt/ | ri-ZIL-yent | resiliente |
+| fix | /fɪks/ | fiks | arreglar |
+| until | /ənˈtɪl/ | en-TIL | hasta que |
+| criteria | /kraɪˈtɪr.i.ə/ | krai-TIR-ii-e | criterios |
+| realistic | /ˌri.əˈlɪs.tɪk/ | rii-e-LIS-tik | realista |
+| busy | /ˈbɪ.zi/ | BI-zii | ocupado |
+| tip | /tɪp/ | tip | consejo, propina |
+| hit | /hɪt/ | jit | golpear, éxito |
+| insights | /ˈɪn.saɪts/ | IN-saits | ideas clave |
+| principles | /ˈprɪn.sə.pəlz/ | PRIN-se-pelz | principios |
+| minute | /ˈmɪ.nɪt/ | MI-nit | minuto |
+| curriculum | /kəˈrɪ.kjə.ləm/ | ke-RI-kye-lem | plan de estudios |
+| significance | /sɪɡˈnɪ.fɪ.kəns/ | sig-NI-fi-kens | importancia |
+| tick | /tɪk/ | tik | marcar (*tick the box*) |
+| hint | /hɪnt/ | jint | pista |
+| hidden | /ˈhɪ.dən/ | JI-den | oculto |
+| resilient | /rɪˈzɪl.jənt/ | ri-ZIL-yent | resiliente |
 
 ### /eɪ/ → "ei"
 
@@ -557,18 +569,20 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | great | /ɡreɪt/ | greit | genial |
 | overcame | /ˌoʊ.vəˈkeɪm/ | ou-ve-KEIM | superó |
 | ate | /eɪt/ | eit | comió |
-| rebase ✚ | /riˈbeɪs/ | rii-BEIS | rebasar |
-| awake ✚ | /əˈweɪk/ | e-WEIK | despierto |
-| wake up ✚ | /weɪk ʌp/ | weik ap | despertarse |
-| may ✚ | /meɪ/ | mei | puede, podría |
-| danger ✚ | /ˈdeɪn.dʒɚ/ | DEIN-dyer | peligro |
-| update ✚ | /ʌpˈdeɪt/ | ap-DEIT | actualizar |
-| upgrade ✚ | /ʌpˈɡreɪd/ | ap-GREID | mejorar, actualizar |
-| invasive ✚ | /ɪnˈveɪ.sɪv/ | in-VEI-siv | invasivo |
-| flavor ✚ | /ˈfleɪ.vɚ/ | FLEI-ver | sabor |
-| waste ✚ | /weɪst/ | weist | desperdicio, desperdiciar |
-| behave ✚ | /bɪˈheɪv/ | bi-JEIV | comportarse |
-| claim ✚ | /kleɪm/ | kleim | afirmar, reclamar |
+| rebase | /riˈbeɪs/ | rii-BEIS | rebasar |
+| awake | /əˈweɪk/ | e-WEIK | despierto |
+| wake up | /weɪk ʌp/ | weik ap | despertarse |
+| may | /meɪ/ | mei | puede, podría |
+| danger | /ˈdeɪn.dʒɚ/ | DEIN-dyer | peligro |
+| update | /ʌpˈdeɪt/ | ap-DEIT | actualizar |
+| upgrade | /ʌpˈɡreɪd/ | ap-GREID | mejorar, actualizar |
+| invasive | /ɪnˈveɪ.sɪv/ | in-VEI-siv | invasivo |
+| flavor | /ˈfleɪ.vɚ/ | FLEI-ver | sabor |
+| waste | /weɪst/ | weist | desperdicio, desperdiciar |
+| behave | /bɪˈheɪv/ | bi-JEIV | comportarse |
+| claim | /kleɪm/ | kleim | afirmar, reclamar |
+| trade-off ✚ | /ˈtreɪd.ɔf/ | TREID-of | equilibrio entre ventajas y desventajas |
+| nail ✚ | /neɪl/ | neil | uña, clavo |
 
 ### /ɛ/ → "e"
 
@@ -586,41 +600,43 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | mechanism | /ˈmɛ.kəˌnɪ.zəm/ | ME-ke-ni-zem | mecanismo |
 | emphasize | /ˈɛm.fəˌsaɪz/ | EM-fe-saiz | enfatizar |
 | quest | /kwɛst/ | kwest | búsqueda |
-| meant ✚ | /mɛnt/ | ment | quiso decir |
-| comparison ✚ | /kəmˈpɛ.rɪ.sən/ | kem-PE-ri-sen | comparación |
-| against ✚ | /əˈɡɛnst/ | e-GUENST | contra |
-| renege ✚ | /rɪˈnɛɡ/ | ri-NEG | faltar a una promesa |
-| plenty ✚ | /ˈplɛn.ti/ | PLEN-tii | de sobra |
-| express ✚ | /ɪkˈsprɛs/ | ik-SPRES | expresar |
-| comparative ✚ | /kəmˈpɛ.rə.tɪv/ | kem-PE-re-tiv | comparativo |
-| bread ✚ | /brɛd/ | bred | pan |
-| pair ✚ | /pɛr/ | per | par |
-| however ✚ | /haʊˈɛ.vɚ/ | jau-E-ver | sin embargo |
-| get up ✚ | /ɡɛt ʌp/ | guet ap | levantarse |
-| get out ✚ | /ɡɛt aʊt/ | guet aut | salir |
-| get in ✚ | /ɡɛt ɪn/ | guet in | entrar |
-| get back ✚ | /ɡɛt bæk/ | guet baek | regresar, recuperar |
-| set up ✚ | /sɛt ʌp/ | set ap | configurar |
-| aware ✚ | /əˈwɛr/ | e-WER | consciente |
-| protect ✚ | /prəˈtɛkt/ | pre-TEKT | proteger |
-| careful ✚ | /ˈkɛr.fəl/ | KER-fel | cuidadoso |
-| sensitive ✚ | /ˈsɛn.sə.tɪv/ | SEN-se-tiv | sensible |
-| attempt ✚ | /əˈtɛmpt/ | e-TEMPT | intento |
-| various ✚ | /ˈvɛ.ri.əs/ | VE-rii-es | varios |
-| academic ✚ | /ˌæ.kəˈdɛ.mɪk/ | ae-ke-DE-mik | académico |
-| headline ✚ | /ˈhɛd.laɪn/ | JED-lain | titular |
-| letters ✚ | /ˈlɛ.tɚz/ | LE-terz | cartas, letras |
-| relevant ✚ | /ˈrɛ.lə.vənt/ | RE-le-vent | relevante |
-| essay ✚ | /ˈɛ.seɪ/ | E-sei | ensayo, redacción |
-| flair ✚ | /flɛr/ | fler | talento, estilo |
-| headache ✚ | /ˈhɛd.eɪk/ | JED-eik | dolor de cabeza |
-| success ✚ | /səkˈsɛs/ | sek-SES | éxito |
-| air ✚ | /ɛr/ | er | aire |
-| recommend ✚ | /ˌrɛ.kəˈmɛnd/ | re-ke-MEND | recomendar |
-| ahead ✚ | /əˈhɛd/ | e-JED | adelante |
-| competitive ✚ | /kəmˈpɛ.tə.tɪv/ | kem-PE-te-tiv | competitivo |
-| pen ✚ | /pɛn/ | pen | bolígrafo |
-| desk ✚ | /dɛsk/ | desk | escritorio |
+| meant | /mɛnt/ | ment | quiso decir |
+| comparison | /kəmˈpɛ.rɪ.sən/ | kem-PE-ri-sen | comparación |
+| against | /əˈɡɛnst/ | e-GUENST | contra |
+| renege | /rɪˈnɛɡ/ | ri-NEG | faltar a una promesa |
+| plenty | /ˈplɛn.ti/ | PLEN-tii | de sobra |
+| express | /ɪkˈsprɛs/ | ik-SPRES | expresar |
+| comparative | /kəmˈpɛ.rə.tɪv/ | kem-PE-re-tiv | comparativo |
+| bread | /brɛd/ | bred | pan |
+| pair | /pɛr/ | per | par |
+| however | /haʊˈɛ.vɚ/ | jau-E-ver | sin embargo |
+| get up | /ɡɛt ʌp/ | guet ap | levantarse |
+| get out | /ɡɛt aʊt/ | guet aut | salir |
+| get in | /ɡɛt ɪn/ | guet in | entrar |
+| get back | /ɡɛt bæk/ | guet baek | regresar, recuperar |
+| set up | /sɛt ʌp/ | set ap | configurar |
+| aware | /əˈwɛr/ | e-WER | consciente |
+| protect | /prəˈtɛkt/ | pre-TEKT | proteger |
+| careful | /ˈkɛr.fəl/ | KER-fel | cuidadoso |
+| sensitive | /ˈsɛn.sə.tɪv/ | SEN-se-tiv | sensible |
+| attempt | /əˈtɛmpt/ | e-TEMPT | intento |
+| various | /ˈvɛ.ri.əs/ | VE-rii-es | varios |
+| academic | /ˌæ.kəˈdɛ.mɪk/ | ae-ke-DE-mik | académico |
+| headline | /ˈhɛd.laɪn/ | JED-lain | titular |
+| letters | /ˈlɛ.tɚz/ | LE-terz | cartas, letras |
+| relevant | /ˈrɛ.lə.vənt/ | RE-le-vent | relevante |
+| essay | /ˈɛ.seɪ/ | E-sei | ensayo, redacción |
+| flair | /flɛr/ | fler | talento, estilo |
+| headache | /ˈhɛd.eɪk/ | JED-eik | dolor de cabeza |
+| success | /səkˈsɛs/ | sek-SES | éxito |
+| air | /ɛr/ | er | aire |
+| recommend | /ˌrɛ.kəˈmɛnd/ | re-ke-MEND | recomendar |
+| ahead | /əˈhɛd/ | e-JED | adelante |
+| competitive | /kəmˈpɛ.tə.tɪv/ | kem-PE-te-tiv | competitivo |
+| pen | /pɛn/ | pen | bolígrafo |
+| desk | /dɛsk/ | desk | escritorio |
+| yell ✚ | /jɛl/ | yel | gritar |
+| wear ✚ | /wɛr/ | wer | llevar puesto (suena igual que *where*) |
 
 ### /æ/ → "ae"
 
@@ -640,11 +656,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | automatics | /ˌɔ.təˈmæ.tɪks/ | o-te-MAE-tiks | automáticos |
 | exam | /ɪˈɡzæm/ | i-GZAEM | examen |
 | command | /kəˈmænd/ | ke-MAEND | comando |
-| happy ✚ | /ˈhæ.pi/ | JAE-pii | feliz |
-| backups ✚ | /ˈbæk.ʌps/ | BAEK-aps | copias de seguridad |
-| family ✚ | /ˈfæ.mə.li/ | FAE-me-lii | familia |
-| accurate ✚ | /ˈæ.kjɚ.ət/ | AE-kye-ret | preciso |
-| grab ✚ | /ɡræb/ | graeb | agarrar |
+| happy | /ˈhæ.pi/ | JAE-pii | feliz |
+| backups | /ˈbæk.ʌps/ | BAEK-aps | copias de seguridad |
+| family | /ˈfæ.mə.li/ | FAE-me-lii | familia |
+| accurate | /ˈæ.kjɚ.ət/ | AE-kye-ret | preciso |
+| grab | /ɡræb/ | graeb | agarrar |
+| narrow ✚ | /ˈnæ.roʊ/ | NAE-rou | estrecho |
 
 ### /ʌ/ → "a" corta y relajada
 
@@ -660,13 +677,14 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | was | /wʌz/ | waz | era |
 | result | /rɪˈzʌlt/ | ri-ZALT | resultado |
 | subway | /ˈsʌbˌweɪ/ | SAB-wei | metro |
-| discuss ✚ | /dɪˈskʌs/ | di-SKAS | discutir |
-| must ✚ | /mʌst/ | mast | deber, tener que |
-| productive ✚ | /prəˈdʌk.tɪv/ | pre-DAK-tiv | productivo |
-| run ✚ | /rʌn/ | ran | correr, ejecutar |
-| chunk ✚ | /tʃʌŋk/ | changk | trozo, bloque |
-| above ✚ | /əˈbʌv/ | e-BAV | encima de |
-| custom ✚ | /ˈkʌs.təm/ | KAS-tem | costumbre |
+| discuss | /dɪˈskʌs/ | di-SKAS | discutir |
+| must | /mʌst/ | mast | deber, tener que |
+| productive | /prəˈdʌk.tɪv/ | pre-DAK-tiv | productivo |
+| run | /rʌn/ | ran | correr, ejecutar |
+| chunk | /tʃʌŋk/ | changk | trozo, bloque |
+| above | /əˈbʌv/ | e-BAV | encima de |
+| custom | /ˈkʌs.təm/ | KAS-tem | costumbre |
+| won ✚ | /wʌn/ | wan | ganó (de *win*; suena igual que *one*) |
 
 ### /ɑ/ → "aa": la a abierta y larga
 
@@ -681,12 +699,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | composite ✱ | /kəmˈpɑ.zɪt/ | kem-PAA-zit | compuesto |
 | combine | /ˈkɑm.baɪn/ | KAAM-bain | combinar |
 | positive | /ˈpɑ.zə.tɪv/ | PAA-ze-tiv | positivo |
-| beyond ✚ | /biˈɑnd/ | bii-AAND | más allá |
-| conflict ✚ | /ˈkɑn.flɪkt/ | KAAN-flikt | conflicto |
-| evolve ✚ | /ɪˈvɑlv/ | i-VAALV | evolucionar |
-| colleague ✚ | /ˈkɑ.liɡ/ | KAA-liig | colega |
-| opposite ✚ | /ˈɑ.pə.zɪt/ | AA-pe-zit | opuesto |
-| depart ✚ | /dɪˈpɑrt/ | di-PAART | salir, partir |
+| beyond | /biˈɑnd/ | bii-AAND | más allá |
+| conflict | /ˈkɑn.flɪkt/ | KAAN-flikt | conflicto |
+| evolve | /ɪˈvɑlv/ | i-VAALV | evolucionar |
+| colleague | /ˈkɑ.liɡ/ | KAA-liig | colega |
+| opposite | /ˈɑ.pə.zɪt/ | AA-pe-zit | opuesto |
+| depart | /dɪˈpɑrt/ | di-PAART | salir, partir |
 
 ### /ɔ/ → "o" abierta
 
@@ -701,17 +719,18 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | report | /rɪˈpɔrt/ | ri-PORT | informe |
 | transform | /trænsˈfɔrm/ | traens-FORM | transformar |
 | awesome | /ˈɔ.səm/ | O-sem | increíble |
-| prioritize ✚ | /praɪˈɔ.rə.taɪz/ | prai-O-re-taiz | priorizar |
-| bored ✚ | /bɔrd/ | bord | aburrido |
-| important ✚ | /ɪmˈpɔr.tənt/ | im-POR-tent | importante |
-| record ✚ | /rɪˈkɔrd/ | ri-KORD | grabar (verbo) |
-| alter ✚ | /ˈɔl.tɚ/ | OL-ter | alterar |
-| forward ✚ | /ˈfɔr.wɚd/ | FOR-werd | adelante, reenviar |
-| saw ✚ | /sɔ/ | so | vio, sierra |
-| source ✚ | /sɔrs/ | sors | fuente |
-| broadcast ✚ | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
-| supportive ✚ | /səˈpɔr.tɪv/ | se-POR-tiv | que apoya, comprensivo |
-| performance ✚ | /pɚˈfɔr.məns/ | per-FOR-mens | rendimiento, actuación |
+| prioritize | /praɪˈɔ.rə.taɪz/ | prai-O-re-taiz | priorizar |
+| bored | /bɔrd/ | bord | aburrido |
+| important | /ɪmˈpɔr.tənt/ | im-POR-tent | importante |
+| record | /rɪˈkɔrd/ | ri-KORD | grabar (verbo) |
+| alter | /ˈɔl.tɚ/ | OL-ter | alterar |
+| forward | /ˈfɔr.wɚd/ | FOR-werd | adelante, reenviar |
+| saw | /sɔ/ | so | vio, sierra |
+| source | /sɔrs/ | sors | fuente |
+| broadcast | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
+| supportive | /səˈpɔr.tɪv/ | se-POR-tiv | que apoya, comprensivo |
+| performance | /pɚˈfɔr.məns/ | per-FOR-mens | rendimiento, actuación |
+| mall ✚ | /mɔl/ | mol | centro comercial |
 
 ### /oʊ/ → "ou"
 
@@ -722,15 +741,15 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | code | /koʊd/ | koud | código |
 | sofa | /ˈsoʊ.fə/ | SOU-fe | sofá |
 | karaoke | /ˌkɛ.riˈoʊ.ki/ | ke-rii-OU-kii | karaoke |
-| toast ✚ | /toʊst/ | toust | tostada |
-| grocery ✚ | /ˈɡroʊ.sɚ.i/ | GROU-ser-ii | comestibles |
-| road ✚ | /roʊd/ | roud | camino, carretera |
-| notice ✚ | /ˈnoʊ.tɪs/ | NOU-tis | notar, aviso |
-| post ✚ | /poʊst/ | poust | publicación, publicar |
-| promote ✚ | /prəˈmoʊt/ | pre-MOUT | promover, ascender |
-| approach ✚ | /əˈproʊtʃ/ | e-PROUCH | enfoque, acercarse |
-| below ✚ | /bɪˈloʊ/ | bi-LOU | debajo de |
-| propose ✚ | /prəˈpoʊz/ | pre-POUZ | proponer |
+| toast | /toʊst/ | toust | tostada |
+| grocery | /ˈɡroʊ.sɚ.i/ | GROU-ser-ii | comestibles |
+| road | /roʊd/ | roud | camino, carretera |
+| notice | /ˈnoʊ.tɪs/ | NOU-tis | notar, aviso |
+| post | /poʊst/ | poust | publicación, publicar |
+| promote | /prəˈmoʊt/ | pre-MOUT | promover, ascender |
+| approach | /əˈproʊtʃ/ | e-PROUCH | enfoque, acercarse |
+| below | /bɪˈloʊ/ | bi-LOU | debajo de |
+| propose | /prəˈpoʊz/ | pre-POUZ | proponer |
 
 ### /aɪ/ → "ai"
 
@@ -743,26 +762,27 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | nearby | /ˌnɪrˈbaɪ/ | nir-BAI | cerca |
 | kind | /kaɪnd/ | kaind | amable |
 | requirement | /rɪˈkwaɪr.mənt/ | ri-KWAIR-ment | requisito |
-| quiet ✚ | /ˈkwaɪ.ət/ | KWAI-et | silencioso |
-| admire ✚ | /ədˈmaɪr/ | ed-MAIR | admirar |
-| item ✚ | /ˈaɪ.təm/ | AI-tem | elemento |
-| imply ✚ | /ɪmˈplaɪ/ | im-PLAI | implicar |
-| reply ✚ | /rɪˈplaɪ/ | ri-PLAI | responder |
-| despite ✚ | /dɪˈspaɪt/ | di-SPAIT | a pesar de |
-| privacy ✚ | /ˈpraɪ.və.si/ | PRAI-ve-sii | privacidad |
-| hike ✚ | /haɪk/ | jaik | caminata |
-| recycle ✚ | /riˈsaɪ.kəl/ | rii-SAI-kel | reciclar |
-| wildlife ✚ | /ˈwaɪld.laɪf/ | WAILD-laif | vida silvestre |
-| viruses ✚ | /ˈvaɪ.rə.səz/ | VAI-re-sez | virus |
-| tiny ✚ | /ˈtaɪ.ni/ | TAI-nii | diminuto |
-| assignment ✚ | /əˈsaɪn.mənt/ | e-SAIN-ment | tarea, asignación |
-| license ✚ | /ˈlaɪ.səns/ | LAI-sens | licencia |
-| proprietary ✚ | /prəˈpraɪ.əˌtɛ.ri/ | pre-PRAI-e-te-rii | propietario, privativo |
-| guidance ✚ | /ˈɡaɪ.dəns/ | GAI-dens | orientación |
-| tie ✚ | /taɪ/ | tai | corbata, empate, atar |
-| compliance ✚ | /kəmˈplaɪ.əns/ | kem-PLAI-ens | cumplimiento (de normas) |
-| precise ✚ | /prɪˈsaɪs/ | pri-SAIS | preciso |
-| deny ✚ | /dɪˈnaɪ/ | di-NAI | negar |
+| quiet | /ˈkwaɪ.ət/ | KWAI-et | silencioso |
+| admire | /ədˈmaɪr/ | ed-MAIR | admirar |
+| item | /ˈaɪ.təm/ | AI-tem | elemento |
+| imply | /ɪmˈplaɪ/ | im-PLAI | implicar |
+| reply | /rɪˈplaɪ/ | ri-PLAI | responder |
+| despite | /dɪˈspaɪt/ | di-SPAIT | a pesar de |
+| privacy | /ˈpraɪ.və.si/ | PRAI-ve-sii | privacidad |
+| hike | /haɪk/ | jaik | caminata |
+| recycle | /riˈsaɪ.kəl/ | rii-SAI-kel | reciclar |
+| wildlife | /ˈwaɪld.laɪf/ | WAILD-laif | vida silvestre |
+| viruses | /ˈvaɪ.rə.səz/ | VAI-re-sez | virus |
+| tiny | /ˈtaɪ.ni/ | TAI-nii | diminuto |
+| assignment | /əˈsaɪn.mənt/ | e-SAIN-ment | tarea, asignación |
+| license | /ˈlaɪ.səns/ | LAI-sens | licencia |
+| proprietary | /prəˈpraɪ.əˌtɛ.ri/ | pre-PRAI-e-te-rii | propietario, privativo |
+| guidance | /ˈɡaɪ.dəns/ | GAI-dens | orientación |
+| tie | /taɪ/ | tai | corbata, empate, atar |
+| compliance | /kəmˈplaɪ.əns/ | kem-PLAI-ens | cumplimiento (de normas) |
+| precise | /prɪˈsaɪs/ | pri-SAIS | preciso |
+| deny | /dɪˈnaɪ/ | di-NAI | negar |
+| wipe ✚ | /waɪp/ | waip | limpiar (con un trapo), borrar |
 
 ### /aʊ/ → "au"
 
@@ -774,7 +794,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | amount | /əˈmaʊnt/ | e-MAUNT | cantidad |
 | sound | /saʊnd/ | saund | sonido |
 | crown | /kraʊn/ | kraun | corona |
-| counselors ✚ | /ˈkaʊn.sə.lɚz/ | KAUN-se-lerz | consejeros |
+| counselors | /ˈkaʊn.sə.lɚz/ | KAUN-se-lerz | consejeros |
 
 ### /ɔɪ/ → "oi"
 
@@ -783,9 +803,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
 | boil | /bɔɪl/ | boil | hervir |
-| annoyance ✚ | /əˈnɔɪ.əns/ | e-NOI-ens | molestia |
-| avoid ✚ | /əˈvɔɪd/ | e-VOID | evitar |
-| loyal ✚ | /ˈlɔɪ.əl/ | LOI-el | leal |
+| annoyance | /əˈnɔɪ.əns/ | e-NOI-ens | molestia |
+| avoid | /əˈvɔɪd/ | e-VOID | evitar |
+| loyal | /ˈlɔɪ.əl/ | LOI-el | leal |
 
 ### /ɝ/ → "er" con r curvada
 
@@ -801,14 +821,14 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | return | /rɪˈtɝn/ | ri-TERN | regresar |
 | purpose | /ˈpɝ.pəs/ | PER-pes | propósito |
 | confirm | /kənˈfɝm/ | ken-FERM | confirmar |
-| nervous ✚ | /ˈnɝ.vəs/ | NER-ves | nervioso |
-| certain ✚ | /ˈsɝ.tən/ | SER-ten | cierto |
-| conserve ✚ | /kənˈsɝv/ | ken-SERV | conservar |
-| occur ✚ | /əˈkɝ/ | e-KER | ocurrir |
-| concern ✚ | /kənˈsɝn/ | ken-SERN | preocupación |
-| diverse ✚ | /dɪˈvɝs/ | di-VERS | diverso |
-| workaround ✚ | /ˈwɝk.əˌraʊnd/ | WERK-e-raund | solución temporal |
-| learn ✚ | /lɝn/ | lern | aprender |
+| nervous | /ˈnɝ.vəs/ | NER-ves | nervioso |
+| certain | /ˈsɝ.tən/ | SER-ten | cierto |
+| conserve | /kənˈsɝv/ | ken-SERV | conservar |
+| occur | /əˈkɝ/ | e-KER | ocurrir |
+| concern | /kənˈsɝn/ | ken-SERN | preocupación |
+| diverse | /dɪˈvɝs/ | di-VERS | diverso |
+| workaround | /ˈwɝk.əˌraʊnd/ | WERK-e-raund | solución temporal |
+| learn | /lɝn/ | lern | aprender |
 
 ### /ʊ/ → "u" corta
 
@@ -818,9 +838,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 |---|---|---|---|
 | understood | /ʌn.dəˈstʊd/ | an-de-STUD | entendió |
 | tourist | /ˈtʊ.rɪst/ | TU-rist | turista |
-| curious ✚ | /ˈkjʊr.i.əs/ | KYUR-ii-es | curioso |
-| during ✚ | /ˈdʊr.ɪŋ/ | DUR-ing | durante |
-| book ✚ | /bʊk/ | buk | libro, reservar |
+| curious | /ˈkjʊr.i.əs/ | KYUR-ii-es | curioso |
+| during | /ˈdʊr.ɪŋ/ | DUR-ing | durante |
+| book | /bʊk/ | buk | libro, reservar |
 
 ### /u/ → "uu": la u larga
 
@@ -829,6 +849,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
 | grew | /ɡru/ | gruu | creció |
-| costumes ✚ | /ˈkɑs.tumz/ | KAAS-tuumz | disfraces |
-| commute ✚ | /kəˈmjut/ | ke-MYUUT | trayecto al trabajo |
-| improve ✚ | /ɪmˈpruv/ | im-PRUUV | mejorar |
+| costumes | /ˈkɑs.tumz/ | KAAS-tuumz | disfraces |
+| commute | /kəˈmjut/ | ke-MYUUT | trayecto al trabajo |
+| improve | /ɪmˈpruv/ | im-PRUUV | mejorar |
+| suit ✚ | /sut/ | suut | traje (la "i" no suena) |
+| mood ✚ | /mud/ | muud | estado de ánimo |
