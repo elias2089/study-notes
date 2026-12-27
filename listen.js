@@ -332,8 +332,10 @@ function initPage() {
       const word = el('span', 'en word', item.word);
       word.lang = 'en';
       text.append(word, el('span', 'ipa', item.ipa), el('span', 'say', item.say), el('span', 'es', item.es));
-      const entries = () => [{ node: row, text: item.word }];
-      row.append(playButton(entries, `Listen: ${item.word}`), text);
+      // grammar notes such as "(past of eat)" are shown next to the word but not spoken
+      const spokenWord = item.word.replace(/\s*\([^)]*\)/g, '');
+      const entries = () => [{ node: row, text: spokenWord }];
+      row.append(playButton(entries, `Listen: ${spokenWord}`), text);
       li.append(row);
       sectionEntries.push(entries);
       return li;

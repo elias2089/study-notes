@@ -52,7 +52,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | threats | /θrɛts/ | threts | amenazas |
 | through | /θru/ | thruu | a través de |
 | healthy | /ˈhɛl.θi/ | JEL-thii | sano, saludable |
-| thrown | /θroʊn/ | throun | lanzado, tirado |
+| thrown (participle of throw) | /θroʊn/ | throun | lanzado, tirado |
 | aesthetics | /ɛsˈθɛ.tɪks/ | es-THE-tiks | estética |
 
 ### /ð/ → "dh" con voz
@@ -67,7 +67,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | furthest ✱ | /ˈfɝ.ðɪst/ | FER-dhist | más lejano |
 | smooth | /smuð/ | smuudh | suave, fluido |
 | although | /ɔlˈðoʊ/ | ol-DHOU | aunque |
-| bothered | /ˈbɑ.ðɚd/ | BAA-dherd | molesto |
+| bothered (past & participle of bother) | /ˈbɑ.ðɚd/ | BAA-dherd | molesto |
 | gather | /ˈɡæ.ðɚ/ | GAE-dher | reunir |
 | further | /ˈfɝ.ðɚ/ | FER-dher | más, adicional |
 | whether | /ˈwɛ.ðɚ/ | WE-dher | si (suena igual que *weather*) |
@@ -184,7 +184,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | struggling | /ˈstrʌ.ɡə.lɪŋ/ | STRA-gue-ling | luchando |
 | prioritizing | /praɪˈɔ.rə.taɪ.zɪŋ/ | prai-O-re-tai-zing | priorizando |
 | generating | /ˈdʒɛ.nɚˌeɪ.tɪŋ/ | DYE-ne-rei-ting | generando |
-| rang | /ræŋ/ | raeng | sonó (de ring) |
+| rang (past of ring) | /ræŋ/ | raeng | sonó (de ring) |
 | being | /ˈbi.ɪŋ/ | BII-ing | ser, siendo |
 | well-being | /ˌwɛlˈbi.ɪŋ/ | wel-BII-ing | bienestar |
 | framing | /ˈfreɪ.mɪŋ/ | FREI-ming | enfoque, encuadre |
@@ -201,7 +201,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
-| written | /ˈrɪ.tən/ | RI-ten | escrito |
+| written (participle of write) | /ˈrɪ.tən/ | RI-ten | escrito |
 | listener | /ˈlɪ.sə.nɚ/ | LI-se-ner | oyente |
 | scene | /sin/ | siin | escena |
 | scenery | /ˈsi.nə.ri/ | SII-ne-rii | paisaje |
@@ -209,7 +209,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | scenarios | /sɪˈnɛ.ri.oʊz/ | si-NE-rii-ouz | escenarios |
 | whole | /hoʊl/ | joul | entero |
 | while | /waɪl/ | wail | mientras |
-| answered | /ˈæn.sɚd/ | AEN-serd | respondió |
+| answered (past & participle of answer) | /ˈæn.sɚd/ | AEN-serd | respondió |
 | sightseeing | /ˈsaɪtˌsi.ɪŋ/ | SAIT-sii-ing | turismo |
 | halfway ✱ | /ˌhæfˈweɪ/ | jaef-WEI | a medio camino |
 | would | /wʊd/ | wud | haría |
@@ -231,12 +231,12 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | steam | /stim/ | stiim | vapor |
 | step | /stɛp/ | step | paso |
 | stuff | /stʌf/ | staf | cosas |
-| stood up | /stʊd ʌp/ | stud ap | se levantó |
+| stood up (past & participle of stand up) | /stʊd ʌp/ | stud ap | se levantó |
 | spicy | /ˈspaɪ.si/ | SPAI-sii | picante |
 | stylish | /ˈstaɪ.lɪʃ/ | STAI-lish | elegante |
 | stunning | /ˈstʌ.nɪŋ/ | STA-ning | impresionante |
 | stale | /steɪl/ | steil | obsoleto |
-| scared | /skɛrd/ | skerd | asustado |
+| scared (past & participle of scare) | /skɛrd/ | skerd | asustado |
 | spot on | /spɑt ɑn/ | spaat aan | exacto |
 | statistics | /stəˈtɪs.tɪks/ | ste-TIS-tiks | estadísticas |
 | spooky | /ˈspu.ki/ | SPUU-kii | espeluznante |
@@ -293,26 +293,26 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
-| released | /rɪˈlist/ | ri-LIIST | lanzado |
-| excited | /ɪkˈsaɪ.tɪd/ | ik-SAI-tid | emocionado |
-| interested | /ˈɪn.trə.stɪd/ | IN-tre-stid | interesado |
-| edited | /ˈɛ.də.təd/ | E-de-ted | editado |
-| completed | /kəmˈpli.təd/ | kem-PLII-ted | completado |
-| associated | /əˈsoʊ.siˌeɪ.təd/ | e-SOU-sii-ei-ted | asociado |
-| repeated | /rɪˈpi.tɪd/ | ri-PII-tid | repetido |
-| entered | /ˈɛ.nɚd/ | E-nerd | entró |
-| declared | /dɪˈklɛrd/ | di-KLERD | declaró |
-| tired | /ˈtaɪ.ɚd/ | TAI-erd | cansado |
-| postponed | /poʊstˈpoʊnd/ | poust-POUND | pospuesto |
-| enhanced | /ɪnˈhænst/ | in-JAENST | mejorado |
-| encountered | /ɪnˈkaʊn.tɚd/ | in-KAUN-terd | encontró |
-| honored | /ˈɑ.nɚd/ | AA-nerd | honrado (la h no suena) |
+| released (past & participle of release) | /rɪˈlist/ | ri-LIIST | lanzado |
+| excited (past & participle of excite) | /ɪkˈsaɪ.tɪd/ | ik-SAI-tid | emocionado |
+| interested (past & participle of interest) | /ˈɪn.trə.stɪd/ | IN-tre-stid | interesado |
+| edited (past & participle of edit) | /ˈɛ.də.təd/ | E-de-ted | editado |
+| completed (past & participle of complete) | /kəmˈpli.təd/ | kem-PLII-ted | completado |
+| associated (past & participle of associate) | /əˈsoʊ.siˌeɪ.təd/ | e-SOU-sii-ei-ted | asociado |
+| repeated (past & participle of repeat) | /rɪˈpi.tɪd/ | ri-PII-tid | repetido |
+| entered (past & participle of enter) | /ˈɛ.nɚd/ | E-nerd | entró |
+| declared (past & participle of declare) | /dɪˈklɛrd/ | di-KLERD | declaró |
+| tired (past & participle of tire) | /ˈtaɪ.ɚd/ | TAI-erd | cansado |
+| postponed (past & participle of postpone) | /poʊstˈpoʊnd/ | poust-POUND | pospuesto |
+| enhanced (past & participle of enhance) | /ɪnˈhænst/ | in-JAENST | mejorado |
+| encountered (past & participle of encounter) | /ɪnˈkaʊn.tɚd/ | in-KAUN-terd | encontró |
+| honored (past & participle of honor) | /ˈɑ.nɚd/ | AA-nerd | honrado (la h no suena) |
 | deceased | /dɪˈsist/ | di-SIIST | fallecido |
-| arranged | /əˈreɪndʒd/ | e-REINDYD | organizado, acordado |
-| disagreed | /ˌdɪs.əˈɡrid/ | dis-e-GRIID | no estuvo de acuerdo |
-| overwhelmed | /ˌoʊ.vɚˈwɛlmd/ | ou-ver-WELMD | abrumado |
-| decorated | /ˈdɛ.kəˌreɪ.tɪd/ | DE-ke-rei-tid | decorado |
-| refused | /rɪˈfjuzd/ | ri-FYUUZD | se negó, rechazó |
+| arranged (past & participle of arrange) | /əˈreɪndʒd/ | e-REINDYD | organizado, acordado |
+| disagreed (past & participle of disagree) | /ˌdɪs.əˈɡrid/ | dis-e-GRIID | no estuvo de acuerdo |
+| overwhelmed (past & participle of overwhelm) | /ˌoʊ.vɚˈwɛlmd/ | ou-ver-WELMD | abrumado |
+| decorated (past & participle of decorate) | /ˈdɛ.kəˌreɪ.tɪd/ | DE-ke-rei-tid | decorado |
+| refused (past & participle of refuse) | /rɪˈfjuzd/ | ri-FYUUZD | se negó, rechazó |
 
 ### -s / -es final: suena /s/, /z/ o /ɪz/
 
@@ -543,7 +543,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | realistic | /ˌri.əˈlɪs.tɪk/ | rii-e-LIS-tik | realista |
 | busy | /ˈbɪ.zi/ | BI-zii | ocupado |
 | tip | /tɪp/ | tip | consejo, propina |
-| hit | /hɪt/ | jit | golpear, éxito |
+| hit (same in past & participle) | /hɪt/ | jit | golpear, éxito |
 | insights | /ˈɪn.saɪts/ | IN-saits | ideas clave |
 | principles | /ˈprɪn.sə.pəlz/ | PRIN-se-pelz | principios |
 | minute | /ˈmɪ.nɪt/ | MI-nit | minuto |
@@ -551,7 +551,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | significance | /sɪɡˈnɪ.fɪ.kəns/ | sig-NI-fi-kens | importancia |
 | tick | /tɪk/ | tik | marcar (*tick the box*) |
 | hint | /hɪnt/ | jint | pista |
-| hidden | /ˈhɪ.dən/ | JI-den | oculto |
+| hidden (participle of hide) | /ˈhɪ.dən/ | JI-den | oculto |
 | resilient | /rɪˈzɪl.jənt/ | ri-ZIL-yent | resiliente |
 
 ### /eɪ/ → "ei"
@@ -567,8 +567,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | safety | /ˈseɪf.ti/ | SEIF-tii | seguridad |
 | creative | /kriˈeɪ.tɪv/ | krii-EI-tiv | creativo |
 | great | /ɡreɪt/ | greit | genial |
-| overcame | /ˌoʊ.vəˈkeɪm/ | ou-ve-KEIM | superó |
-| ate | /eɪt/ | eit | comió |
+| overcame (past of overcome) | /ˌoʊ.vəˈkeɪm/ | ou-ve-KEIM | superó |
+| ate (past of eat) | /eɪt/ | eit | comió |
 | rebase | /riˈbeɪs/ | rii-BEIS | rebasar |
 | awake | /əˈweɪk/ | e-WEIK | despierto |
 | wake up | /weɪk ʌp/ | weik ap | despertarse |
@@ -594,13 +594,13 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | website ✱ | /ˈwɛb.saɪt/ | WEB-sait | sitio web |
 | effective | /ɪˈfɛk.tɪv/ | i-FEK-tiv | eficaz |
 | inherit ✱ | /ɪnˈhɛ.rɪt/ | in-JE-rit | heredar |
-| said | /sɛd/ | sed | dijo |
+| said (past & participle of say) | /sɛd/ | sed | dijo |
 | already | /ɔlˈrɛ.di/ | ol-RE-dii | ya |
 | instead | /ɪnˈstɛd/ | in-STED | en cambio |
 | mechanism | /ˈmɛ.kəˌnɪ.zəm/ | ME-ke-ni-zem | mecanismo |
 | emphasize | /ˈɛm.fəˌsaɪz/ | EM-fe-saiz | enfatizar |
 | quest | /kwɛst/ | kwest | búsqueda |
-| meant | /mɛnt/ | ment | quiso decir |
+| meant (past & participle of mean) | /mɛnt/ | ment | quiso decir |
 | comparison | /kəmˈpɛ.rɪ.sən/ | kem-PE-ri-sen | comparación |
 | against | /əˈɡɛnst/ | e-GUENST | contra |
 | renege | /rɪˈnɛɡ/ | ri-NEG | faltar a una promesa |
@@ -614,7 +614,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | get out | /ɡɛt aʊt/ | guet aut | salir |
 | get in | /ɡɛt ɪn/ | guet in | entrar |
 | get back | /ɡɛt bæk/ | guet baek | regresar, recuperar |
-| set up | /sɛt ʌp/ | set ap | configurar |
+| set up (same in past & participle) | /sɛt ʌp/ | set ap | configurar |
 | aware | /əˈwɛr/ | e-WER | consciente |
 | protect | /prəˈtɛkt/ | pre-TEKT | proteger |
 | careful | /ˈkɛr.fəl/ | KER-fel | cuidadoso |
@@ -674,7 +674,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | fun | /fʌn/ | fan | divertido |
 | upbeat | /ˈʌpˌbit/ | AP-biit | animado |
 | because | /bɪˈkʌz/ | bi-KAZ | porque |
-| was | /wʌz/ | waz | era |
+| was (past of be) | /wʌz/ | waz | era |
 | result | /rɪˈzʌlt/ | ri-ZALT | resultado |
 | subway | /ˈsʌbˌweɪ/ | SAB-wei | metro |
 | discuss | /dɪˈskʌs/ | di-SKAS | discutir |
@@ -684,7 +684,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | chunk | /tʃʌŋk/ | changk | trozo, bloque |
 | above | /əˈbʌv/ | e-BAV | encima de |
 | custom | /ˈkʌs.təm/ | KAS-tem | costumbre |
-| won ✚ | /wʌn/ | wan | ganó (de *win*; suena igual que *one*) |
+| won (past & participle of win) ✚ | /wʌn/ | wan | ganó (de *win*; suena igual que *one*) |
 
 ### /ɑ/ → "aa": la a abierta y larga
 
@@ -720,14 +720,14 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | transform | /trænsˈfɔrm/ | traens-FORM | transformar |
 | awesome | /ˈɔ.səm/ | O-sem | increíble |
 | prioritize | /praɪˈɔ.rə.taɪz/ | prai-O-re-taiz | priorizar |
-| bored | /bɔrd/ | bord | aburrido |
+| bored (past & participle of bore) | /bɔrd/ | bord | aburrido |
 | important | /ɪmˈpɔr.tənt/ | im-POR-tent | importante |
 | record | /rɪˈkɔrd/ | ri-KORD | grabar (verbo) |
 | alter | /ˈɔl.tɚ/ | OL-ter | alterar |
 | forward | /ˈfɔr.wɚd/ | FOR-werd | adelante, reenviar |
-| saw | /sɔ/ | so | vio, sierra |
+| saw (past of see) | /sɔ/ | so | vio, sierra |
 | source | /sɔrs/ | sors | fuente |
-| broadcast | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
+| broadcast (same in past & participle) | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
 | supportive | /səˈpɔr.tɪv/ | se-POR-tiv | que apoya, comprensivo |
 | performance | /pɚˈfɔr.məns/ | per-FOR-mens | rendimiento, actuación |
 | mall ✚ | /mɔl/ | mol | centro comercial |
@@ -816,7 +816,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | serve | /sɝv/ | serv | servir |
 | word | /wɝd/ | werd | palabra |
 | world | /wɝld/ | werld | mundo |
-| were | /wɚ/ | wer | eran |
+| were (past of be) | /wɚ/ | wer | eran |
 | current ✱ | /ˈkɝ.ənt/ | KER-ent | actual |
 | return | /rɪˈtɝn/ | ri-TERN | regresar |
 | purpose | /ˈpɝ.pəs/ | PER-pes | propósito |
@@ -836,7 +836,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
-| understood | /ʌn.dəˈstʊd/ | an-de-STUD | entendió |
+| understood (past & participle of understand) | /ʌn.dəˈstʊd/ | an-de-STUD | entendió |
 | tourist | /ˈtʊ.rɪst/ | TU-rist | turista |
 | curious | /ˈkjʊr.i.əs/ | KYUR-ii-es | curioso |
 | during | /ˈdʊr.ɪŋ/ | DUR-ing | durante |
@@ -848,7 +848,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 
 | Palabra | Fonética | Se lee | Español |
 |---|---|---|---|
-| grew | /ɡru/ | gruu | creció |
+| grew (past of grow) | /ɡru/ | gruu | creció |
 | costumes | /ˈkɑs.tumz/ | KAAS-tuumz | disfraces |
 | commute | /kəˈmjut/ | ke-MYUUT | trayecto al trabajo |
 | improve | /ɪmˈpruv/ | im-PRUUV | mejorar |
