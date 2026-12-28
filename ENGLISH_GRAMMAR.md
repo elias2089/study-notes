@@ -1648,6 +1648,21 @@ Suposiciones y conjeturas.
 
 💡 **should** = lo esperable: *They **should be** here soon.* → Deberían llegar pronto.
 
+**¿May, might o could?**
+
+| Uso | may | might | could |
+|---|---|---|---|
+| Quizás (ahora o futuro) | ✔ It may rain. (algo más formal) | ✔ It **might** rain. (lo más común al hablar) | ✔ It could rain. (es una posibilidad) |
+| Quizás **no** | ✔ It may not work. | ✔ It might not work. | ✖ *could not* = no podía / es imposible |
+| Pedir permiso | ✔ May I come in? (formal) | ✖ casi no se usa | ✔ Could I come in? (cortés, normal) |
+| Pedir un favor | ✖ | ✖ | ✔ Could you help me? |
+| Habilidad en el pasado | ✖ | ✖ | ✔ I could swim when I was five. |
+| Sugerir | ✖ | ✖ | ✔ We could order pizza. |
+
+💡 **Regla fácil:** quizás → ***might*** · pedir algo → ***could*** · formal o escrito → ***may***.
+
+💡 **maybe ≠ may be**: ***Maybe** he's at home.* (quizás, al principio) · *He **may be** at home.* (modal + be)
+
 **Cuidado: no son deducción**
 
 | Estructura | Significa | Ejemplo |
@@ -1672,6 +1687,9 @@ Suposiciones y conjeturas.
 - ✖ *He must left early.* → ✔ *He must **have left** early.* (pasado: have + participio)
 - ✖ *She must has forgotten.* → ✔ *She must **have** forgotten.* (siempre have, también con she)
 - ✖ *Maybe he can be at home.* → ✔ *He **might** be at home.* (quizás ahora: might / could, no can)
+- ✖ *It could not rain.* (= quizás no llueva) → ✔ *It **might not** rain.* (quizás no = might not)
+- ✖ *May you help me?* → ✔ ***Could** you help me?* (*may* para pedir solo va con I / we)
+- ✖ *He maybe at home.* → ✔ *He **may be** at home.* (modal + be, separado)
 
 ### Rasgos del habla: elipsis y hedging
 Discurso diplomático.
