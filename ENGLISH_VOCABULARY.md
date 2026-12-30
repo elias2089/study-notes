@@ -4,7 +4,7 @@
 > Cada palabra lleva su fonética (como en tu app), cómo se lee con letras del español y su traducción.
 > Las palabras están agrupadas por el sonido o la regla que comparten, para aprender el patrón.
 > ✱ = fonética completada o corregida con un diccionario en internet (tu app la mostraba cortada o con error).
-> ✚ = lo más nuevo: palabras de la última tanda (2026-12-26). Las palabras añadidas después de las capturas de tu app llevan la fonética de un diccionario en internet.
+> ✚ = lo más nuevo: palabras de la última tanda (2026-12-29). Las palabras añadidas después de las capturas de tu app llevan la fonética de un diccionario en internet.
 
 ## Cómo leer la fonética
 
@@ -98,8 +98,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | passionate | /ˈpæ.ʃə.nət/ | PAE-she-net | apasionado |
 | anxious | /ˈæŋk.ʃəs/ | AENGK-shes | ansioso |
 | cautious | /ˈkɔ.ʃəs/ | KO-shes | cauteloso |
-| shelter ✚ | /ˈʃɛl.tɚ/ | SHEL-ter | refugio |
-| ship ✚ | /ʃɪp/ | ship | barco, enviar |
+| shelter | /ˈʃɛl.tɚ/ | SHEL-ter | refugio |
+| ship | /ʃɪp/ | ship | barco, enviar |
+| insurance ✚ | /ɪnˈʃʊr.əns/ | in-SHUR-ens | seguro (de salud, del carro) |
 
 ### /tʃ/ → "ch"
 
@@ -117,7 +118,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | charger | /ˈtʃɑr.dʒɚ/ | CHAAR-dyer | cargador |
 | launch | /lɔntʃ/ | lonch | lanzar, lanzamiento |
 | lunch | /lʌntʃ/ | lanch | almuerzo (≠ *launch*) |
-| charm ✚ | /tʃɑrm/ | chaarm | encanto |
+| charm | /tʃɑrm/ | chaarm | encanto |
 
 ### /dʒ/ → "dy"
 
@@ -190,8 +191,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | framing | /ˈfreɪ.mɪŋ/ | FREI-ming | enfoque, encuadre |
 | yawning | /ˈjɔ.nɪŋ/ | YO-ning | bostezando |
 | facing | /ˈfeɪ.sɪŋ/ | FEI-sing | enfrentando |
-| flagging ✚ | /ˈflæ.ɡɪŋ/ | FLAE-guing | señalando, avisando de |
-| wandering ✚ | /ˈwɑn.də.rɪŋ/ | WAAN-de-ring | deambulando, errante |
+| flagging | /ˈflæ.ɡɪŋ/ | FLAE-guing | señalando, avisando de |
+| wandering | /ˈwɑn.də.rɪŋ/ | WAAN-de-ring | deambulando, errante |
 
 ## 2. Letras mudas y s + consonante
 
@@ -246,7 +247,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | spacious | /ˈspeɪ.ʃəs/ | SPEI-shes | espacioso |
 | story | /ˈstɔ.ri/ | STO-rii | historia, cuento |
 | starving | /ˈstɑr.vɪŋ/ | STAAR-ving | muerto de hambre |
-| spike ✚ | /spaɪk/ | spaik | pico, aumento repentino |
+| spike | /spaɪk/ | spaik | pico, aumento repentino |
+| sniff ✚ | /snɪf/ | snif | oler, olfatear |
 
 ## 3. Terminaciones
 
@@ -285,7 +287,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | wages | /ˈweɪ.dʒɪz/ | WEI-dyiz | salarios |
 | messages | /ˈmɛ.sɪ.dʒɪz/ | ME-si-dyiz | mensajes |
 | heritage | /ˈhɛ.rɪ.tɪdʒ/ | JE-ri-tidy | patrimonio, herencia |
-| outage ✚ | /ˈaʊ.tɪdʒ/ | AU-tidy | apagón, caída del servicio |
+| outage | /ˈaʊ.tɪdʒ/ | AU-tidy | apagón, caída del servicio |
 
 ### -ed final: suena /t/, /d/ o /ɪd/
 
@@ -512,11 +514,11 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | easy | /ˈi.zi/ | II-zii | fácil |
 | realize | /ˈri.əˌlaɪz/ | RII-e-laiz | darse cuenta |
 | indeed | /ɪnˈdid/ | in-DIID | en efecto, de verdad |
-| lead ✚ | /lid/ | liid | liderar, guiar (como "plomo" suena "led") |
-| ceiling ✚ | /ˈsi.lɪŋ/ | SII-ling | techo (por dentro) |
-| meal ✚ | /mil/ | miil | comida (desayuno, almuerzo, cena) |
-| meat ✚ | /mit/ | miit | carne (suena igual que *meet*) |
-| debrief ✚ | /diˈbrif/ | dii-BRIIF | reunión de repaso, hacer balance |
+| lead | /lid/ | liid | liderar, guiar (como "plomo" suena "led") |
+| ceiling | /ˈsi.lɪŋ/ | SII-ling | techo (por dentro) |
+| meal | /mil/ | miil | comida (desayuno, almuerzo, cena) |
+| meat | /mit/ | miit | carne (suena igual que *meet*) |
+| debrief | /diˈbrif/ | dii-BRIIF | reunión de repaso, hacer balance |
 
 ### /ɪ/ → "i" corta y relajada
 
@@ -553,6 +555,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | hint | /hɪnt/ | jint | pista |
 | hidden (participle of hide) | /ˈhɪ.dən/ | JI-den | oculto |
 | resilient | /rɪˈzɪl.jənt/ | ri-ZIL-yent | resiliente |
+| pill ✚ | /pɪl/ | pil | pastilla |
 
 ### /eɪ/ → "ei"
 
@@ -581,8 +584,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | waste | /weɪst/ | weist | desperdicio, desperdiciar |
 | behave | /bɪˈheɪv/ | bi-JEIV | comportarse |
 | claim | /kleɪm/ | kleim | afirmar, reclamar |
-| trade-off ✚ | /ˈtreɪd.ɔf/ | TREID-of | equilibrio entre ventajas y desventajas |
-| nail ✚ | /neɪl/ | neil | uña, clavo |
+| trade-off | /ˈtreɪd.ɔf/ | TREID-of | equilibrio entre ventajas y desventajas |
+| nail | /neɪl/ | neil | uña, clavo |
+| afraid ✚ | /əˈfreɪd/ | e-FREID | asustado, con miedo (*be afraid of*) |
 
 ### /ɛ/ → "e"
 
@@ -635,8 +639,9 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | competitive | /kəmˈpɛ.tə.tɪv/ | kem-PE-te-tiv | competitivo |
 | pen | /pɛn/ | pen | bolígrafo |
 | desk | /dɛsk/ | desk | escritorio |
-| yell ✚ | /jɛl/ | yel | gritar |
-| wear ✚ | /wɛr/ | wer | llevar puesto (suena igual que *where*) |
+| yell | /jɛl/ | yel | gritar |
+| wear | /wɛr/ | wer | llevar puesto (suena igual que *where*) |
+| upset (same in past & participle) ✚ | /ʌpˈsɛt/ | ap-SET | disgustado, molesto; disgustar |
 
 ### /æ/ → "ae"
 
@@ -661,7 +666,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | family | /ˈfæ.mə.li/ | FAE-me-lii | familia |
 | accurate | /ˈæ.kjɚ.ət/ | AE-kye-ret | preciso |
 | grab | /ɡræb/ | graeb | agarrar |
-| narrow ✚ | /ˈnæ.roʊ/ | NAE-rou | estrecho |
+| narrow | /ˈnæ.roʊ/ | NAE-rou | estrecho |
 
 ### /ʌ/ → "a" corta y relajada
 
@@ -684,7 +689,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | chunk | /tʃʌŋk/ | changk | trozo, bloque |
 | above | /əˈbʌv/ | e-BAV | encima de |
 | custom | /ˈkʌs.təm/ | KAS-tem | costumbre |
-| won (past & participle of win) ✚ | /wʌn/ | wan | ganó (de *win*; suena igual que *one*) |
+| won (past & participle of win) | /wʌn/ | wan | ganó (de *win*; suena igual que *one*) |
 
 ### /ɑ/ → "aa": la a abierta y larga
 
@@ -730,7 +735,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | broadcast (same in past & participle) | /ˈbrɔd.kæst/ | BROD-kaest | transmitir |
 | supportive | /səˈpɔr.tɪv/ | se-POR-tiv | que apoya, comprensivo |
 | performance | /pɚˈfɔr.məns/ | per-FOR-mens | rendimiento, actuación |
-| mall ✚ | /mɔl/ | mol | centro comercial |
+| mall | /mɔl/ | mol | centro comercial |
+| perform ✚ | /pɚˈfɔrm/ | per-FORM | rendir, actuar, realizar |
 
 ### /oʊ/ → "ou"
 
@@ -782,7 +788,7 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | compliance | /kəmˈplaɪ.əns/ | kem-PLAI-ens | cumplimiento (de normas) |
 | precise | /prɪˈsaɪs/ | pri-SAIS | preciso |
 | deny | /dɪˈnaɪ/ | di-NAI | negar |
-| wipe ✚ | /waɪp/ | waip | limpiar (con un trapo), borrar |
+| wipe | /waɪp/ | waip | limpiar (con un trapo), borrar |
 
 ### /aʊ/ → "au"
 
@@ -841,6 +847,8 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | curious | /ˈkjʊr.i.əs/ | KYUR-ii-es | curioso |
 | during | /ˈdʊr.ɪŋ/ | DUR-ing | durante |
 | book | /bʊk/ | buk | libro, reservar |
+| wood ✚ | /wʊd/ | wud | madera (suena igual que *would*) |
+| woods ✚ | /wʊdz/ | wudz | bosque |
 
 ### /u/ → "uu": la u larga
 
@@ -852,5 +860,5 @@ La sílaba que lleva el acento va en **MAYÚSCULAS**. Una "g" delante de e o i s
 | costumes | /ˈkɑs.tumz/ | KAAS-tuumz | disfraces |
 | commute | /kəˈmjut/ | ke-MYUUT | trayecto al trabajo |
 | improve | /ɪmˈpruv/ | im-PRUUV | mejorar |
-| suit ✚ | /sut/ | suut | traje (la "i" no suena) |
-| mood ✚ | /mud/ | muud | estado de ánimo |
+| suit | /sut/ | suut | traje (la "i" no suena) |
+| mood | /mud/ | muud | estado de ánimo |

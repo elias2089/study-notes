@@ -13,7 +13,7 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 > - 🔒 **No separable:** el objeto va siempre después, nunca en medio: ❌ *look my keys for.*
 > - 💬 **Sin objeto:** la acción termina en el verbo (*log in, go off, meet up*).
 > - El inglés no usa "me/se" reflexivo ni la `a` personal: *I get up*, *I pick up my daughter.*
-> ✚ = lo más nuevo: verbos de la última tanda (2026-12-26).
+> ✚ = lo más nuevo: verbos de la última tanda (2026-12-29).
 
 ## Índice de verbos
 
@@ -140,11 +140,14 @@ https://elias2089.github.io/study-notes/listen-phrasal.html
 - Calm down · 💬 Sin objeto · ✂️ separable con persona · calmarse, tranquilizar
 - Slow down · 💬 Sin objeto · ✂️ separable · ir más despacio, bajar el ritmo
 - Put up with · 🔒 No separable · aguantar, soportar
-- Head over ✚ · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
-- Break up ✚ · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
-- Leave off ✚ · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
-- Piss off ✚ · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
-- Trade off ✚ · ✂️ Separable · sacrificar una cosa por otra, compensar
+- Head over · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
+- Break up · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
+- Leave off · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
+- Piss off · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
+- Trade off · ✂️ Separable · sacrificar una cosa por otra, compensar
+- Pull over ✚ · 💬 Sin objeto · ✂️ separable con persona · orillarse, parar a un lado, detener (la policía)
+- Sort out ✚ · ✂️ Separable · resolver, arreglar, organizar
+- Stay out ✚ · 💬 Sin objeto · 🔒 *stay out of* · quedarse fuera (hasta tarde), no meterse
 
 ## Comparativa 1 · Subir y bajar de transporte
 
@@ -2159,7 +2162,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 yuu dount jaev tu put ap widh dhaet
   - 📝 ✔ *don't have to* = no es necesario. ✖ No *mustn't* (eso es "está prohibido").
 
-### Head over ✚ · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
+### Head over · 💬 Sin objeto · 🔒 *head over to* · ir para allá, dirigirse a
 - *I'm heading over now.* → Voy para allá ahora.
   - 🔤 aim JE-ding OU-ver nau
   - 📝 ✔ Sin lugar: el otro ya sabe adónde vas. ✔ Presente continuo: ya estás saliendo. ✖ Sin "me".
@@ -2176,7 +2179,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 wat taim shud wii jed OU-ver
   - 📝 ✔ `should we` = para proponer o acordar algo. ✔ Al hablar, *What time* sin `at` (*At what time* suena formal).
 
-### Break up ✚ · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
+### Break up · 💬 Sin objeto · 🔒 *break up with* · ✂️ separable al dividir · terminar (una relación), cortarse (el audio), dividir
 - *They broke up last month.* → Terminaron el mes pasado.
   - 🔤 dhei brouk ap laest manth
   - 📝 ✔ Sin objeto: terminar una relación. ✔ Pasado irregular: *break → broke*. ✖ No *break down* (averiarse).
@@ -2193,7 +2196,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 wii jaed a baed BREIK-ap
   - 📝 ✔ El sustantivo va junto: *a breakup*. ✔ El verbo va separado: *break up*.
 
-### Leave off ✚ · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
+### Leave off · 💬 Sin objeto · ✂️ separable al omitir · quedarse (en un punto), dejar fuera (de una lista)
 - *Where did we leave off?* → ¿Dónde nos quedamos?
   - 🔤 wer did wii liiv of
   - 📝 ✔ Para retomar algo: una clase, una reunión, una serie. ✔ Con `did`, verbo base: *leave*. ✖ ❌ *Where did we stay?*
@@ -2210,7 +2213,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 did yuu liiv it of aan PER-pes
   - 📝 ✔ Pronombre en medio. ✖ ❌ *leave off it.* ✔ `on purpose` = a propósito.
 
-### Piss off ✚ · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
+### Piss off · ✂️ Separable · 💬 sin objeto · ⚠️ vulgar · cabrear, "lárgate"
 - *That really pissed me off.* → Eso me cabreó mucho.
   - 🔤 dhaet RII-lii pist mii of
   - 📝 ✔ Pronombre en medio. ✖ ❌ *pissed off me.* ⚠️ Vulgar: solo con amigos. En el trabajo: *That really annoyed me.*
@@ -2227,7 +2230,7 @@ Estos verbos no se confunden con otros de la lista.
   - 🔤 ji tould mii tu pis of
   - 📝 ✔ Otro sentido, sobre todo británico: "lárgate". ⚠️ *Piss off!* es un insulto: entiéndelo, pero no lo uses.
 
-### Trade off ✚ · ✂️ Separable · sacrificar una cosa por otra, compensar
+### Trade off · ✂️ Separable · sacrificar una cosa por otra, compensar
 - *We traded off quality for speed.* → Sacrificamos calidad por velocidad.
   - 🔤 wii TREI-did of KWAA-le-tii for spiid
   - 📝 ✔ `trade off` + lo que pierdes + `for` + lo que ganas. ✔ Pasado regular: *traded* (suena /ɪd/).
@@ -2243,3 +2246,54 @@ Estos verbos no se confunden con otros de la lista.
 - *There's always a trade-off.* → Siempre hay que renunciar a algo.
   - 🔤 dherz OL-weiz a TREID-of
   - 📝 ✔ El sustantivo lleva guion: *a trade-off*. ✔ Es la forma más común, sobre todo en entrevistas técnicas.
+
+### Pull over ✚ · 💬 Sin objeto · ✂️ separable con persona · orillarse, parar a un lado, detener (la policía)
+- *I pulled over to answer the phone.* → Me orillé para contestar el teléfono.
+  - 🔤 ai puld OU-ver tu AEN-ser dhe foun
+  - 📝 ✔ Sin objeto: parar el carro a un lado. ✔ Pasado regular: *pulled* (suena /d/). ✖ Sin "me".
+- *Can you pull over here, please?* → ¿Puedes parar aquí, por favor?
+  - 🔤 kaen yuu pul OU-ver jiir, pliiz
+  - 📝 ✔ Muy útil en un taxi o un Uber. ✔ `can you` + verbo base. ✖ No *park* (estacionar).
+- *The police pulled me over.* → La policía me detuvo (en el carro).
+  - 🔤 dhe pe-LIIS puld mii OU-ver
+  - 📝 ✔ Otro sentido: la policía te hace parar. ✔ Pronombre en medio. ✖ ❌ *pulled over me.*
+- *I got pulled over for speeding.* → Me pararon por exceso de velocidad.
+  - 🔤 ai gaat puld OU-ver for SPII-ding
+  - 📝 ✔ Pasiva con `get`: *got pulled over*, la forma más común. ✔ `for` + *-ing* = el motivo.
+- *Let's pull over and check the map.* → Paremos a un lado y miremos el mapa.
+  - 🔤 lets pul OU-ver aend chek dhe maep
+  - 📝 ✔ `Let's` + verbo base. ✔ Dos acciones con `and`: las dos en forma base.
+
+### Sort out ✚ · ✂️ Separable · resolver, arreglar, organizar
+- *We need to sort out this problem.* → Tenemos que resolver este problema.
+  - 🔤 wii niid tu sort aut dhis PRAA-blem
+  - 📝 ✔ `need to` + verbo base. ✔ `sort out` = arreglar algo con acciones. ✖ `figure out` = entenderlo pensando.
+- *Don't worry, I'll sort it out.* → No te preocupes, yo lo arreglo.
+  - 🔤 dount WE-rii, ail sort it aut
+  - 📝 ✔ Pronombre en medio. ✖ ❌ *sort out it.* ✔ `I'll` = decisión del momento.
+- *Did you sort out the login issue?* → ¿Resolviste el problema de inicio de sesión?
+  - 🔤 did yuu sort aut dhe LOG-in I-shuu
+  - 📝 ✔ Con `did`, verbo base: *sort*. ✔ Muy común en el trabajo.
+- *I have to sort out my clothes.* → Tengo que organizar mi ropa.
+  - 🔤 ai jaev tu sort aut mai klouz
+  - 📝 ✔ Otro sentido: ordenar y separar. ✔ `my` con la ropa. ✖ No *the clothes* si es la tuya.
+- *Everything is sorted out now.* → Ya está todo resuelto.
+  - 🔤 EV-rii-thing iz SOR-ted aut nau
+  - 📝 ✔ `be sorted out` = estar resuelto. ✔ `everything` es singular: *is*. ✔ *All sorted!* suena más británico.
+
+### Stay out ✚ · 💬 Sin objeto · 🔒 *stay out of* · quedarse fuera (hasta tarde), no meterse
+- *We stayed out late last night.* → Anoche nos quedamos fuera hasta tarde.
+  - 🔤 wii steid aut leit laest nait
+  - 📝 ✔ Sin objeto: no volver a casa. ✔ Pasado regular: *stayed* (suena /d/). ✖ Sin "nos".
+- *Don't stay out too late.* → No vuelvas muy tarde.
+  - 🔤 dount stei aut tuu leit
+  - 📝 ✔ Imperativo negativo: `Don't` + verbo base. ✔ `too late` = demasiado tarde.
+- *Stay out of my room!* → ¡No entres en mi cuarto!
+  - 🔤 stei aut ev mai ruum
+  - 📝 ✔ Otro sentido: no entrar. ✔ Con lugar: `stay out of`. ✖ ❌ *stay out my room* (falta `of`).
+- *I try to stay out of trouble.* → Intento no meterme en problemas.
+  - 🔤 ai trai tu stei aut ev TRA-bel
+  - 📝 ✔ `stay out of trouble` es una frase fija. ✔ `trouble` sin artículo ni plural.
+- *Stay out of it. It's not your problem.* → No te metas. No es tu problema.
+  - 🔤 stei aut ev it. its naat yor PRAA-blem
+  - 📝 ✔ Otro sentido: no meterse en un asunto. ✔ Pronombre al final, después de `of`. ⚠️ Suena directo.
