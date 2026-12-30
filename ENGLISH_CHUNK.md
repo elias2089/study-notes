@@ -1,6 +1,6 @@
 # English chunks
 
-> ✚ = lo más nuevo: bloques de la última tanda (2026-12-26).
+> ✚ = lo más nuevo: bloques de la última tanda (2026-12-30).
 
 ## Day 1
 
@@ -253,6 +253,27 @@ Junta dos o tres bloques para hablar con fluidez:
 - *We're about to have dinner.* → Estamos a punto de cenar.
 - *I was about to call you when you texted me.* → Estaba a punto de llamarte cuando me escribiste.
 
+### Bloque 33 ✚ · How much [sustantivo] do I have left? / I have [cantidad] left.
+- **¿Para qué se usa?** Para preguntar o decir cuánto queda de algo: tiempo, dinero, comida, tareas (equivale a "¿Cuánto me queda?" / "Me queda...").
+- **Estructura gramatical:** *Have* + cantidad + *left*, con *left* al final. `How much` + incontable (*time, money*), `how many` + plural (*days, pages*). El sujeto es la persona, no la cosa: ❌ *It stays me five minutes* → ✅ *I have five minutes left*. Si no hablas de nadie en concreto: *There's some milk left* / *How much is left?* Si no queda nada: *I don't have any left*.
+
+**¿Left u out of?**
+
+| Situación | Usa | Ejemplo |
+|---|---|---|
+| Queda **algo** | **have … left** | *I have two eggs left.* (Me quedan dos huevos.) |
+| No queda **nada** | **be out of** | *I'm out of eggs.* (No me quedan huevos.) |
+| Se está **acabando** | **be running out of** | *I'm running out of eggs.* (Se me están acabando.) |
+| Se **acabó** | **ran out of** | *I ran out of eggs.* (Se me acabaron.) |
+
+💡 Cantidad → ***left***. Cero → ***out of***: ❌ *I'm out of two eggs.* Ver *Out of* y *Run out of* en ENGLISH_PHRASAL.md.
+
+**Ejemplos**
+- *How much time do I have left?* → ¿Cuánto tiempo me queda?
+- *I have ten minutes left before the meeting.* → Me quedan diez minutos antes de la reunión.
+- *How many vacation days do you have left?* → ¿Cuántos días de vacaciones te quedan?
+- *There's only one slice of pizza left.* → Solo queda una porción de pizza.
+
 ## Bloques fijos · Fase 2: Reuniones y trabajo remoto (entorno tech)
 
 ### Bloque 7 · I'm running into an issue with [sustantivo / verbo en -ing]...
@@ -363,7 +384,7 @@ Junta dos o tres bloques para hablar con fluidez:
 - *We're still testing it, but I'll keep you posted.* → Todavía lo estamos probando, pero te mantengo al tanto.
 - *Thanks! Keep me posted.* → ¡Gracias! Mantenme al tanto.
 
-### Bloque 32 ✚ · Where did I leave off? / Where did I stop?
+### Bloque 32 · Where did I leave off? / Where did I stop?
 - **¿Para qué se usa?** Para retomar algo que se interrumpió: una explicación, una reunión, una clase o una serie (equivale a "¿Dónde me quedé?" / "¿En qué iba?"). *Leave off* es lo más natural; *stop* es más simple y también vale. Usa uno de los dos, no ambos juntos.
 - **Estructura gramatical:** *Where did* + sujeto + verbo en forma base (*leave off*, *stop*), porque *did* ya marca el pasado: ❌ *Where did I left off?* Dentro de una frase no hay *did* y el verbo va en pasado: *where we left off*. ❌ *Where did I stay?* (*stay* = quedarse en un lugar). Ver *Leave off* en ENGLISH_PHRASAL.md.
 

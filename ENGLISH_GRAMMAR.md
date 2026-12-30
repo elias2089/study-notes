@@ -280,7 +280,18 @@ Preguntas sí/no y wh-.
 
 💡 **Why** = por qué (pregunta) · **Because** = porque (respuesta).
 
-💡 Si *who / what* es el **sujeto**, no se usa do: *Who called you?* (no *Who did call you?*).
+**Who: ¿sujeto u objeto?**
+
+| *Who* es… | Estructura | Ejemplo | Español |
+|---|---|---|---|
+| **sujeto** (quién) | **Who** + verbo…? | Who **takes** care of you? | ¿Quién te cuida? |
+| **objeto** (a quién) | **Who** + do/does/did + sujeto + verbo? | Who **do you** take care of? | ¿A quién cuidas? |
+
+💡 **Truco:** responde la pregunta. Si la respuesta va **antes** del verbo, *who* es el sujeto: ***My mom** takes care of me.* → sin do y sin pronombre.
+
+💡 *Who* sujeto lleva el verbo en **singular** (como he/she): *Who **wants** coffee?*, aunque la respuesta sea varias personas.
+
+💡 Con **what** pasa lo mismo: *What **happened**?* (sujeto) · *What **did you** do?* (objeto)
 
 **Ejemplos**
 - *Are you ready?* → ¿Estás listo?
@@ -293,6 +304,7 @@ Preguntas sí/no y wh-.
 - ✖ *Where you live?* → ✔ *Where **do** you live?* (falta el auxiliar)
 - ✖ *What means this?* → ✔ *What **does** this **mean**?* (auxiliar + verbo base)
 - ✖ *Who did call you?* → ✔ *Who **called** you?* (who es el sujeto)
+- ✖ *Who does take care of you?* → ✔ *Who **takes** care of you?* (who es el sujeto: sin does)
 - ✖ *From where are you?* → ✔ *Where are you **from**?* (la preposición va al final)
 - ✖ *Why you are late?* → ✔ *Why **are you** late?* (auxiliar antes del sujeto)
 
